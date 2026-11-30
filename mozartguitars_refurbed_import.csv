@@ -1,11 +1,16 @@
 product_code;price_gross;vat;currency;stock;name
+05ee035d-d48c-40bd-8e40-42743c379d58;2291.12;20;EUR;1;Gibson SG '62 Reissue 1990 Heritage Cherry - Gold Hardware - USA
+23430fe3-5aa6-458c-b3d3-a121ee042ef4;2800.72;20;EUR;1;Gibson Les Paul Standard Plus Limited Edition 1998 - Heritage Cherry Sunburst
+e2307954-8353-47da-b47f-fc7496f0cf5b;1095.12;20;EUR;1;Greco EG-500B Super Real 1980 - Black - Made in Japan
+dddc397a-8d96-412e-904c-39db442a5cf3;1145.04;20;EUR;1;Greco EG-500C Les Paul Custom 1978
 0fcc6f90-9275-4a04-9ed4-f9f11947ede4;1095.12;20;EUR;1;Fender Stratocaster ST72-55 Made in Japan 1989-1990 - Black Heavy Relic
 8b1cf676-3f45-4240-991d-1df2d25d3b3b;1095.12;20;EUR;1;Greco EG-500 Les Paul Standard 1978 - Made in Japan - Maxon U-1000 
 d7f18650-551d-495a-8c03-56777b5e5fad;1272.96;20;EUR;1;Greco BM-900 Brian May Red Special 1980 - Made in Japan
 ebe602f9-af6e-4902-9f39-9c5ea347e84b;712.4;20;EUR;1;Tokai ALS-48GT Love Rock Goldtop
 62763cbd-4c1c-4a2f-b511-3268e394ed14;1603.68;20;EUR;1;ESP Edwards E-FV-LTD Flying V 2024 - Vintage White - Seymour Duncan SH-1 / SH-4 
 9e224145-8546-4e5f-b668-ff1e39963297;1272.96;20;EUR;1;Burny Firebird FB-80Z - Made in Japan - Ferrari Red
-83568fa6-63c0-404a-8469-5599ec1e7ab8;2037.36;20;EUR;1;Yamaha SA2000 1977 Made in Japan - Vintage Semi-Hollow Brown Sunburst + oryginal
+83568fa6-63c0-404a-8469-5599ec1e7ab8;2036.32;20;EUR;1;Yamaha SA2000 1977 Made in Japan - Vintage Semi-Hollow Brown Sunburst + oryginal
+8d63690e-0eb4-4e15-bca7-9c25dfb34e3e;2036.32;20;EUR;1;Gibson Flying V '67 Reissue 2005 Ebony - Made in USA - 496R / 500T
 9ef2569e-a04e-4c45-8ee5-c00785c4c062;2800.72;20;EUR;1;Fender American Vintage '62 Jaguar 2008 USA - 3-Color Sunburst - Nitro - G&G Cas
 dd844e9d-dbd5-46b8-8113-3d92b2090e2c;1222.0;20;EUR;1;Greco EG-700 1978 Sunburst - Made in Japan - Maxon U-2000 - FujiGen - Futerał
 d83e8d62-5bec-49fd-adde-1ef19841496b;1399.84;20;EUR;1;ESP Edwards E-LP-STD/P Gold Top
@@ -24,7 +29,7 @@ ff9d301f-053b-fce8-b817-d43ad9c880f4;1782.56;20;EUR;1;Yamaha SG-1500 Persimmon R
 f4a1ecd3-60f6-11a3-839b-f7999a93af79;1782.56;20;EUR;1;Epiphone Riviera 1990 - Made in Japan - Terada
 fc5b9fd9-cbdb-eaa3-cc8c-c121fe05e37e;1018.16;20;EUR;1;Marchis Telecaster Thinline HH c. 1974-1975
 4ad2a5cf-b3f5-6878-a49f-cfca8dadebab;712.4;20;EUR;1;Cimar 1904S Les Paul Custom - 1975-1977 - Made in Japan
-4e578041-7bf4-1c6d-722e-5fb1ab6c0b0e;2037.36;20;EUR;1;ESP Edwards E-AL-166 BLACKY Alexi Laiho Signature
+4e578041-7bf4-1c6d-722e-5fb1ab6c0b0e;2036.32;20;EUR;1;ESP Edwards E-AL-166 BLACKY Alexi Laiho Signature
 a1dfb303-ac72-d943-51fc-f53b15628c97;1069.12;20;EUR;1;Edwards E-LP-85CD-JS Les Paul Custom
 7adea6e3-261a-d853-33a2-e16dcc80fc53;1069.12;20;EUR;1;Greco EG59-45 Mint Collection 1982
 840d4ee7-77be-6e3e-35bd-b7c5bc53c4e7;1654.64;20;EUR;1;Yamaha SG1000 1988 MIJ - Takanaka „Furikake” Style
@@ -60,7 +65,7 @@ e869a7d4-f76e-762d-c6cf-ee18912b9389;126.88;20;EUR;1;Ibanez CSL Stereo Chorus �
 1bbb0cac-1763-b973-a750-1dc9cfe38ec4;126.88;20;EUR;1;Tokai Compressor – Made in Japan | Vintage Analog Compressor | MIJ
 652f7354-fc5d-3482-84f7-2a5c219e838e;61.36;20;EUR;1;Ibanez Soundtank Classic Metal CMS
 c329c57b-5297-a88b-75f6-8344b32d5f7b;330.72;20;EUR;1;Ibanez SS10 Session Man – Made in Japan
-bbd895ca-e61c-e13f-4d69-0337172645f4;407.68;20;EUR;1;Ibanez FL-303 Flanger – Made in Japan – Vintage Analog Flanger
+bbd895ca-e61c-e13f-4d69-0337172645f4;406.64;20;EUR;1;Ibanez FL-303 Flanger – Made in Japan – Vintage Analog Flanger
 f7d823e2-67bc-ed81-29bb-85ac6c59d954;88.4;20;EUR;1;Ibanez LS10 Dual Loop Selector
 d4b8df84-27f9-68f4-70a8-e9d2e0080787;101.92;20;EUR;1;Ibanez DSC10 Digital Chorus
 a19c27ee-9a9f-1c24-a8d6-c775b1f3e224;114.4;20;EUR;1;Tokai TDL-1 Delay – Japan
@@ -70,7 +75,7 @@ a19c27ee-9a9f-1c24-a8d6-c775b1f3e224;114.4;20;EUR;1;Tokai TDL-1 Delay – Japan
 bfc5a077-3d5c-a7e0-4811-42658d63fea2;1018.16;20;EUR;1;Peavey T-15 – USA  – oryginalny case
 6b651c3f-6012-37d1-c43d-bf6a5c7bbd3b;738.4;20;EUR;1;Aria Pro II TA-40 – archtop – 1980 –Korea
 3d9f73a8-d802-65d4-2dd6-5c35e4ca71a1;1272.96;20;EUR;1;Ibanez ST80 Studio Series 1981 Made in Japan FujiGen – Brazilian Red
-2f473864-32df-7401-376a-6941d69a66c2;1146.08;20;EUR;1;Gibson Les Paul Robot – 1st Generation – USA 2006 – Ebony
+2f473864-32df-7401-376a-6941d69a66c2;1145.04;20;EUR;1;Gibson Les Paul Robot – 1st Generation – USA 2006 – Ebony
 6343514d-13e2-f14c-b3f1-c553890ecce4;1272.96;20;EUR;1;1983 Squier JV Stratocaster Contemporary Series – Japan – HSS – Olympic White
 07276041-ff0e-f3c1-5544-ce0f1a3817b1;1527.76;20;EUR;1;Fender Stratocaster XII – 12-string 50th Anniversary  MIJ (1996)
 aa77320f-2ee6-7bd9-21b3-ecda94665610;3539.12;20;EUR;1;Gibson Les Paul Custom Recording1971
