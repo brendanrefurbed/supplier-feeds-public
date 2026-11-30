@@ -1,14 +1,17 @@
 product_code;price_gross;vat;currency;stock;name
+1201126261130;460.0;20;GBP;1;Eastwood Classic 4 Walnut 2017 Hollow-Body Short Scale Electric Bass Guitar
+1181126260631;490.0;20;GBP;1;ESP LTD EC-401 Vintage Black 2013 Electric Guitar
+1111126258850;1450.0;20;GBP;1;Charvel Rick Graham MJ DK24 Celeste 2021 Electric Guitar
+1030626212941;290.0;20;GBP;1;Hofner HI-Series B-Bass Ignition Sunburst Violin Left-Handed Electric Bass
+1111126258721;680.0;20;GBP;1;Godin Artisan ST-II Grey Sparkle c.1990 Modified Electric Guitar
 1131126259330;390.0;20;GBP;1;ESP LTD EX-200 Olympic White Electric Guitar
 1060626214040;290.0;20;GBP;1;Alvarez AP66e Parlour Shadow Burst 2024 Electro-Acoustic Parlour Guitar
 parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting Plate Electric Guitar Parts
-1271126263031;780.0;20;GBP;1;Fender Lite Ash Telecaster Natural 2007 Modified Electric Guitar
 part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge for use with Bigsby
 1231126261990;670.0;20;GBP;1;Charvel San Dimas Style 1 HS HT Snow White 2014 Electric Guitar
 1261126262771;310.0;20;GBP;1;Sterling by MusicMan Sub Series StingRay Ray4 Vintage Sunburst Satin Electric Ba
 1121126259080;450.0;20;GBP;1;Ibanez Artcore Series AS93FM Violin Sunburst 2020 Hollow-Body Electric Guitar
 1070226180040;370.0;20;GBP;1;Epiphone G400 SG Pro Cherry 2016 Electric Guitar
-1091126257898;280.0;20;GBP;1;Simon & Patrick S&P 6 Cedar Satin Natural 2001 Dreadnought Acoustic Guitar
 1231126262110;2590.0;20;GBP;1;Wilcock Mullarkey Mocha Short Scale Electric Bass
 1181126260531;310.0;20;GBP;1;Yamaha Compass Series CPX700II Dusk Sun Red 2012 Electro-Acoustic Guitar
 1151126259720;630.0;20;GBP;1;PRS SE Paul Allender 2009 Purple Burst Electric Guitar
@@ -39,7 +42,6 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1301026255320;680.0;20;GBP;1;Gretsch Synchromatic G100e Satin Black 2013 Archtop Electric Guitar
 1161126260010;790.0;20;GBP;1;EVH Wolfgang Special Ivory 2018 Electric Guitar
 1121126258990;1130.0;20;GBP;1;PJD Guitars Woodford Standard Rose Gold Left Handed Electric Guitar
-1091126257895;600.0;20;GBP;1;Martin 000CJR-10E Natural Satin 2019 Electro Acoustic Guitar
 1091126257900;510.0;20;GBP;1;Alvarez MG60ce Shadowburst 2025 Grand Auditorium Electro-Acoustic Guitar
 1131126259260;630.0;20;GBP;1;Magneto Velvet Deluxe VV-4400 Sunset Gold Silk 2023 Electric Guitar
 1111126258860;730.0;20;GBP;1;Fender Highway One Stratocaster Sapphire Blue Transparent 2002 Electric Guitar
@@ -56,7 +58,6 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1010726220654;300.0;20;GBP;1;Cort Classic Rock CR250 Antique Amber 2021 Electric Guitar
 1220626218204;290.0;20;GBP;1;Jet Guitars JL-500 Gold Top Electric Guitar
 1141126259471;370.0;20;GBP;1;Hamer X Series Sunburst Q/T Quilted Maple Electric Guitar
-1011026246630;590.0;20;GBP;1;PRS SE Custom 24 Floyd Rose Tobacco Sunburst 2014 Electric Guitar
 1181126260471;970.0;20;GBP;1;Fender American Standard Telecaster 3-Colour Sunburst 2010 Electric Guitar
 1031126256480;790.0;20;GBP;1;Godin Session R-HT PRO Retro Orange 2022 Electric Guitar
 1141126259441;420.0;20;GBP;1;Epiphone Les Paul Standard '50s Vintage Sunburst 2024 Electric Guitar
