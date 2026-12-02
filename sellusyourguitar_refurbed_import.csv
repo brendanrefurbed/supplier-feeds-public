@@ -1,4 +1,10 @@
 product_code;price_gross;vat;currency;stock;name
+1131126259130;350.0;20;GBP;1;Ibanez JEM JR White 2021 Electric Guitar
+1181126260630;370.0;20;GBP;1;PRS SE Tremonti Gloss Black 2004 Electric Guitar
+1201126261091;790.0;20;GBP;1;Taylor GS Mini-e Koa Plus Shaded Edgeburst 2022 Electro Acoustic Guitar
+1301126263531;370.0;20;GBP;1;"Fender Blues Junior III Black All-Valve 1x12"" Electric Guitar Amplifier Combo"
+1201126261080;910.0;20;GBP;1;Gibson Les Paul Studio Ebony 2002 Electric Guitar
+1261126262811;1130.0;20;GBP;1;Fender American Standard Jazz Bass Olympic White 2016 Electric Bass Guitar
 1221126261470;1870.0;20;GBP;1;Gibson Les Paul Standard Ebony 1997 Electric Guitar
 1020726220821;960.0;20;GBP;1;Takamine EF360S-TT Gloss Natural MiJ Dreadnought Electro-Acoustic Guitar
 1150626216241;370.0;20;GBP;1;Epiphone Les Paul Standard Honeyburst 2010 Electric Guitar
@@ -177,7 +183,6 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1131026250332;510.0;20;GBP;1;Sigma GBCE-3-SB+ Sunburst 2018 Electro Acoustic Guitar
 1061026248050;1780.0;20;GBP;1;Gibson Les Paul Standard '60s Inverness Green 2023 Electric Guitar
 1041026247400;1420.0;20;GBP;1;Epiphone Casino Japan 1992 Sunburst Semi-Hollow Electric Guitar
-1011026246480;860.0;20;GBP;1;Gibson SG Special Fireburst 2015 Electric Guitar
 1021026246911;740.0;20;GBP;1;Epiphone Tommy Thayer Les Paul Electric Blue 2022 Electric Guitar
 1051026247910;1650.0;20;GBP;1;Fender Eric Clapton Stratocaster Candy Green 2006 Signature Electric Guitar
 1030926238320;890.0;20;GBP;1;Solar GC1.6NC Classic Flame Tobacco Burst 2021 Electric Guitar
@@ -262,7 +267,6 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1260826235714;1040.0;20;GBP;1;Fender American Stratocaster Black 2005 Electric Guitar w/ Modifications
 1300826237060;740.0;20;GBP;1;ESP LTD Eclipse Custom 1987 Reissue Rainbow Crackle 2023 Electric Guitar
 1020926238111;850.0;20;GBP;1;Fender Lead II USA 1981/82 Wine Red Electric Guitar
-1050826229302;680.0;20;GBP;1;Epiphone Joe Bonamassa Signature Les Paul Goldtop 2012 Electric Guitar
 1180826232770;930.0;20;GBP;1;Gordon Smith Classic T Deluxe Cherry Burst 2017 Electric Guitar
 1250826235360;670.0;20;GBP;1;Sterling by Music Man LK100D Luke Blue Electric Guitar w/ Upgraded PU's
 1310526212341;370.0;20;GBP;1;Eastman PCH1-GACE Thermo-Cure Natural 2021 Electro Acoustic Guitar
