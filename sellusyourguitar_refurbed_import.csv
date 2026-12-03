@@ -1,4 +1,23 @@
 product_code;price_gross;vat;currency;stock;name
+1281126263211;2000.0;20;GBP;1;Fender Special Edition Jaguar Thinline 3-Colour Sunburst 2012 Electric Guitar
+1231126261530;650.0;20;GBP;1;PRS SE Custom 24 Quilt Cherry Sunburst 2020 Electric Guitar
+1281126263210;3440.0;20;GBP;1;Gibson ES-335TD 'Norlin Era' Walnut 1978 Semi-Hollow Electric Guitar
+1240726226152;290.0;20;GBP;1;DBZ Barchetta White Electric Guitar
+1301126263650;1630.0;20;GBP;1;Fender American Ultra Jazzmaster Mocha Burst 2023 Electric Guitar
+1211026252641;510.0;20;GBP;1;Epiphone Casino Cherry Red 2016 Hollow Body Electric Guitar
+1070626214151;260.0;20;GBP;1;Eart EYP-Omni24 Pearl Pink 2025 Electric Guitar
+1111126258722;290.0;20;GBP;1;Yamaha Pacifica 311H Natural Electric Guitar
+1231126261960;2480.0;20;GBP;1;Xotic XSC-1 Lake Placid Blue Super Heavy Relic 2018 Electric Guitar
+1011126255722;290.0;20;GBP;1;Orange O Bass Black Electric Bass
+1101126258111;290.0;20;GBP;1;Aria Pro II PE-350STD Aged Brown Sunburst Electric Guitar
+1181126260670;1970.0;20;GBP;1;Taylor 712e 12 Fret Vintage Burst 2015 Grand Concert Electro-Acoustic Guitar
+1230926244131;290.0;20;GBP;1;Ibanez S521 Mahogany Oil 2019 Electric Guitar
+1091126257896;290.0;20;GBP;1;Art & Lutherie Cedar Sunburst Acoustic Guitar
+1191026252071;290.0;20;GBP;1;Ibanez AF55 Tobacco Flat 2017 Left-Handed Hollow Body Electric Guitar
+1270926245396;270.0;20;GBP;1;Ibanez RGA42FM Blue Lagoon Burst Flat 2020 Left Handed Electric Guitar
+1201126261081;370.0;20;GBP;1;Tanglewood TW49 BK DLX High Black Gloss Electro Acoustic Guitar
+1010726220640;260.0;20;GBP;1;Vintage Reissued Series V65 Tobacco Sunburst Electric Guitar
+1020926238001;260.0;20;GBP;1;Guild Surfliner Shoreline Mist 2022 Electric Guitar
 1131126259130;350.0;20;GBP;1;Ibanez JEM JR White 2021 Electric Guitar
 1181126260630;370.0;20;GBP;1;PRS SE Tremonti Gloss Black 2004 Electric Guitar
 1201126261091;790.0;20;GBP;1;Taylor GS Mini-e Koa Plus Shaded Edgeburst 2022 Electro Acoustic Guitar
@@ -36,14 +55,12 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1261026254240;540.0;20;GBP;1;Fender Mexican Standard Jazz Bass Sunburst 2010 Electric Bass
 1281026254711;2520.0;20;GBP;1;Fender CBS Era Telecaster Sunburst c.1979 Vintage Electric Guitar
 1091126258021;3230.0;20;GBP;1;Gibson ES-175 Yamano Sunburst 2011 Hollow Body Archtop Electric Guitar
-1051126257000;970.0;20;GBP;1;Charvel San Dimas Style 1 2H MIJ Candy Blue 2011 Electric Guitar
 1261026254230;570.0;20;GBP;1;G&L Tribute M-2000 Honeyburst 2013 Electric Bass
 1121126259030;650.0;20;GBP;1;Cort KX508MS Marina Blue Burst 2020 8 String Multi-Scale Electric Guitar
 1151126259650;600.0;20;GBP;1;Cordoba Fusion Orchestra CE Natural Gloss 2022 Electro Classical Guitar
 1141126259390;1660.0;20;GBP;1;Kiesel Zeus 7 Translucent Sapphire Blue 2023 Electric Guitar
 1131026250240;630.0;20;GBP;1;Faith Neptune Cutaway Natural Gloss 2013 Electro Acoustic Guitar
 1281026254710;2980.0;20;GBP;1;Fender Jimi Hendrix Stratocaster Olympic White 1997 Electric Guitar
-1091126257890;480.0;20;GBP;1;Alvarez Masterworks Elite MGA77CEAR Shadowburst High Gloss 2021 Acoustic
 1091126257893;600.0;20;GBP;1;Taylor 114e Natural Satin 2014 Electro Acoustic Guitar
 1091126257897;540.0;20;GBP;1;Faith Natural Series Neptune Natural 2016 Baby Jumbo Acoustic Guitar
 1301026255320;680.0;20;GBP;1;Gretsch Synchromatic G100e Satin Black 2013 Archtop Electric Guitar
@@ -73,7 +90,6 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1310826237390;1080.0;20;GBP;1;Gibson SG Standard Ebony 2005 Electric Guitar
 1041126256880;730.0;20;GBP;1;Ibanez RG2570EX Refinished Blue Burst 2003 MiJ Electric Guitar
 1301026255420;1670.0;20;GBP;1;Heritage H-150 Standard Ebony 2023 Electric Guitar
-1081126257681;570.0;20;GBP;1;PRS SE Custom 24 Black Cherry 2020 Electric Guitar
 1301026255362;340.0;20;GBP;1;Ibanez S570 Black 2011 Electric Guitar
 1141126259410;970.0;20;GBP;1;Yamaha NCX1200R Natural Gloss 2009 Electro Classical Guitar
 10411262568412;170.0;20;GBP;1;BOSS Vibrato VB-2w Waza Craft Electric Guitar Effects Pedal
@@ -84,13 +100,11 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1121126259040;460.0;20;GBP;1;Schecter Diamond Series BlackJack ATX C-1 FR Aged Black Satin 2008 Electric
 1051126257010;980.0;20;GBP;1;Fender American Standard Stratocaster 2008 Black Electric Guitar
 1011126255710;1420.0;20;GBP;1;Kiesel Headless Delos HD6 Purple Electric Guitar
-1290726227321;290.0;20;GBP;1;Epiphone Coronet Cherry 2024 Electric Guitar
 1111126258551;420.0;20;GBP;1;Fender Blues Junior IV 15 Watt All-Valve 1x12” Electric Guitar Amplifier Combo
 1041126256500;1250.0;20;GBP;1;Godin Passion RG-3 Spruce RF NT Natural High Gloss 2009 Electric Guitar
 1061126257070;1580.0;20;GBP;1;Gibson J-45 Studio Walnut Gloss Natural 2021 Electro-Acoustic Guitar
 1111126258521;740.0;20;GBP;1;Fender Classic Series '50s Stratocaster Lacquer 2-Colour Sunburst 2018 Electric
 1051126256991;970.0;20;GBP;1;Fender American Series Stratocaster Black 2007 Electric Guitar
-1111126258553;840.0;20;GBP;1;Schecter Reaper 6 FR S Satin Sky Burst Sustainiac 2018 Electric Guitar
 1091126257970;1030.0;20;GBP;1;Fender MIJ Traditional 60s Telecaster Custom Arctic White 2018 Electric Guitar
 1291026254991;650.0;20;GBP;1;Epiphone Masterbilt FT110 Frontier Iced Tea Aged Gloss 2024 Electro-Acoustic
 1091126257971;670.0;20;GBP;1;Fender Player Plus Stratocaster 3-Colour Sunburst 2022 Electric Guitar
@@ -106,7 +120,6 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1171026251611;1080.0;20;GBP;1;Dr Z Z 28 All Valve Combo Amplifier
 1231026253370;1660.0;20;GBP;1;Gibson Les Paul Classic HP Cherry Sunburst 2017 Electric Guitar
 1051126257020;1780.0;20;GBP;1;Gibson Les Paul Standard 60’s Unburst 2020 Electric Guitar
-1261026254220;560.0;20;GBP;1;Epiphone Les Paul Custom Prophecy Plus GX Black Cherry 2008 Electric Guitar
 1270926245350;510.0;20;GBP;1;Gretsch G5120 Electromatic Vintage Sunburst 2011 Hollow-Body Electric Guitar
 1011225158951;870.0;20;GBP;1;Tokai FA-70 Vintage Sunburst Hollow-Body Electric Guitar
 1011126255770;570.0;20;GBP;1;Solar A2.6FRPN Canibalismo Pink Neon Matte 2025 Electric Guitar
@@ -250,7 +263,6 @@ part123456;140.0;20;GBP;1;M4.1 Tele Mastery Bridge Telecaster Replacement Bridge
 1270826235970;1750.0;20;GBP;1;Roland G-808 Natural 1983 Guitar Synthesiser Controller Electric Guitar
 1100926240600;1590.0;20;GBP;1;Guild M-40 Troubadour Satin Natural 2018 Acoustic Guitar
 1100926240321;890.0;20;GBP;1;Taylor 214ce DLX 2023 Gloss Natural Electro-Acoustic Guitar
-1210826233810;2090.0;20;GBP;1;Atkin 'The Boosh OS' Pelham Blue Aged Nitro 2023 Electric Guitar
 1310826237480;480.0;20;GBP;1;Fender Mexican Standard Stratocaster Midnight Blue 2001 Electric Guitar
 1080926239891;600.0;20;GBP;1;Schecter Diamond Series Nick Johnston Signature Atomic White Electric Guitar
 1250826235460;680.0;20;GBP;1;Godin 5th Avenue Kingpin P90 Cognac Burst Hollow Body Archtop Electric Guitar
