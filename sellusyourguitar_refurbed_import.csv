@@ -1,4 +1,8 @@
 product_code;price_gross;vat;currency;stock;name
+1231126261540;310.0;20;GBP;1;Squier Classic Vibe ’70s Stratocaster HSS Black 2020 Electric Guitar
+1021226264181;320.0;20;GBP;1;Squier 40th Anniversary Telecaster Natural 2022 Electric Guitar
+1011226263950;630.0;20;GBP;1;Signature STR1-HB White Japan Electric Guitar
+1271126263150;1210.0;20;GBP;1;Fender American Acoustasonic Telecaster All-Mahogany Natural 2025 Hybrid
 1201126261120;1500.0;20;GBP;1;Fender Eric Clapton Stratocaster Olympic White 2023 Electric Guitar
 1251026253770;1550.0;20;GBP;1;Mike Smith Guitars S-Style Fiesta Red Relic UK Electric Guitar
 1131126259211;370.0;20;GBP;1;Antoria 698M Natural c.1970s Jumbo Electro-Acoustic Guitar Seen in Wonderwall
@@ -143,7 +147,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1251026253720;740.0;20;GBP;1;Hagstrom Nekromant Black Gloss 2025 Left-Handed Electric Bass
 1061026248421;690.0;20;GBP;1;Reverend Double Agent W Italian Purple Electric Guitar
 1301026255221;2250.0;20;GBP;1;Gibson Les Paul Standard Premium Plus Lightburst 2012 Electric Guitar
-1211026252560;790.0;20;GBP;1;Orville EB-3 Cherry 1989 Vintage MIJ Short Scale Electric Bass Guitar
 1101026249320;620.0;20;GBP;1;Taylor 114ce Satin Natural 2012 Electro Acoustic Guitar
 1061026248420;660.0;20;GBP;1;Reverend Jetstream 390 Metallic Alpine 2019 Electric Guitar
 1070326189442;150.0;20;GBP;1;TC Electronic Nova System Floor-Based Electric Guitar Multi-Effects Processor
@@ -212,6 +215,7 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1230926244070;530.0;20;GBP;1;Epiphone Inspired by Gibson J45 Tobacco Sunburst 2024 Electro-Acoustic Guitar
 1100926240611;400.0;20;GBP;1;G&L Tribute Series Legacy 3-Tone Sunburst 2010 Electric Guitar
 1031026247081;510.0;20;GBP;1;Gretsch G5622 Walnut Stain 2021 Semi-Hollow Electric Guitar
+1140926241550;1970.0;20;GBP;1;Warwick Corvette $$ NT Natural Oil 2007 4 String Electric Bass Guitar
 1170926242540;600.0;20;GBP;1;Solar A2.6C Carbon Black Matte 2024 Electric Guitar
 1270926245360;710.0;20;GBP;1;EVH Wolfgang Special Miami Blue 2020 Electric Guitar
 1280926245570;1420.0;20;GBP;1;Burns The Marvin 1964 Reissue Shadows White Electric Guitar
