@@ -2,7 +2,7 @@ product_code;price_gross;vat;currency;stock;name
 ca017617-ffe2-4740-9b5e-05b0a0f81376;1898.0;20;EUR;1;Greco EG800GS Goldtop 1977 P90
 9f041e3e-4ea3-4c24-8f6f-6104a3dc56d9;2531.36;20;EUR;1;Gibson Explorer Gothic I 2000 - Satin Black
 218cf719-7f17-409f-bca5-075315d709c9;1138.8;20;EUR;1;Gibson SG Special 2015 Heritage Cherry - Les Paul 100
-66612867-2cab-49f9-94d5-0aa492006091;2658.24;20;EUR;1;Gibson Explorer '76 Reissue Natural 2004 USA - 
+66612867-2cab-49f9-94d5-0aa492006091;2657.2;20;EUR;1;Gibson Explorer '76 Reissue Natural 2004 USA - 
 05ee035d-d48c-40bd-8e40-42743c379d58;2277.6;20;EUR;1;Gibson SG '62 Reissue 1990 Heritage Cherry - Gold Hardware - USA
 23430fe3-5aa6-458c-b3d3-a121ee042ef4;2784.08;20;EUR;1;Gibson Les Paul Standard Plus Limited Edition 1998 - Heritage Cherry Sunburst
 e2307954-8353-47da-b47f-fc7496f0cf5b;1087.84;20;EUR;1;Greco EG-500B Super Real 1980 - Black - Made in Japan
@@ -15,7 +15,7 @@ ebe602f9-af6e-4902-9f39-9c5ea347e84b;708.24;20;EUR;1;Tokai ALS-48GT Love Rock Go
 8d63690e-0eb4-4e15-bca7-9c25dfb34e3e;2024.88;20;EUR;1;Gibson Flying V '67 Reissue 2005 Ebony - Made in USA - 496R / 500T
 9ef2569e-a04e-4c45-8ee5-c00785c4c062;2784.08;20;EUR;1;Fender American Vintage '62 Jaguar 2008 USA - 3-Color Sunburst - Nitro - G&G Cas
 dd844e9d-dbd5-46b8-8113-3d92b2090e2c;1214.72;20;EUR;1;Greco EG-700 1978 Sunburst - Made in Japan - Maxon U-2000 - FujiGen - Futerał
-d83e8d62-5bec-49fd-adde-1ef19841496b;1392.56;20;EUR;1;ESP Edwards E-LP-STD/P Gold Top
+d83e8d62-5bec-49fd-adde-1ef19841496b;1391.52;20;EUR;1;ESP Edwards E-LP-STD/P Gold Top
 2ce48c1d-75cb-4d1a-b9a0-537c28e91e87;2531.36;20;EUR;1;Gibson Flying V ’67 Reissue 1990 
 96c935cb-d1f2-41b0-b4f8-2b98d34785f6;708.24;20;EUR;1;Victory Amplification V212VH - 2x12 Cabinet - 60W - 16 Ohm - Made in England
 ca1b4bf9-3cc5-4699-b226-053d9c079065;189.28;20;EUR;1;REVV G3 Distortion - Purple - High Gain - 3 Aggression Modes
@@ -24,10 +24,10 @@ bad00282-374e-454f-8001-1a680e5ebd38;32.24;20;EUR;1;Fender ABY Pedal - A/B/Y Swi
 7a3e5aca-3901-4af9-8d6f-e0c1446538e7;607.36;20;EUR;1;Fender Pro Junior IV LTD - 15W All Tube - Jensen P10R Alnico - Lacquered Tweed
 4eda2001-4bab-4538-8035-e7877e979ceb;83.2;20;EUR;1;VOX V860 Volume Pedal - pasywny pedał głośności - Hand-Wired - Tuner Out
 8284a3cb-fa1c-660f-5d92-d92d31dd6126;3163.68;20;EUR;1;Gibson Explorer Vampire Blood Moon Limited Edition 2011
-1dd08f98-c583-8a2e-4586-4170cf6946f8;1392.56;20;EUR;1;"Epiphone Adam Jones Les Paul Custom Art Collection ""Sensation"""
+1dd08f98-c583-8a2e-4586-4170cf6946f8;1391.52;20;EUR;1;"Epiphone Adam Jones Les Paul Custom Art Collection ""Sensation"""
 4347133f-c12e-2c97-3e91-3bdc5bd8da25;759.2;20;EUR;1;Cimar Astra 2083 1979 Made in Japan
 9f57317c-e5b4-7bf1-32f9-514998d54df8;1265.68;20;EUR;1;Tokai LC-60 BB 1982 - Made in Japan - Black Beauty
-f4a1ecd3-60f6-11a3-839b-f7999a93af79;1772.16;20;EUR;1;Epiphone Riviera 1990 - Made in Japan - Terada
+f4a1ecd3-60f6-11a3-839b-f7999a93af79;1771.12;20;EUR;1;Epiphone Riviera 1990 - Made in Japan - Terada
 fc5b9fd9-cbdb-eaa3-cc8c-c121fe05e37e;1011.92;20;EUR;1;Marchis Telecaster Thinline HH c. 1974-1975
 4ad2a5cf-b3f5-6878-a49f-cfca8dadebab;708.24;20;EUR;1;Cimar 1904S Les Paul Custom - 1975-1977 - Made in Japan
 4e578041-7bf4-1c6d-722e-5fb1ab6c0b0e;2024.88;20;EUR;1;ESP Edwards E-AL-166 BLACKY Alexi Laiho Signature
@@ -35,18 +35,18 @@ a1dfb303-ac72-d943-51fc-f53b15628c97;1062.88;20;EUR;1;Edwards E-LP-85CD-JS Les P
 7adea6e3-261a-d853-33a2-e16dcc80fc53;1062.88;20;EUR;1;Greco EG59-45 Mint Collection 1982
 840d4ee7-77be-6e3e-35bd-b7c5bc53c4e7;1645.28;20;EUR;1;Yamaha SG1000 1988 MIJ - Takanaka „Furikake” Style
 46ada73b-7ff8-d5de-68d4-86c2dd256056;2100.8;20;EUR;1;Gibson Flying V ’67 Reissue Cherry 1998
-504ad39e-b242-771f-7180-a3f734594d19;2151.76;20;EUR;1;Gibson Flying V Gothic 1999 – EMG  + case
+504ad39e-b242-771f-7180-a3f734594d19;2150.72;20;EUR;1;Gibson Flying V Gothic 1999 – EMG  + case
 a70c5ab5-84de-1c0a-865d-b6bac986bafe;1087.84;20;EUR;1;Greco SE600N Supersounds 1976 – Natural – Matsumoku – Made in Japan
 70921b9e-c40b-66fb-676a-66a327923960;936.0;20;EUR;1;Fender Japan Jazz Bass JB-45 1993–1994 – Candy Apple Red – Made in Japan
 757ba349-02ec-2cf3-10a6-a17d7901af47;2404.48;20;EUR;1;Gibson Explorer ’76 Reissue 1991 | Seymour Duncan TB-6 / SH-2n | Floyd Rose FRX
 adb34371-fac6-43f9-42e3-0f99e61a1325;1087.84;20;EUR;1;Fender Japan ST57-55 ’57 Stratocaster Reissue 1989 | 2-Tone Sunburst | Made in J
 d35b7f4e-8277-b011-7974-ea20eae94cca;1265.68;20;EUR;1;Tokai TLC60 / LC-60 Love Rock Custom 1984 | Ivory White | Tokai ’57 PAF Model
 f58918b5-0798-dfa8-9132-b3ba9e153a2a;835.12;20;EUR;1;Greco 971 Violin Bass Green Sunburst około 1968 | Made in Japan
-88309b47-7d17-2e22-0f2a-64a26fe26908;1772.16;20;EUR;1;Tokai LC210S/JS-CM BB 2024 | Custom Order | Made in Japan | JS Black
+88309b47-7d17-2e22-0f2a-64a26fe26908;1771.12;20;EUR;1;Tokai LC210S/JS-CM BB 2024 | Custom Order | Made in Japan | JS Black
 be2493e4-5752-3232-03ee-ef9240329f3f;1011.92;20;EUR;1;Fender Japan ST-43 Stratocaster 1993-1994 Black - Made in Japan
 854b81c3-91e6-4d82-1a04-6c25dca716a0;1214.72;20;EUR;1;ESP Edwards E-FV-LTD Black - Made in Japan - Flying V - Edwards Legacy Pickups
 8f9b9d25-b77b-4b9a-dd6e-d7517625724f;708.24;20;EUR;1;Hesu Studio S212 2x12 - Kolumna gitarowa - Hesu Demon - Nowa B-Stock
-6f4e46d4-4eff-699d-2c35-07be19228bf2;1468.48;20;EUR;1;ESP Edwards EP-ST-ASM Platinum Edition
+6f4e46d4-4eff-699d-2c35-07be19228bf2;1467.44;20;EUR;1;ESP Edwards EP-ST-ASM Platinum Edition
 d7906c60-39c8-d12d-0388-d30d59451476;151.84;20;EUR;1;VOX Valvenergy Copperhead Drive VE-CD – Nutube Overdrive / Preamp
 35d5afa0-dfea-6e5e-e15c-eb20ae523c3a;189.28;20;EUR;1;Revv G2 – G Series – High Gain Tube Amp Tone – Kanada
 86f537b3-dba7-056c-4d80-9a3085184c7d;1265.68;20;EUR;1;Epiphone Les Paul Custom LPC-80 – Alpine White – Made in Japan 2001 – FujiGen
@@ -61,7 +61,6 @@ c112a828-1d07-79e9-dd5a-b9bb75e8e4c3;125.84;20;EUR;1;DigiTech Bad Monkey – Tub
 44914a5f-fcec-b8a9-2aff-9d55c43ace8d;100.88;20;EUR;1;Boss PSM-5 Power Supply & Master Switch – Made in Japan
 4fced99a-845f-ea38-e78b-632afc597330;252.72;20;EUR;1;Electro-Harmonix Small Stone Phase Shifter V2 (ok. 1978–1979)
 e869a7d4-f76e-762d-c6cf-ee18912b9389;125.84;20;EUR;1;Ibanez CSL Stereo Chorus – Made in Japan (vintage)
-2dddd9f5-751b-21ac-6106-ecbe7a646a05;125.84;20;EUR;1;Ibanez BE10 Graphic Bass EQ – Made in Japan – lata 80.
 1bbb0cac-1763-b973-a750-1dc9cfe38ec4;125.84;20;EUR;1;Tokai Compressor – Made in Japan | Vintage Analog Compressor | MIJ
 652f7354-fc5d-3482-84f7-2a5c219e838e;60.32;20;EUR;1;Ibanez Soundtank Classic Metal CMS
 c329c57b-5297-a88b-75f6-8344b32d5f7b;328.64;20;EUR;1;Ibanez SS10 Session Man – Made in Japan
