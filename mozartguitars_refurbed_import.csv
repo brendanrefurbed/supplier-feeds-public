@@ -1,6 +1,5 @@
 product_code;price_gross;vat;currency;stock;name
 ca017617-ffe2-4740-9b5e-05b0a0f81376;1914.64;20;EUR;1;Greco EG800GS Goldtop 1977 P90
-218cf719-7f17-409f-bca5-075315d709c9;1149.2;20;EUR;1;Gibson SG Special 2015 Heritage Cherry - Les Paul 100
 66612867-2cab-49f9-94d5-0aa492006091;2681.12;20;EUR;1;Gibson Explorer '76 Reissue Natural 2004 USA - 
 05ee035d-d48c-40bd-8e40-42743c379d58;2298.4;20;EUR;1;Gibson SG '62 Reissue 1990 Heritage Cherry - Gold Hardware - USA
 23430fe3-5aa6-458c-b3d3-a121ee042ef4;2809.04;20;EUR;1;Gibson Les Paul Standard Plus Limited Edition 1998 - Heritage Cherry Sunburst
@@ -15,7 +14,6 @@ ebe602f9-af6e-4902-9f39-9c5ea347e84b;714.48;20;EUR;1;Tokai ALS-48GT Love Rock Go
 9ef2569e-a04e-4c45-8ee5-c00785c4c062;2809.04;20;EUR;1;Fender American Vintage '62 Jaguar 2008 USA - 3-Color Sunburst - Nitro - G&G Cas
 dd844e9d-dbd5-46b8-8113-3d92b2090e2c;1225.12;20;EUR;1;Greco EG-700 1978 Sunburst - Made in Japan - Maxon U-2000 - FujiGen - Futerał
 d83e8d62-5bec-49fd-adde-1ef19841496b;1404.0;20;EUR;1;ESP Edwards E-LP-STD/P Gold Top
-2ce48c1d-75cb-4d1a-b9a0-537c28e91e87;2553.2;20;EUR;1;Gibson Flying V ’67 Reissue 1990 
 96c935cb-d1f2-41b0-b4f8-2b98d34785f6;714.48;20;EUR;1;Victory Amplification V212VH - 2x12 Cabinet - 60W - 16 Ohm - Made in England
 ca1b4bf9-3cc5-4699-b226-053d9c079065;191.36;20;EUR;1;REVV G3 Distortion - Purple - High Gain - 3 Aggression Modes
 60752785-0d74-45b7-9dda-b388dbf263a0;127.92;20;EUR;1;Moresound Bock auf Rock - Overdrive / Boost - Boutique Guitar Pedal
@@ -62,7 +60,6 @@ c112a828-1d07-79e9-dd5a-b9bb75e8e4c3;127.92;20;EUR;1;DigiTech Bad Monkey – Tub
 e869a7d4-f76e-762d-c6cf-ee18912b9389;127.92;20;EUR;1;Ibanez CSL Stereo Chorus – Made in Japan (vintage)
 1bbb0cac-1763-b973-a750-1dc9cfe38ec4;127.92;20;EUR;1;Tokai Compressor – Made in Japan | Vintage Analog Compressor | MIJ
 652f7354-fc5d-3482-84f7-2a5c219e838e;61.36;20;EUR;1;Ibanez Soundtank Classic Metal CMS
-c329c57b-5297-a88b-75f6-8344b32d5f7b;331.76;20;EUR;1;Ibanez SS10 Session Man – Made in Japan
 bbd895ca-e61c-e13f-4d69-0337172645f4;408.72;20;EUR;1;Ibanez FL-303 Flanger – Made in Japan – Vintage Analog Flanger
 f7d823e2-67bc-ed81-29bb-85ac6c59d954;89.44;20;EUR;1;Ibanez LS10 Dual Loop Selector
 d4b8df84-27f9-68f4-70a8-e9d2e0080787;101.92;20;EUR;1;Ibanez DSC10 Digital Chorus
