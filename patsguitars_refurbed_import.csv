@@ -163,7 +163,6 @@ product_code;price_gross;vat;currency;stock;name
 10479750447433;646.91;20;EUR;1;Epiphone Les Paul 1960 Tribute Plus 2003 - Tobacco Burst - Gibson Humbucker
 10465262174537;738.71;20;EUR;1;Epiphone Les Paul 2001 - Nuclear Extreme
 10381546651977;527.03;20;EUR;1;Epiphone Les Paul Custom 2011 - Ebony
-10546584355145;388.79;20;EUR;1;Epiphone Les Paul Standard 2010 - Ebony
 10294084927817;615.59;20;EUR;1;Epiphone Les Paul Standard Limited Edition 2009 - Quilt Top
 9937242030409;1457.99;20;EUR;1;Epiphone SC-450 Scroll 1978 - Natural
 10405130469705;738.71;20;EUR;1;Epiphone Thunderbird T-Bird Pro 2010 - Ebony
@@ -223,6 +222,7 @@ product_code;price_gross;vat;currency;stock;name
 10492747809097;1200.95;20;EUR;1;Fender American Performer Stratocaster HSS 2019 - Aubergine
 10508831555913;1477.43;20;EUR;1;Fender American Professional II Stratocaster 2023 - Sunburst
 10536675443017;1263.59;20;EUR;1;Fender American Special Stratocaster 2015 - Sunburst
+10216615838025;831.59;20;EUR;1;Fender American Stratocaster / Partcaster 2022 2022 - Vintage White
 9997845135689;2915.99;20;EUR;1;Fender American Stratocaster 1982 - Sunburst
 10528479838537;1263.59;20;EUR;1;Fender American Stratocaster – Charcoal Frost Metallic 2006-2007
 10379462148425;1141.55;20;EUR;1;Fender American Telecaster 1995 - Vintage White
@@ -250,7 +250,6 @@ product_code;price_gross;vat;currency;stock;name
 10400821838153;831.59;20;EUR;1;Fender Japan 57 Reissue  Stratocaster 1984-1987 - Sunburst
 10520609063241;971.99;20;EUR;1;Fender Japan 57 Reissue Stratocaster - Black - Heavy Relic
 10423084187977;831.59;20;EUR;1;Fender Japan 57 Reissue Stratocaster 1991-1992 - Sunburst
-10492758851913;923.39;20;EUR;1;Fender Japan 57 Reissue Stratocaster 1993-1994 - Sunburst
 10392689312073;923.39;20;EUR;1;Fender Japan 57 Reissue Stratocaster 1997-2000 - Sunburst
 10398929060169;831.59;20;EUR;1;Fender Japan 57 Reissue Stratocaster 2004-2005 - Sunburst
 10536662073673;874.79;20;EUR;1;Fender Japan 57 Reissue Stratocaster 2006-2008 - Black
@@ -337,7 +336,6 @@ product_code;price_gross;vat;currency;stock;name
 10435554607433;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2013 - Sunburst
 10398918967625;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2014 - Black
 10490032980297;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2014 - Sunburst
-10566228836681;874.79;20;EUR;1;Fender Japan Standard Stratocaster 2014 - Candy Apple Red
 10517444460873;410.39;20;EUR;1;Fender Japan STM-94M Neck
 10470244516169;874.79;20;EUR;1;Fender Japan Stratocaster 1988-1989 - Black
 10492760260937;831.59;20;EUR;1;Fender Japan Stratocaster 1993-1994 - Sunburst
@@ -368,6 +366,8 @@ product_code;price_gross;vat;currency;stock;name
 10575001125193;680.39;20;EUR;1;Fender Mexico Classic 70th Anniversary Stratocaster 2015 - Olympic White
 9989304320329;777.59;20;EUR;1;Fender Mexico FSR Stratocaster 1995 - Vintage White
 10581235794249;1166.39;20;EUR;1;Fender Mexico Geddy Lee Jazz Bass 2022 - Black
+10590165795145;1069.19;20;EUR;1;Fender Mexico Jim Root Telecaster 2010 - Flat White
+10590134403401;971.99;20;EUR;1;Fender Mexico Jim Root Telecaster 2015 - Flat Black
 10470303793481;680.39;20;EUR;1;Fender México Lefthand Stratocaster 2008 - Candy Apple Red
 10573046612297;777.59;20;EUR;1;Fender Mexico Limited Edition Vintera II 70s Stratocaster 2023 - Black
 10435350397257;646.91;20;EUR;1;Fender Mexico Stratocaster 1998-1999 - Black
@@ -385,7 +385,6 @@ product_code;price_gross;vat;currency;stock;name
 10387987005769;1200.95;20;EUR;1;Fender Ritchie Blackmore Signature Stratocaster 2009 - Olympic White
 10392519049545;1200.95;20;EUR;1;Fender Ritchie Blackmore Signature Stratocaster 2009 - Olympic White
 10517439971657;410.39;20;EUR;1;Fender Road Worn 50s Neck
-10544421044553;1069.19;20;EUR;1;Fender Roger Waters Signature Precision Bass 2011 - Black
 10573212778825;631.79;20;EUR;1;Fender Standard Precision Bass 2025 - Candy Apple Red
 10552789500233;145.79;20;EUR;1;Fender Strat Hardcase
 9692652437833;2138.39;20;EUR;1;Fender Telecaster 1976 - Vintage White
@@ -405,7 +404,6 @@ product_code;price_gross;vat;currency;stock;name
 10534999130441;485.99;20;EUR;1;Fernandes FG Jazz Bass 2007 - Sunburst
 10559160680777;583.19;20;EUR;1;Fernandes FGZ-400 1995–2001 - Trans Black
 10502746833225;583.19;20;EUR;1;Fernandes Flying V 1984-1986 - Flames Repaint
-10519164223817;485.99;20;EUR;1;Fernandes FRB-40M Medium Scale Bass 1999-2000 - Metallic Blue
 10518996386121;583.19;20;EUR;1;Fernandes FRB-42 Bass 1997-1999 - Sapphire Blue Gradient
 10520632459593;485.99;20;EUR;1;Fernandes FRP-45 Revolver Bass 1991 - Black
 10550903603529;777.59;20;EUR;1;Fernandes Japan APG-100 1990s - Trans Black
@@ -472,6 +470,7 @@ product_code;price_gross;vat;currency;stock;name
 10551785029961;680.39;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
 10470350160201;646.91;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-1981 - Sunburst
 10552779768137;680.39;20;EUR;1;Fresher Vintage Japan Stratocaster 1970s - Black
+10552778981705;583.19;20;EUR;1;G&L L-2000 Bass 2019 - Natural
 10381691224393;1754.99;20;EUR;1;Gibson 67 Reissue Flying V 2003 - Cherry
 10550809428297;174.95;20;EUR;1;Gibson Bass Case
 10550912778569;2429.99;20;EUR;1;Gibson Chet Atkins Signature SST 1989 - Antique Natural
@@ -502,7 +501,6 @@ product_code;price_gross;vat;currency;stock;name
 10358174122313;878.03;20;EUR;1;Gibson LPJ 2013 - Satin Cherry
 10256705618249;1754.99;20;EUR;1;Gibson Melody Maker DC 1977 - Sunburst
 10528470171977;2624.39;20;EUR;1;Gibson Pete Townshend Signature SG 2001 - Satin Cherry
-10536674230601;1263.59;20;EUR;1;Gibson SG Standard 2019 - Ebony
 10580473184585;1555.19;20;EUR;1;Gibson USA Midtown Signature Bass 2014 - Bullion Gold
 10580338475337;129.59;20;EUR;1;Gibson USA Thunderbird Bass Case
 10520728928585;2332.79;20;EUR;1;Gibson V Firebird 1990 - Cardinal Red
@@ -637,6 +635,7 @@ product_code;price_gross;vat;currency;stock;name
 10536822145353;777.59;20;EUR;1;Jackson Gus G. Signature Star 2025 - Olympic White
 10565874450761;583.19;20;EUR;1;Jackson JS Series Dinky Superstrat 2010-2012 - Metallic Purple
 10565761171785;485.99;20;EUR;1;Jackson JS Series Kelly JS30KE 2004 - Black
+10565583700297;388.79;20;EUR;1;Jackson JS Series King V JS32 2019 - Ivory - Seymour Duncan Black Winter
 10566267175241;777.59;20;EUR;1;Jackson Pro Series Dinky 2002-2006 - Hot Rod Flames
 10565642649929;583.19;20;EUR;1;Jackson RR Randy Rhoads 2010-2011 - Black Silver
 10544289481033;534.59;20;EUR;1;Jackson X Series David Ellefson Signature Kelly Bird IV Bass 2019 - Red Stripe
@@ -712,7 +711,6 @@ product_code;price_gross;vat;currency;stock;name
 10451069862217;2954.87;20;EUR;1;PRS Custom 24 10 Top 2002 - Whale Blue
 10367170576713;2807.99;20;EUR;1;PRS Custom 24 10-Top 1997 - Flamed Maple Grey Black
 10573172638025;3110.39;20;EUR;1;PRS McCarty 10-Top Rosewood Neck 2001 - Charcoal Burst - Cherry Sunburst Refinish
-10231389749577;1185.83;20;EUR;1;PRS S2 Standard 22 - Antique White
 10209927364937;624.23;20;EUR;1;PRS SE Custom 22 2007 - Transparent Black
 10479781970249;646.91;20;EUR;1;PRS SE Custom 24 2009 - Black Cherry
 10379460641097;615.59;20;EUR;1;PRS SE Custom 24 2009 - Trans Black
@@ -801,7 +799,6 @@ product_code;price_gross;vat;currency;stock;name
 10277138202953;527.03;20;EUR;1;Tokai ST Stratocaster Limited Edition 1980s - Candy Apple Red
 10435583803721;554.03;20;EUR;1;Tokai Super Edition SD-40 Stratocaster 1985-1986 - Candy Apple Red
 10366179115337;615.59;20;EUR;1;Tokai Super Edition Stratocaster 1982 - Black
-10479787934025;646.91;20;EUR;1;Tokai Super Edition Stratocaster 1983-1985 - Candy Apple Red
 10305872363849;97.19;20;EUR;1;Tokai TXC-1 Exciter Effektpedal - Japan
 10209921794377;777.59;20;EUR;1;Trinity by Relish - Metallic Blue
 10164956856649;2429.99;20;EUR;1;Valley Arts Guitar Custom Pro 1985-1986 - Sunburst
@@ -868,6 +865,7 @@ product_code;price_gross;vat;currency;stock;name
 10423061938505;646.91;20;EUR;1;Yamaha Japan Super R‘nroller 400 Stratocaster 1976-1979 - Natural
 10566257574217;680.39;20;EUR;1;Yamaha Japan Super R‘nroller Stratocaster 1977-1979 - Sunburst
 10412974571849;646.91;20;EUR;1;Yamaha Japan Super R’nroller 400S Stratocaster 1970-1972 - Natural
+10590034854217;777.59;20;EUR;1;Yamaha Lord Player LP400 Les Paul 1984-1985 - Tobacco Sunburst
 10559169069385;583.19;20;EUR;1;Yamaha MB Motion Bass 1987 - Natural
 10366142546249;615.59;20;EUR;1;Yamaha MG-K 1990 - Cream White
 10458555679049;554.03;20;EUR;1;Yamaha Motion B MB-III PJ Super Edition Bass 1988-1989 - Pearl White
