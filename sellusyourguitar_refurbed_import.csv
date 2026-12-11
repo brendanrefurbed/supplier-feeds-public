@@ -1,5 +1,11 @@
 product_code;price_gross;vat;currency;stock;name
-1011226263970;440.0;20;GBP;1;Hagstrom Super Swede Dark Storm 2025 Electric Guitar
+1281126263341;290.0;20;GBP;1;Schecter C-4 Standard Charcoal Satin 2024 Electric Bass
+1081226265700;2050.0;20;GBP;1;Gibson Slash J-45 Vermillion Burst 2022 Electro-Acoustic Guitar
+1081226265701;1970.0;20;GBP;1;Gibson Slash Les Paul Standard November Burst 2022 Electric Guitar
+1071126257291;240.0;20;GBP;1;Squier Danish Pete FSR Purple 2019 Telecaster Electric Guitar
+1220626218202;210.0;20;GBP;1;Jet Guitars JS-480 Violet Electric Guitar
+1031226264451;450.0;20;GBP;1;Cordoba Stage Garnet 2023 Electro Nylon String Guitar
+1231126261710;310.0;20;GBP;1;Sterling by Music Man S.U.B. Series Axis AX3S White Electric Guitar
 1061226265230;910.0;20;GBP;1;Jackson Pro Plus Pure Metal Ltd Ed. Soloist SL1A Satin Black 2025 Electric Guita
 1231126261980;1780.0;20;GBP;1;Rickenbacker 330 Jetglo 2003 Semi-Hollow Electric Guitar
 1230626218411;230.0;20;GBP;1;Epiphone 1963 EJ-45 Vintage Sunburst 2014 Acoustic Guitar
@@ -82,7 +88,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1091126257893;600.0;20;GBP;1;Taylor 114e Natural Satin 2014 Electro Acoustic Guitar
 1091126257897;540.0;20;GBP;1;Faith Natural Series Neptune Natural 2016 Baby Jumbo Acoustic Guitar
 1301026255320;680.0;20;GBP;1;Gretsch Synchromatic G100e Satin Black 2013 Archtop Electric Guitar
-1161126260010;790.0;20;GBP;1;EVH Wolfgang Special Ivory 2018 Electric Guitar
 1121126258990;1130.0;20;GBP;1;PJD Guitars Woodford Standard Rose Gold Left Handed Electric Guitar
 1091126257900;510.0;20;GBP;1;Alvarez MG60ce Shadowburst 2025 Grand Auditorium Electro-Acoustic Guitar
 1131126259260;630.0;20;GBP;1;Magneto Velvet Deluxe VV-4400 Sunset Gold Silk 2023 Electric Guitar
@@ -94,7 +99,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1181126260472;910.0;20;GBP;1;Yamaha SA800 Wine Red 1983 Semi-Hollow Electric Guitar
 1140726223540;400.0;20;GBP;1;Epiphone EJ-200sce Vintage Natural 2019 Jumbo Electro-Acoustic Guitar
 1081126257630;340.0;20;GBP;1;Ovation Celebrity Deluxe CP247 Transparent Green Quilt c.2005 Acoustic Guitar
-1010726220654;300.0;20;GBP;1;Cort Classic Rock CR250 Antique Amber 2021 Electric Guitar
 1220626218204;290.0;20;GBP;1;Jet Guitars JL-500 Gold Top Electric Guitar
 1141126259471;370.0;20;GBP;1;Hamer X Series Sunburst Q/T Quilted Maple Electric Guitar
 1181126260471;970.0;20;GBP;1;Fender American Standard Telecaster 3-Colour Sunburst 2010 Electric Guitar
@@ -280,7 +284,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1180826232770;930.0;20;GBP;1;Gordon Smith Classic T Deluxe Cherry Burst 2017 Electric Guitar
 1250826235360;670.0;20;GBP;1;Sterling by Music Man LK100D Luke Blue Electric Guitar w/ Upgraded PU's
 1310526212341;370.0;20;GBP;1;Eastman PCH1-GACE Thermo-Cure Natural 2021 Electro Acoustic Guitar
-1180826232760;570.0;20;GBP;1;Taylor 114e Grand Auditorium Satin Natural 2022 LH Electro-Acoustic Guitar
 1130526208103;280.0;20;GBP;1;Rapier 33 Fiesta Red 3 Pickup Electric Guitar
 1180826233100;2140.0;20;GBP;1;Excelsior Super King Gloss Natural 2009 Hand Made Acoustic Guitar
 1270726226803;310.0;20;GBP;1;Orange Dark Terror 15W Hi-Gain Lunchbox Portable All-Valve Guitar Amplifier Head
@@ -405,6 +408,7 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1170326192308;670.0;20;GBP;1;Aria Pro II PE-460 Sunburst 1980 Vintage MIJ Electric Guitar
 1020426197092;1160.0;20;GBP;1;Fender American Deluxe Fat Stratocaster HSS Crimson Red Transparent 2001
 1300326196101;500.0;20;GBP;1;Hofner Congress Brown Sunburst 1966 Hollow Body Acoustic Guitar
+1230326193860;1490.0;20;GBP;1;Fender American Vintage II '57 Stratocaster Vintage Blonde 2023 Electric Guitar
 1270326195160;3200.0;20;GBP;1;PRS 513 10 Top Matteo Mist 2009 Electric Guitar
 1060226179700;470.0;20;GBP;1;Peavey Impact Milano Transparent Amber 1994 Electric Guitar
 1180226183857;1550.0;20;GBP;1;Hofner Jazzica Sunburst (Refin.) Archtop Hollow Body Electric Guitar
