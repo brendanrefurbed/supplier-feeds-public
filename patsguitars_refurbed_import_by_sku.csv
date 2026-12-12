@@ -62,7 +62,6 @@ x00283;116.63;20;EUR;1;Boss OD-2 Turbo Over Drive Effektpedal - Japan
 x00282;97.19;20;EUR;1;Boss OD-2 Turbo Over Drive Effektpedal - Taiwan
 x00279;97.19;20;EUR;1;Boss OD-2 Turbo Over Drive Effektpedal - Taiwan
 YX37945;97.19;20;EUR;1;Boss OS-2 Over Drive/Distortion Effektpedal - Taiwan
-WV95511_52;77.75;20;EUR;1;Boss Overdrive / Distortion OS-2 Effektpedal
 ZE17323_52;77.75;20;EUR;1;Boss Overdrive / Distortion OS-2 Effektpedal
 ZB20127_52;77.75;20;EUR;1;Boss Overdrive/Distortion OS-2 Effektpedal
 x00285;77.75;20;EUR;1;Boss PSM-5 Power Supply & Master Switch Effektpedal
@@ -83,6 +82,7 @@ X00030;971.99;20;EUR;1;Ceriatone Big Deluxe / American Classics 5x3 Amp Head
 0467_52;77.75;20;EUR;1;Cerulean Amp Overdrive Effektpedal
 013522_54;680.39;20;EUR;1;Charvel by Jackson CDS Superstrat 1992 - Blue Burst
 C105905;680.39;20;EUR;1;Charvel by Jackson CDS-38 1991 - Magenta Burst
+385279_51;583.19;20;EUR;1;Charvel by Jackson CSB-055 Bass 1993 - Midnight Purple
 1011875;460.07;20;EUR;1;Charvel by Jackson HSS Superstrat 1989-1991 - Black
 385818_51;680.39;20;EUR;1;Charvel by Jackson MIJ 4-String Bass 1991–1995 - Black
 1011707;473.03;20;EUR;1;Charvel by Jackson Superstrat - Red
@@ -98,7 +98,6 @@ A02368_54;971.99;20;EUR;1;Claim Sonor 1980s - White
 210137485;2527.19;20;EUR;1;Cole Clark FL2EC-BLBL-SUN 2021 - Natural Sunburst
 x00177;136.07;20;EUR;1;Collins Stratocaster - Black
 I091017;615.59;20;EUR;1;CoolZ Japan Fujigen Stratocaster 2009 - Black
-H100244;615.59;20;EUR;1;CoolZ Japan Fujigen Stratocaster 2010 - Classic White
 D120010;615.59;20;EUR;1;CoolZ Japan Fujigen Stratocaster 2012 - Metallic Blue
 K070048_54;738.71;20;EUR;1;CoolZ Japan Les Paul 2007 - Natural Flametop
 H160725_54;646.91;20;EUR;1;CoolZ Japan Telecaster 2016 - Black
@@ -137,7 +136,6 @@ US13030653;583.19;20;EUR;1;Dean Vendetta 2013 - Teatro de La Muerte Graphic
 W1801811;1166.39;20;EUR;1;D‘Angelico Excel SS 2018 - Trans Black
 ED0717415_54;1457.99;20;EUR;1;Edwards by ESP E-AL-128 Alexi Laiho Signature Sawtooth 2007 - Black
 0435_51;680.39;20;EUR;1;Edwards by ESP E-J-78TV Bass 1995-2002 - Red
-ED1529554;1360.79;20;EUR;1;Edwards by ESP E-SA-125LTS 2015 - Cherry
 x00383_54;923.39;20;EUR;1;Edwards by ESP Stratocaster 2004-2010 - Surf Green
 0498_51;874.79;20;EUR;1;Edwards E-FR-140B Forest Bass - Natural
 ED1350363;1016.27;20;EUR;1;Edwards Japan E-SR-Kellog Hi-STANDARD KEN YOKOYAMA Signature 2013 - Orange Tiger
@@ -243,6 +241,7 @@ MJT28_55;323.99;20;EUR;1;Fender Jaguar Neck
 S029392;878.03;20;EUR;1;Fender Japan 52 Reissue Telecaster 1994-1995 - Fotoflame - Butterscotch Blonde
 S021503;1108.07;20;EUR;1;Fender Japan 52 Reissue Telecaster 1994-1995 - Natural
 V010333_54;1166.39;20;EUR;1;Fender Japan 52 Reissue Telecaster 1996 - Natural - Fotoflame
+R092287_51;1166.39;20;EUR;1;Fender Japan 54 Reissue Precision Bass 2004-2005 - Teal Metallic
 I037634;971.99;20;EUR;1;Fender Japan 54 Reissue Stratocaster 1989-1990 - Black
 E760307_54;874.79;20;EUR;1;Fender Japan 557K Stratocaster 1984-1987 - Sunburst
 E826301_54;831.59;20;EUR;1;Fender Japan 57 Reissue  Stratocaster 1984-1987 - Sunburst
@@ -254,16 +253,14 @@ S008913_54;874.79;20;EUR;1;Fender Japan 57 Reissue Stratocaster 2006-2008 - Blac
 S027449_54;874.79;20;EUR;1;Fender Japan 57 Reissue Stratocaster 2006-2008 - Black
 L001770;746.27;20;EUR;1;Fender Japan 60s Reissue Stratocaster 1991-1992 - Sunburst
 O065014_51;831.59;20;EUR;1;Fender Japan 62 Reissue Jazz Bass - Trans Blue - matching Headstock
-O078032_54;831.59;20;EUR;1;Fender Japan 62 Reissue Jazz Bass 1997-2000 - Sunburst
-R096639_51;831.59;20;EUR;1;Fender Japan 62 Reissue Jazz Bass 2004-2005 - Old Candy Apple Red
 P083098;831.59;20;EUR;1;Fender Japan 62 Reissue Mini Stratocaster 1993-1994 - Vintage White
 N042255_54;874.79;20;EUR;1;Fender Japan 62 Reissue Stratocaster 1993-1994 - Black
 N036197;831.59;20;EUR;1;Fender Japan 62 Reissue Stratocaster 1993-1994 - Satin Sunburst - MOD
 N029284_54;971.99;20;EUR;1;Fender Japan 62 Reissue Stratocaster 1993-1994 - Sunburst
 S032778_54;1263.59;20;EUR;1;Fender Japan 66 Reissue Jaguar 2006-2008 - Sunburst
 O054523_54;1360.79;20;EUR;1;Fender Japan 66 Reissue Jazzmaster 1997-2000 - Sunburst
-O051687_54;1360.79;20;EUR;1;Fender Japan 66 Reissue Jazzmaster 1997-2000 - Sunburst
 U028524_54;1263.59;20;EUR;1;Fender Japan 69 Reissue Mustang 1995-1996 - Candy Apple Red
+R060451_54;1263.59;20;EUR;1;Fender Japan 69 Reissue Mustang 2004-2005 - Vintage White
 T096487_54;1200.95;20;EUR;1;Fender Japan 69 Reissue Mustang 2005 - Sunburst
 JD14006046_54;1108.07;20;EUR;1;Fender Japan 69 Reissue Mustang 2014 - Candy Apple Red - matching Headstock
 E010690;965.51;20;EUR;1;Fender Japan 72 Reissue Stratocaster 1984-1987 - Heavy Relic Sunburst
@@ -276,6 +273,7 @@ G002529_54;831.59;20;EUR;1;Fender Japan AST Stratocaster 1987-1988 - Black
 G014988_54;831.59;20;EUR;1;Fender Japan AST-M Stratocaster 1987-1988 - Sunburst
 N014398_54;874.79;20;EUR;1;Fender Japan AST-M Stratocaster 1993-1994 - Candy Apple Red
 JD16020100_54;923.39;20;EUR;1;Fender Japan C70ST Stratocaster 2016 - Black
+E799925_54;874.79;20;EUR;1;Fender Japan CST-50M Stratocaster 1984-1987 - Textured Pink Sparkle Refinish
 L000026_54;923.39;20;EUR;1;Fender Japan CTL-50M Telecaster 1991-1992 - Black
 U038695_51;874.79;20;EUR;1;Fender Japan Jazz Bass Standard 1995-1996 - Sunburst
 O051050_51;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Black
@@ -332,6 +330,7 @@ JD12013868_54;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2012 - Candy Appl
 JD13005136_54;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2013 - Sunburst
 JD14018201_54;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2014 - Black
 JD14010253_54;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2014 - Sunburst
+U040783_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 2010-2012 - Candy Apple Red
 MJT23_55;410.39;20;EUR;1;Fender Japan STM-94M Neck
 H035968_54;874.79;20;EUR;1;Fender Japan Stratocaster 1988-1989 - Black
 N028501_54;831.59;20;EUR;1;Fender Japan Stratocaster 1993-1994 - Sunburst
@@ -383,6 +382,7 @@ MSZ9316714;1200.95;20;EUR;1;Fender Ritchie Blackmore Signature Stratocaster 2009
 MJT27_55;410.39;20;EUR;1;Fender Road Worn 50s Neck
 ICF25013288_51;631.79;20;EUR;1;Fender Standard Precision Bass 2025 - Candy Apple Red
 0484_54;145.79;20;EUR;1;Fender Strat Hardcase
+0530_54;161.99;20;EUR;1;Fender Stratocaster Hardcase
 7624367;2138.39;20;EUR;1;Fender Telecaster 1976 - Vintage White
 S835481;2807.99;20;EUR;1;Fender Telecaster 1979 - White Blonde
 CC00071854;404.99;20;EUR;1;Fender Telecoustic 2000 - Candy Apple Red
@@ -412,7 +412,6 @@ x00389_51;583.19;20;EUR;1;Fernandes Japan FRB-60 Bass - White
 0453_51;583.19;20;EUR;1;Fernandes Japan FRB-70 Medium Scale Bass 1987-1989 - Red
 0514_54;485.99;20;EUR;1;Fernandes Japan FST-55 Superstrat 1990 - Metallic Blue
 0519_51;485.99;20;EUR;1;Fernandes Japan Revolver FRB-40 Bass 1993-1997 - Black
-L048692_54;554.03;20;EUR;1;Fernandes Japan Superstrat 1986 - White
 Y02408;874.79;20;EUR;1;Fernandes Japan TE-95HT 1980 - Hotei Model
 L084098_54;554.03;20;EUR;1;Fernandes Japan The Function HSS Stratocaster 1987 - Black
 L084412_54;583.19;20;EUR;1;Fernandes Japan The Function Stratocaster 2008 - Red
@@ -457,15 +456,15 @@ FRE-000125-11_54;971.99;20;EUR;1;Framus Hollywood Double Cat 2011 - Red Burst
 x00368_54;646.91;20;EUR;1;Franpton Vintage Thinline Telecaster - Natural
 L845_52;77.75;20;EUR;1;Frederic Effects Grumbly Wol Distortion Fuzz Effektpedal
 x00234;69.97;20;EUR;1;Freedom Custom Guitar Research A/B Switch Box Pedal - Japan
-0701_51;680.39;20;EUR;1;Fresher Japan Personal Jazz Bass 1970s - Black
+0701_51;583.19;20;EUR;1;Fresher Japan Personal Jazz Bass 1970s - Black
 x00501_54;388.79;20;EUR;1;Fresher Japan Straighter Vintage Stratocaster 1970s - Sunburst - defekt
-x00371_54;738.71;20;EUR;1;Fresher Japan Vintage Les Paul 1970s - Cherry Sunburst
-x00400_54;646.91;20;EUR;1;Fresher Japan Vintage Stratocaster 1970s - Sunburst
-x00367_54;646.91;20;EUR;1;Fresher Japan Vintage Stratocaster Straighter 1970s - Vintage White
-0450_54;680.39;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
-0449_54;680.39;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
-x00374_54;646.91;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-1981 - Sunburst
-0461_54;680.39;20;EUR;1;Fresher Vintage Japan Stratocaster 1970s - Black
+x00371_54;680.39;20;EUR;1;Fresher Japan Vintage Les Paul 1970s - Cherry Sunburst
+x00400_54;583.19;20;EUR;1;Fresher Japan Vintage Stratocaster 1970s - Sunburst
+x00367_54;583.19;20;EUR;1;Fresher Japan Vintage Stratocaster Straighter 1970s - Vintage White
+0450_54;583.19;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
+0449_54;583.19;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
+x00374_54;583.19;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-1981 - Sunburst
+0461_54;583.19;20;EUR;1;Fresher Vintage Japan Stratocaster 1970s - Black
 190508820_51;583.19;20;EUR;1;G&L L-2000 Bass 2019 - Natural
 03513326;1754.99;20;EUR;1;Gibson 67 Reissue Flying V 2003 - Cherry
 0487_51;174.95;20;EUR;1;Gibson Bass Case
@@ -483,6 +482,7 @@ x00374_54;646.91;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-198
 82222561;1580.03;20;EUR;1;Gibson J-45 Deluxe 1982 - Vintage Sunburst
 140082932_54;1662.11;20;EUR;1;Gibson Les Paul Classic 2014 - Ebony
 83390502;3071.51;20;EUR;1;Gibson Les Paul Deluxe 1980 - Natural
+0532_52;215.99;20;EUR;1;Gibson Les Paul Hardcase Gold
 160084932;1141.55;20;EUR;1;Gibson Les Paul Junior 2016 - Vintage Sunburst
 150054814_2_54;1749.59;20;EUR;1;Gibson Les Paul Less Plus 2015 - Tobacco Sunburst
 00091628;1141.55;20;EUR;1;Gibson Les Paul Special 2001 - Red
@@ -496,6 +496,7 @@ x00374_54;646.91;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-198
 100431485;878.03;20;EUR;1;Gibson LPJ 2013 - Satin Cherry
 72597187;1754.99;20;EUR;1;Gibson Melody Maker DC 1977 - Sunburst
 03061610_54;2624.39;20;EUR;1;Gibson Pete Townshend Signature SG 2001 - Satin Cherry
+0533_52_51;161.99;20;EUR;1;Gibson USA SG Bass Case
 0521_52;129.59;20;EUR;1;Gibson USA Thunderbird Bass Case
 91990732_54;2332.79;20;EUR;1;Gibson V Firebird 1990 - Cardinal Red
 012260414;2631.95;20;EUR;1;Gibson Vegas High Roller 2006 - Felt Green
@@ -504,7 +505,6 @@ x00374_54;646.91;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-198
 24904AA;1166.39;20;EUR;1;Godin Artisan TC 1993-1994 - Tobacco Sunburst
 0434;971.99;20;EUR;1;Godin LGX 1996-1999 - Cognac Burst
 99383460;831.59;20;EUR;1;Godin Radiator 1999 - Blue Pearloid
-750416;665.27;20;EUR;1;Greco 303 Akustik 1975 - Cherry Sunburst
 x00120;790.55;20;EUR;1;Greco EG Les Paul 1970s - Cherry Sunburst
 x00395_54;646.91;20;EUR;1;Greco EG Les Paul 1970s - Cherry Sunburst
 x00316;701.99;20;EUR;1;Greco EG Les Paul 1970s - Ebony
@@ -570,6 +570,7 @@ x00354;277.55;20;EUR;1;Harley Benton Hybrid Telecaster - Black
 0500;291.59;20;EUR;1;Harley Benton Progressive Line L-1000 - White
 x00381_54;462.23;20;EUR;1;Heavy Relic Stratocaster - Fiesta Red
 x00393_54;462.23;20;EUR;1;Heavy Relic Stratocaster - Red
+E201448_54;874.79;20;EUR;1;History CV-TV/M Telecaster 2020 - Natural
 D201042_54;831.59;20;EUR;1;History Japan CV-SV/R Stratocaster 2020 - Shell Pink
 B020473_54;680.39;20;EUR;1;History Japan Mini Stratocaster 2002 - Gunmetal Grey
 A050165_54;646.91;20;EUR;1;History Japan Stratocaster HSS 2005 - Candy Apple Red
@@ -584,13 +585,11 @@ E503192_54;583.19;20;EUR;1;Hurricane by Morris Eva Explorer 1985 - Vintage White
 S09011917;369.35;20;EUR;1;Ibanez ART80 2009 - Black
 S06044861;615.59;20;EUR;1;Ibanez Artcore AGS83B-ATF-12-01 2006 - Natural Burst
 B797218;3401.99;20;EUR;1;Ibanez Artist 2700 1979 - Natural
-D850261;1385.63;20;EUR;1;Ibanez DT-450 Destroyer II 1985 - Black
 C9063653_51;554.03;20;EUR;1;Ibanez EDB 605 Ergodyne 5-String Bass 1999 - Gray Pewter
 S14110976;833.36;20;EUR;1;Ibanez EKM10T-WRD-12-01 2014 - Wine Red
 C01092389_51;646.91;20;EUR;1;Ibanez Ergodyne EDA905 5 String Bass 2001 - Titanium Silver
 3041894;369.35;20;EUR;1;Ibanez EX Series EX170L Lefthand 1993 - Black
 S93120586;388.79;20;EUR;1;Ibanez Ghostrider GR320 1993 - Black
-I040507697;145.79;20;EUR;1;Ibanez GIO GRG170DX 2004 - Black
 041216434_54;145.79;20;EUR;1;Ibanez GIO GSA60 2004 - Jewel Blue
 J051152658_54;145.79;20;EUR;1;Ibanez GIO GSA60 2005 - Jewel Blue
 F509303;680.39;20;EUR;1;Ibanez Japan RG370 1995 - Black
@@ -702,7 +701,7 @@ QEF60238;264.59;20;EUR;1;Peavey Generation EXP 2003-2005 - Sunburst
 129301_51;874.79;20;EUR;1;Phantom Mephisto 4-String Fretless Bass - Natural - Handmade in Germany
 271754_54;2954.87;20;EUR;1;PRS Custom 24 10 Top 2002 - Whale Blue
 271751;2807.99;20;EUR;1;PRS Custom 24 10-Top 1997 - Flamed Maple Grey Black
-H00769;624.23;20;EUR;1;PRS SE Custom 22 2007 - Transparent Black
+13S2002449;1457.99;20;EUR;1;PRS S2 Mira 2013 - Vintage Cherry
 K09639_54;646.91;20;EUR;1;PRS SE Custom 24 2009 - Black Cherry
 J14073;615.59;20;EUR;1;PRS SE Custom 24 2009 - Trans Black
 J07929;615.59;20;EUR;1;PRS SE Custom 24 2009 - Whale Blue
@@ -710,9 +709,9 @@ M04169;671.75;20;EUR;1;PRS SE Custom 24 2012 - Cherry Red
 E05553;646.91;20;EUR;1;PRS SE EG 2004 - Metallic Blue
 E100314;971.99;20;EUR;1;PRS SE Mark Holcomb SVN 7-String 2022 - Holcomb Blue Burst
 E108215_54;831.59;20;EUR;1;PRS SE McCarty 594 2022 - Faded Blue
-13S2002449;1457.99;20;EUR;1;PRS SE Mira 2020-2023 - Vintage Cherry
 F02530;615.59;20;EUR;1;PRS SE Standard 2005 - Camo
 K22703;711.71;20;EUR;1;PRS SE Zach Myers Signature 2010 - Royal Blue
+0531_52;151.19;20;EUR;1;Roadtour Hardcase
 122889;58.31;20;EUR;1;Rocktek DIR-01 Distortion Effektpedal
 x00387_56;554.03;20;EUR;1;Samick EP-SA/ST 1990-1995 - Sunburst
 x00296;615.59;20;EUR;1;Samick Korea EPSA-WR Casino 1990s - Cherry Red
@@ -779,6 +778,7 @@ L23750_54;738.71;20;EUR;1;Tokai Japan Limited Edition ST-33 Stratocaster 1985 - 
 2103676_54;777.59;20;EUR;1;Tokai Japan SS Silver Star Stratocaster 1982 - Black
 4044300_54;874.79;20;EUR;1;Tokai Japan SS Silver Star Stratocaster 1984 - Candy Apple Red
 5045347_54;874.79;20;EUR;1;Tokai Japan SS Silver Star Stratocaster 1985 - Vintage White
+210166_54;680.39;20;EUR;1;Tokai Japan Super Edition HSS Stratocaster 1986 - Olympic White
 113713_54;680.39;20;EUR;1;Tokai Japan Super Edition Stratocaster 1986 - Candy Apple Red
 3028729;583.19;20;EUR;1;Tokai Japan SX-65 1983 - Metallic Red
 4018977;527.03;20;EUR;1;Tokai LBX Electric Bass 1984 - Metallic Red
@@ -797,7 +797,6 @@ VA0117;2429.99;20;EUR;1;Valley Arts Guitar Custom Pro 1985-1986 - Sunburst
 00059-1224;583.19;20;EUR;1;Victory Amplifiers Sheriff 212 Cabinet
 40004970_54;462.23;20;EUR;1;Vintage Flying V 2014 - Black
 x00182;64.79;20;EUR;1;Vintage Guitar Magazine Price Guide 2026 – Offizieller Gitarren-Preisführer
-122050637;388.79;20;EUR;1;Vintage ICON V120MRGHB 2022 - Distressed Gun Hill Blue
 x00243;87.47;20;EUR;1;VOCU Magic Mic Room Microphone Preamp Pedal
 S2000078;878.03;20;EUR;1;VOX Bobcat BC-S66 2020 - Sunburst
 005170;139.96;20;EUR;1;VOX Joe Satriani Signature JS-DS Satchurator Distortion Effect Pedal - Japan
