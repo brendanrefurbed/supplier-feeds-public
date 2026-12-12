@@ -1,4 +1,13 @@
 product_code;price_gross;vat;currency;stock;name
+1091226266000;730.0;20;GBP;1;Ibanez PWN10 Black Stain 2016 Electric Guitar
+1101226266300;280.0;20;GBP;1;OLP MM1 Black Sparkle Music Man Axis-Style Electric Guitar
+1091226265941;340.0;20;GBP;1;Tokai Love Rock Cherry Sunburst 2008 Left-Handed Electric Guitar
+1021226264300;650.0;20;GBP;1;Epiphone Tony Iommi SG Special Vintage Cherry Gloss 2022 Electric Guitar
+1231126261600;1310.0;20;GBP;1;PJD St John Standard Black 2021 Electric Guitar
+1071226265341;980.0;20;GBP;1;Jose Ramirez 1NE Cedar Gloss Natural 2010 Spanish Classical Guitar
+1231126261601;1710.0;20;GBP;1;PRS NF53 Black Gloss 2024 Electric Guitar
+1041126256585;230.0;20;GBP;1;Cort Action Deluxe V Cherry Red Sunburst 2013 5-String Electric Bass Guitar
+1050626213610;230.0;20;GBP;1;Epiphone Ltd Ed. Les Paul Special P90 Satin Worn Cherry 2014 Electric Guitar
 1281126263341;290.0;20;GBP;1;Schecter C-4 Standard Charcoal Satin 2024 Electric Bass
 1081226265700;2050.0;20;GBP;1;Gibson Slash J-45 Vermillion Burst 2022 Electro-Acoustic Guitar
 1081226265701;1970.0;20;GBP;1;Gibson Slash Les Paul Standard November Burst 2022 Electric Guitar
@@ -8,7 +17,6 @@ product_code;price_gross;vat;currency;stock;name
 1231126261710;310.0;20;GBP;1;Sterling by Music Man S.U.B. Series Axis AX3S White Electric Guitar
 1061226265230;910.0;20;GBP;1;Jackson Pro Plus Pure Metal Ltd Ed. Soloist SL1A Satin Black 2025 Electric Guita
 1231126261980;1780.0;20;GBP;1;Rickenbacker 330 Jetglo 2003 Semi-Hollow Electric Guitar
-1230626218411;230.0;20;GBP;1;Epiphone 1963 EJ-45 Vintage Sunburst 2014 Acoustic Guitar
 1031226264460;2870.0;20;GBP;1;Martin OM-28E Re-Imagined Natural Gloss 2025 Electro Acoustic Guitar
 1251126262460;710.0;20;GBP;1;Schecter Diamond Series C-1 Classic Antique 2005 Left-Handed Electric Guitar
 1011226263920;3310.0;20;GBP;1;Rickenbacker 4001 Burgundyglo 1975 Electric Bass
@@ -129,12 +137,10 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1301026255440;1130.0;20;GBP;1;Taylor 214ce-K DLX Koa Deluxe 2025 Grand Auditorium Electro-Acoustic Guitar
 1041126256840;1310.0;20;GBP;1;Fender Ltd Ed Lightweight Ash American Professional Stratocaster 2019 Guitar
 1311026255520;1590.0;20;GBP;1;Fender American Vintage '52 Telecaster Butterscotch 2005-07 Electric Guitar
-1071126257403;1710.0;20;GBP;1;PRS Fiore Lilac Satin Nitro 2025 USA Electric Guitar
 1071126257402;2160.0;20;GBP;1;Atkin The Sixty Three Aged Nitro 3-Tone Sunburst 2022 Electric Guitar
 1121026249790;1700.0;20;GBP;1;Gibson Les Paul '100' Deluxe Goldtop 2015 Electric Guitar
 1171026251611;1080.0;20;GBP;1;Dr Z Z 28 All Valve Combo Amplifier
 1231026253370;1660.0;20;GBP;1;Gibson Les Paul Classic HP Cherry Sunburst 2017 Electric Guitar
-1051126257020;1780.0;20;GBP;1;Gibson Les Paul Standard 60’s Unburst 2020 Electric Guitar
 1270926245350;510.0;20;GBP;1;Gretsch G5120 Electromatic Vintage Sunburst 2011 Hollow-Body Electric Guitar
 1011225158951;870.0;20;GBP;1;Tokai FA-70 Vintage Sunburst Hollow-Body Electric Guitar
 1011126255770;570.0;20;GBP;1;Solar A2.6FRPN Canibalismo Pink Neon Matte 2025 Electric Guitar
