@@ -46,7 +46,7 @@ product_code;price_gross;vat;currency;stock;name
 10599686996297;583.19;20;EUR;1;BC Rich ASM-1 Superstrat 2009 - Pearl Black
 10580306461001;680.39;20;EUR;1;BC Rich Bich Platinum Pro 2002 - Onyx
 10550821093705;680.39;20;EUR;1;BC Rich Body Art Collection ASM 2003 - The Deceiver
-10599653540169;583.19;20;EUR;1;BC Rich Mockingbird Bass 2001 - Black
+10599653540169;583.19;20;EUR;1;BC Rich Eagle Bass 2001 - Black
 10549494350153;680.39;20;EUR;1;BC Rich Mockingbird Body Art Collection 2004 - Forty Lashes
 10589946052937;680.39;20;EUR;1;BC Rich NJ Series Beast 2008-2009 - Onyx
 10211522937161;184.67;20;EUR;1;Blackstar HTV-112 1x12 Lautsprecher Cabinet 80W
@@ -56,7 +56,6 @@ product_code;price_gross;vat;currency;stock;name
 10381603438921;615.59;20;EUR;1;Blade Levinson Stratocaster 1989 - Black
 10305868071241;145.79;20;EUR;1;Boss CE-3 Chorus Effektpedal - Japan
 10305838547273;116.63;20;EUR;1;Boss CS-3 Compression Sustainer Effektpedal - Japan
-10305799258441;97.19;20;EUR;1;Boss DS-1 Distortion Effektpedal - Taiwan
 10305860436297;97.19;20;EUR;1;Boss DS-1 Distortion Effektpedal - Taiwan
 10305876656457;77.75;20;EUR;1;Boss FV-50 L Effektpedal
 10305862435145;97.19;20;EUR;1;Boss GE-7B Bass Equalizer Effektpedal - Taiwan
@@ -130,7 +129,6 @@ product_code;price_gross;vat;currency;stock;name
 10551784538441;583.19;20;EUR;1;Dean Eric Peterson Signature 2015 - The Hunter Ev
 10552784585033;388.79;20;EUR;1;Dean Evo Dragster 2008 - Hot Rod Flames
 10551781228873;680.39;20;EUR;1;Dean Michael Amott Signature 2013 - Tyrant  X Splatter
-10554104021321;680.39;20;EUR;1;Dean Michael Batio Signature MAB4 2012 - Gauntlet Snakes Graphic
 10349682524489;350.99;20;EUR;1;Dean Sarasota 2006 - Cherry Sunburst
 10550873456969;583.19;20;EUR;1;Dean Vendetta 2013 - Teatro de La Muerte Graphic
 10192902390089;131.21;20;EUR;1;DOD FX25 Envelope Filter Effect Pedal - USA
@@ -139,7 +137,6 @@ product_code;price_gross;vat;currency;stock;name
 10551802069321;1166.39;20;EUR;1;D‘Angelico Excel SS 2018 - Trans Black
 10574924153161;1457.99;20;EUR;1;Edwards by ESP E-AL-128 Alexi Laiho Signature Sawtooth 2007 - Black
 10580143112521;680.39;20;EUR;1;Edwards by ESP E-J-78TV Bass 1995-2002 - Red
-10487378608457;923.39;20;EUR;1;Edwards by ESP Stratocaster 2004-2010 - Surf Green
 10556547367241;874.79;20;EUR;1;Edwards E-FR-140B Forest Bass - Natural
 10470190350665;1016.27;20;EUR;1;Edwards Japan E-SR-Kellog Hi-STANDARD KEN YOKOYAMA Signature 2013 - Orange Tiger
 10573154681161;874.79;20;EUR;1;Edwards Japan E-ST-90ALM Stratocaster 2015 - Sunburst
@@ -164,6 +161,7 @@ product_code;price_gross;vat;currency;stock;name
 10599696499017;583.19;20;EUR;1;Epiphone Les Paul Custom 1997 - Alpine White
 10381546651977;527.03;20;EUR;1;Epiphone Les Paul Custom 2011 - Ebony
 10294084927817;615.59;20;EUR;1;Epiphone Les Paul Standard Limited Edition 2009 - Quilt Top
+10111333466441;357.47;20;EUR;1;Epiphone Les Paul Tribute 2025 - Cherry Sunburst
 9937242030409;1457.99;20;EUR;1;Epiphone SC-450 Scroll 1978 - Natural
 10405130469705;738.71;20;EUR;1;Epiphone Thunderbird T-Bird Pro 2010 - Ebony
 10153392701769;9.71;20;EUR;1;Ernie Ball 7-String Power Slinky Gitarrensaiten 11-58
@@ -183,7 +181,6 @@ product_code;price_gross;vat;currency;stock;name
 10141863051593;897.47;20;EUR;1;ESP Flying A The Alfee 1990 - White - Vintage Japan
 10432876183881;2770.19;20;EUR;1;ESP Japan Custom Shop Viper 2009 - Cherry Red
 10550859399497;971.99;20;EUR;1;ESP LTD EX Black Metal 2023 - Black Satin
-10554080035145;680.39;20;EUR;1;ESP LTD EX-360 Explorer 2010 - Black
 10565589303625;388.79;20;EUR;1;ESP LTD F-104 2006 -Black
 10450887016777;831.59;20;EUR;1;ESP LTD SN-1000 2016 - Black
 9731335651657;701.99;20;EUR;1;ESP Stratocaster 1998 - signed by Paul Gilbert
@@ -258,7 +255,6 @@ product_code;price_gross;vat;currency;stock;name
 10450993217865;831.59;20;EUR;1;Fender Japan 62 Reissue Jazz Bass - Trans Blue - matching Headstock
 10599646658889;874.79;20;EUR;1;Fender Japan 62 Reissue Jazz Bass 2004-2005 - Black
 10387876446537;790.55;20;EUR;1;Fender Japan 62 Reissue Mini Stratocaster 1993-1994 - Vintage White
-10599683686729;874.79;20;EUR;1;Fender Japan 62 Reissue Precision Bass 1999-2002 - Vintage White
 10520604836169;831.59;20;EUR;1;Fender Japan 62 Reissue Stratocaster 1993-1994 - Black
 10392785092937;790.55;20;EUR;1;Fender Japan 62 Reissue Stratocaster 1993-1994 - Satin Sunburst - MOD
 10530817999177;923.39;20;EUR;1;Fender Japan 62 Reissue Stratocaster 1993-1994 - Sunburst
@@ -272,6 +268,7 @@ product_code;price_gross;vat;currency;stock;name
 10379466277193;965.51;20;EUR;1;Fender Japan 72 Reissue Stratocaster 1984-1987 - Heavy Relic Sunburst
 10592561693001;1166.39;20;EUR;1;Fender Japan 72 Reissue Telecaster 1993-1994 - Natural
 10580390248777;1166.39;20;EUR;1;Fender Japan 72 Reissue Telecaster 1997-2000 - Natural
+10561965195593;971.99;20;EUR;1;Fender Japan 72 Reissue Telecaster Custom 2002-2004 - Black
 10448395174217;1108.07;20;EUR;1;Fender Japan 72 Reissue Telecaster Custom 2004-2005 - Black
 10329396969801;878.03;20;EUR;1;Fender Japan Aerodyne Stratocaster 2012 - Old Candy Red
 10519032398153;831.59;20;EUR;1;Fender Japan AST Stratocaster 1987-1988 - Black
@@ -339,8 +336,6 @@ product_code;price_gross;vat;currency;stock;name
 10508514722121;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2010-2011 - Sunburst
 10577027072329;874.79;20;EUR;1;Fender Japan ST-STD Stratocaster 2012 - Black
 10502781796681;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2012 - Candy Apple Red
-10435554607433;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2013 - Sunburst
-10398918967625;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2014 - Black
 10490032980297;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2014 - Sunburst
 10599575093577;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 1995-1996 - Candy Apple Red
 10599650459977;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 2007-2010 - Sunburst
@@ -502,7 +497,6 @@ product_code;price_gross;vat;currency;stock;name
 10367099535689;1141.55;20;EUR;1;Gibson Les Paul Junior 2016 - Vintage Sunburst
 10520730632521;1662.11;20;EUR;1;Gibson Les Paul Less Plus 2015 - Tobacco Sunburst
 10349647266121;1141.55;20;EUR;1;Gibson Les Paul Special 2001 - Red
-10451077071177;2770.19;20;EUR;1;Gibson Les Paul Standard 1978 - Cherry Sunburst
 10535034487113;1749.59;20;EUR;1;Gibson Les Paul Standard 1994 - Honey Burst
 10435534192969;1662.11;20;EUR;1;Gibson Les Paul Standard 2004 - Cherry Sunburst
 10033169695049;5118.11;20;EUR;1;Gibson Les Paul Standard Slash 4 Limited Album Edition 2021 - 1 of 250
