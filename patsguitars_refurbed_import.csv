@@ -15,6 +15,7 @@ product_code;price_gross;vat;currency;stock;name
 10599651049801;583.19;20;EUR;1;Aria Pro II RE-STD 1998 - Silverburst
 10544376283465;1069.19;20;EUR;1;Aria Pro II RG-900 1984 - Natural
 10599594885449;680.39;20;EUR;1;Aria Pro II Stagecaster 1977 - Sunburst
+10612025786697;680.39;20;EUR;1;Aria Pro II Standard Les Paul 1977 - Tobacco
 10294094004553;350.99;20;EUR;1;Aria Pro II The Warrior-JR 1990s - Black
 10520620237129;554.03;20;EUR;1;Aria Pro II XR Superstrat HSS 1988 - Black
 10590048813385;874.79;20;EUR;1;Aria Pro II ZZ Deluxe Explorer 1983 - Metallic Red
@@ -48,6 +49,7 @@ product_code;price_gross;vat;currency;stock;name
 10599653540169;583.19;20;EUR;1;BC Rich Eagle Bass 2001 - Black
 10549494350153;680.39;20;EUR;1;BC Rich Mockingbird Body Art Collection 2004 - Forty Lashes
 10589946052937;680.39;20;EUR;1;BC Rich NJ Series Beast 2008-2009 - Onyx
+10611878658377;680.39;20;EUR;1;Bill Lawrence VR-402 Superstrat 1994-1996 - Sunburst
 10211522937161;184.67;20;EUR;1;Blackstar HTV-112 1x12 Lautsprecher Cabinet 80W
 10381683392841;878.03;20;EUR;1;Blade Levinson MG Mustang 1990s - Vintage White
 10546486247753;777.59;20;EUR;1;Blade Levinson RH Stratocaster 1993-1995 - Candy Apple Red
@@ -88,6 +90,7 @@ product_code;price_gross;vat;currency;stock;name
 10442876059977;2915.99;20;EUR;1;Charvel CCS San Dimas SD FR 2023 - Candy Tangerine
 10450895962441;831.59;20;EUR;1;Charvel Japan San Dimas SD-42 1990 - Metallic Green
 10419605963081;923.39;20;EUR;1;Charvel Pro Mod San Dimas Style 2018 - White
+10611924795721;680.39;20;EUR;1;Charvel San Dimas SD-37 Superstrat 1995 - Matte Black
 10577037558089;777.59;20;EUR;1;Charvel SD-42 Superstrat 1990-1992 - Olympic White
 10550907044169;583.19;20;EUR;1;Charvel SK-3 Skatecaster 2011 - Flat Black
 10316909019465;878.03;20;EUR;1;Charvel Surfcaster 2005 - Black
@@ -272,6 +275,7 @@ product_code;price_gross;vat;currency;stock;name
 10574967767369;874.79;20;EUR;1;Fender Japan Jazz Bass Standard 1995-1996 - Sunburst
 10550908846409;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Black
 10580434944329;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Black
+10612021002569;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Lake Placid Blue
 10398921195849;831.59;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Sunburst
 10536784331081;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Sunburst
 10577062068553;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Sunburst
@@ -354,7 +358,6 @@ product_code;price_gross;vat;currency;stock;name
 10435293512009;1108.07;20;EUR;1;Fender Jim Root Signature Jazzmaster 2026 - Arctic White
 10316303008073;1229.03;20;EUR;1;Fender Lead I 1981 - Natural
 10316385222985;1229.03;20;EUR;1;Fender Limited Edition '72 Telecaster Deluxe 2012 - Orange Sparkle
-10577077043529;777.59;20;EUR;1;Fender Limited Edition Player II Telecaster 2025 - Oxblood
 10577069998409;680.39;20;EUR;1;Fender Mexico Classic 70s Stratocaster 2015 - Olympic White
 10575001125193;680.39;20;EUR;1;Fender Mexico Classic 70th Anniversary Stratocaster 2015 - Olympic White
 9989304320329;777.59;20;EUR;1;Fender Mexico FSR Stratocaster 1995 - Vintage White
@@ -386,6 +389,7 @@ product_code;price_gross;vat;currency;stock;name
 10565935563081;1166.39;20;EUR;1;Fender USA American Partcaster HSS 2004 - Yellow
 10580457226569;1263.59;20;EUR;1;Fender USA American Stratocaster 2005 - Sunburst
 10520660541769;1662.11;20;EUR;1;Fender USA Dan Smith Stratocaster 1983 - Sunburst
+10611933086025;1263.59;20;EUR;1;Fender USA Highway One Jazz Bass 2006 - Satin Daphne Blue
 10590155768137;1263.59;20;EUR;1;Fender USA Highway One Telecaster 2007 - Flat Black
 10435605102921;2309.03;20;EUR;1;Fender USA Jazz Bass 1976 - Red Repaint
 10381668024649;878.03;20;EUR;1;Fender USA Lead II 1980 - Red
@@ -427,6 +431,8 @@ product_code;price_gross;vat;currency;stock;name
 10448429056329;583.19;20;EUR;1;Fernandes The Function SSH40 1988-1992 - Blue Burst
 10505469657417;462.23;20;EUR;1;Fernandes The Function Superstrat 1990s - Black
 10580392804681;583.19;20;EUR;1;Fernandes „The Function“ SSH-40 1989-1992 - Olympic White
+10611982369097;874.79;20;EUR;1;FGN Fujigen J-Classic JTL-6R Telecaster 2015 - Sunburst
+10611974144329;777.59;20;EUR;1;FGN Fujigen J-Standard Stratocaster 2012 - Candy Apple Red
 10450936594761;738.71;20;EUR;1;FGN Fujigen Japan BMJ-R-01 Bass 2007 - Black
 10487624171849;738.71;20;EUR;1;FGN Fujigen Japan J-Classic Bass 2015 - Black
 10505644474697;738.71;20;EUR;1;FGN Fujigen Japan J-Classic Jazz Bass 2017 - Sunburst
@@ -510,6 +516,7 @@ product_code;price_gross;vat;currency;stock;name
 10240956203337;631.79;20;EUR;1;Greco EG Les Paul 1978 - Cherry Sunburst
 10292862746953;615.59;20;EUR;1;Greco EG Les Paul Custom 1970s - Cherry Sunburst
 10381574537545;615.59;20;EUR;1;Greco EG Les Paul Custom 1970s - Cherry Sunburst
+10612042662217;680.39;20;EUR;1;Greco EG Les Paul Custom 1975 - Cherry Sunburst
 10303829213513;790.55;20;EUR;1;Greco EG Les Paul Standard 1977 - Sunburst
 10256772202825;701.99;20;EUR;1;Greco EG Les Paul Standard 1980s - Cherry Sunburst
 10249277047113;701.99;20;EUR;1;Greco EG Standard Les Paul 1979 - Cherry Sunburst
@@ -544,8 +551,10 @@ product_code;price_gross;vat;currency;stock;name
 10490171982153;923.39;20;EUR;1;Greco Supreme Sound Buster BG-800 1980 - Metallic Blue
 10515402948937;646.91;20;EUR;1;Greco Supreme Sound Buster Jazz Bass 2015 - Black
 10575052505417;1069.19;20;EUR;1;Greco Thunderbird Bass 1997 - Vintage White
+10611890979145;680.39;20;EUR;1;Greco WSB-STD Supreme Sound Butter Jazz Bass 2013 - Dark Green Metallic
 10470186877257;646.91;20;EUR;1;Greco YN EG Les Paul 1970s - Vintage Sunburst
 10483902546249;1846.79;20;EUR;1;Gretsch 6119 Tennessee Rose 1995 - Cherry Red
+10612031816009;874.79;20;EUR;1;Gretsch G5422G-12 Electromatic Classic Hollow Body Double-Cut 12-String 2024 - Walnut Stain
 10552785207625;583.19;20;EUR;1;gretsch g5445t Double Jet 2013 - Black
 10490148520265;2309.03;20;EUR;1;Gretsch G6122-1959 Chet Atkins Country Gentleman 2007 - Dark Cherry
 10544423993673;777.59;20;EUR;1;Gretsch G9201 Honey Dipper Resonator Acoustic Guitar 2012 - Nickel
@@ -583,7 +592,6 @@ product_code;price_gross;vat;currency;stock;name
 10404949655881;646.91;20;EUR;1;Ibanez Ergodyne EDA905 5 String Bass 2001 - Titanium Silver
 9903021883721;369.35;20;EUR;1;Ibanez EX Series EX170L Lefthand 1993 - Black
 10580344799561;388.79;20;EUR;1;Ibanez Ghostrider GR320 1993 - Black
-10580177551689;145.79;20;EUR;1;Ibanez GIO GSA60 2005 - Jewel Blue
 10520686854473;646.91;20;EUR;1;Ibanez Japan RG370 1995 - Black
 10520670830921;738.71;20;EUR;1;Ibanez Japan RG480 1998 - Gray Pewter
 10520603754825;554.03;20;EUR;1;Ibanez Japan SDGR Soundgear NSR-600 Bass 1993 - Black
@@ -826,6 +834,7 @@ product_code;price_gross;vat;currency;stock;name
 10566274318665;485.99;20;EUR;1;Yamaha Japan FG-151 Dreadnought Vintage Acoustic Guitar 1970s - Natural
 10530835562825;462.23;20;EUR;1;Yamaha Japan FG-152 Vintage Acoustic Guitar 1975-1978 - Natural
 10580134461769;485.99;20;EUR;1;Yamaha Japan FG-152 Vintage Acoustic Guitar 1975-1978 - Natural
+10612048888137;485.99;20;EUR;1;Yamaha Japan FG-250D Vintage Dreadnought Acoustic Guitar 1981 - Natural
 10580331233609;485.99;20;EUR;1;Yamaha Japan FG-250S Vintage Acoustic Guitar 1981-1986 - Sunburst
 10599691551049;485.99;20;EUR;1;Yamaha Japan FG-251 Vintage Acoustic Guitar 1976-1978 - Natural
 10599700300105;485.99;20;EUR;1;Yamaha Japan FG-252 Folk Vintage Acoustic Guitar 1978 - Natural
@@ -861,6 +870,7 @@ product_code;price_gross;vat;currency;stock;name
 10423061938505;646.91;20;EUR;1;Yamaha Japan Super R‘nroller 400 Stratocaster 1976-1979 - Natural
 10566257574217;680.39;20;EUR;1;Yamaha Japan Super R‘nroller Stratocaster 1977-1979 - Sunburst
 10412974571849;646.91;20;EUR;1;Yamaha Japan Super R’nroller 400S Stratocaster 1970-1972 - Natural
+10612023198025;680.39;20;EUR;1;Yamaha Les Paul Studio Lord 1977-1979 - Cherry Sunburst
 10590034854217;777.59;20;EUR;1;Yamaha Lord Player LP400 Les Paul 1984-1985 - Tobacco Sunburst
 10559169069385;583.19;20;EUR;1;Yamaha MB Motion Bass 1987 - Natural
 10599652557129;680.39;20;EUR;1;Yamaha MB-IIIR Motion Bass 1988 - White
