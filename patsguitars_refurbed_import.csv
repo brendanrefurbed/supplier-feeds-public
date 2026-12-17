@@ -49,7 +49,6 @@ product_code;price_gross;vat;currency;stock;name
 10549494350153;680.39;20;EUR;1;BC Rich Mockingbird Body Art Collection 2004 - Forty Lashes
 10589946052937;680.39;20;EUR;1;BC Rich NJ Series Beast 2008-2009 - Onyx
 10211522937161;184.67;20;EUR;1;Blackstar HTV-112 1x12 Lautsprecher Cabinet 80W
-10016105562441;473.03;20;EUR;1;Blade Levinson Delta Standard Telecaster 2021 - Sunburst
 10381683392841;878.03;20;EUR;1;Blade Levinson MG Mustang 1990s - Vintage White
 10546486247753;777.59;20;EUR;1;Blade Levinson RH Stratocaster 1993-1995 - Candy Apple Red
 10381603438921;615.59;20;EUR;1;Blade Levinson Stratocaster 1989 - Black
@@ -387,7 +386,6 @@ product_code;price_gross;vat;currency;stock;name
 10255403417929;2807.99;20;EUR;1;Fender Telecaster 1979 - White Blonde
 10092544688457;404.99;20;EUR;1;Fender Telecoustic 2000 - Candy Apple Red
 10565935563081;1166.39;20;EUR;1;Fender USA American Partcaster HSS 2004 - Yellow
-10580465189193;1263.59;20;EUR;1;Fender USA American Standard Stratocaster 1997 - Vintage White
 10580457226569;1263.59;20;EUR;1;Fender USA American Stratocaster 2005 - Sunburst
 10520660541769;1662.11;20;EUR;1;Fender USA Dan Smith Stratocaster 1983 - Sunburst
 10590155768137;1263.59;20;EUR;1;Fender USA Highway One Telecaster 2007 - Flat Black
@@ -485,7 +483,6 @@ product_code;price_gross;vat;currency;stock;name
 10255401746761;3071.51;20;EUR;1;Gibson Les Paul Deluxe 1980 - Natural
 10592534036809;215.99;20;EUR;1;Gibson Les Paul Hardcase Gold
 10367099535689;1141.55;20;EUR;1;Gibson Les Paul Junior 2016 - Vintage Sunburst
-10520730632521;1662.11;20;EUR;1;Gibson Les Paul Less Plus 2015 - Tobacco Sunburst
 10349647266121;1141.55;20;EUR;1;Gibson Les Paul Special 2001 - Red
 10535034487113;1749.59;20;EUR;1;Gibson Les Paul Standard 1994 - Honey Burst
 10435534192969;1662.11;20;EUR;1;Gibson Les Paul Standard 2004 - Cherry Sunburst
@@ -634,7 +631,6 @@ product_code;price_gross;vat;currency;stock;name
 10566267175241;777.59;20;EUR;1;Jackson Pro Series Dinky 2002-2006 - Hot Rod Flames
 10565642649929;583.19;20;EUR;1;Jackson RR Randy Rhoads 2010-2011 - Black Silver
 10544289481033;534.59;20;EUR;1;Jackson X Series David Ellefson Signature Kelly Bird IV Bass 2019 - Red Stripe
-10580323369289;485.99;20;EUR;1;Jackson X Series Warrior WRXT 2004 - Black
 10546636652873;145.79;20;EUR;1;Jam Pedals Tubedreamer Effektpedal
 9797225742665;5831.99;20;EUR;1;James Collins Signature GTO 2023 - Natural
 10520727421257;145.79;20;EUR;1;JHS Pedals Overdrive Preamp Effektpedal
@@ -737,7 +733,6 @@ product_code;price_gross;vat;currency;stock;name
 10305803125065;174.95;20;EUR;1;Sobbat Fuzz Breaker Effektpedal
 10193280237897;673.91;20;EUR;1;Solar T1.6H3TS 2022 - Sunburst
 10580432814409;194.39;20;EUR;1;Sorrento SD38 12-String Dreadnought Vintage Acoustic Guitar 1978-1985 - Natural
-10099857949001;404.99;20;EUR;1;Squier Bullet Bass Korea 1987 - Red
 10316911214921;615.59;20;EUR;1;Squier by Fender Jagmaster 1999 - Red
 10392755896649;615.59;20;EUR;1;Squier by Fender Jagmaster 2004 - Black
 10392793088329;615.59;20;EUR;1;Squier by Fender Jagmaster 2005 - Black
@@ -894,5 +889,4 @@ product_code;price_gross;vat;currency;stock;name
 10381426458953;615.59;20;EUR;1;Yamaha Studio Lord SL380 Les Paul 1978-1980 - Cherry Sunburst
 10577072881993;485.99;20;EUR;1;Yamaha Vintage Japan FG-201 Vintage Acoustic 1975-1978 - Natural
 10580169490761;485.99;20;EUR;1;Yamaha Vintage Japan FG-250J Acoustic Guitar 1974-1975 - Natural
-10550897770825;680.39;20;EUR;1;Yamaha Vintage Japan Super R'nroller 400 Stratocaster 1970s - Natural
 10176891388233;116.63;20;EUR;1;Zoom GFX-707 Effects Processor Pedal
