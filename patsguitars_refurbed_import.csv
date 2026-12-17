@@ -236,7 +236,6 @@ product_code;price_gross;vat;currency;stock;name
 10451016089929;1108.07;20;EUR;1;Fender Highway One Telecaster 2009 - Vintage White
 10381559562569;878.03;20;EUR;1;Fender Japan 52 Reissue Telecaster 1994-1995 - Fotoflame - Butterscotch Blonde
 10392751243593;1052.99;20;EUR;1;Fender Japan 52 Reissue Telecaster 1994-1995 - Natural
-10520659525961;1108.07;20;EUR;1;Fender Japan 52 Reissue Telecaster 1996 - Natural - Fotoflame
 10594952282441;1166.39;20;EUR;1;Fender Japan 54 Reissue Precision Bass 2004-2005 - Teal Metallic
 10577054269769;874.79;20;EUR;1;Fender Japan 557K Stratocaster 1984-1987 - Sunburst
 10400821838153;831.59;20;EUR;1;Fender Japan 57 Reissue  Stratocaster 1984-1987 - Sunburst
@@ -256,7 +255,6 @@ product_code;price_gross;vat;currency;stock;name
 10565587435849;1263.59;20;EUR;1;Fender Japan 69 Reissue Mustang 1995-1996 - Candy Apple Red
 10594946220361;1263.59;20;EUR;1;Fender Japan 69 Reissue Mustang 2004-2005 - Vintage White
 10451019858249;1200.95;20;EUR;1;Fender Japan 69 Reissue Mustang 2005 - Sunburst
-10599648952649;1263.59;20;EUR;1;Fender Japan 69 Reissue Mustang 2007-2010 - Black
 10451001016649;1108.07;20;EUR;1;Fender Japan 69 Reissue Mustang 2014 - Candy Apple Red - matching Headstock
 10379466277193;965.51;20;EUR;1;Fender Japan 72 Reissue Stratocaster 1984-1987 - Heavy Relic Sunburst
 10592561693001;1166.39;20;EUR;1;Fender Japan 72 Reissue Telecaster 1993-1994 - Natural
@@ -465,7 +463,6 @@ product_code;price_gross;vat;currency;stock;name
 10551785029961;583.19;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
 10470350160201;583.19;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-1981 - Sunburst
 10552779768137;583.19;20;EUR;1;Fresher Vintage Japan Stratocaster 1970s - Black
-10381691224393;1754.99;20;EUR;1;Gibson 67 Reissue Flying V 2003 - Cherry
 10550809428297;174.95;20;EUR;1;Gibson Bass Case
 10550912778569;2429.99;20;EUR;1;Gibson Chet Atkins Signature SST 1989 - Antique Natural
 10546654642505;340.19;20;EUR;1;Gibson Custom Les Paul Case
@@ -484,7 +481,6 @@ product_code;price_gross;vat;currency;stock;name
 10592534036809;215.99;20;EUR;1;Gibson Les Paul Hardcase Gold
 10367099535689;1141.55;20;EUR;1;Gibson Les Paul Junior 2016 - Vintage Sunburst
 10349647266121;1141.55;20;EUR;1;Gibson Les Paul Special 2001 - Red
-10535034487113;1749.59;20;EUR;1;Gibson Les Paul Standard 1994 - Honey Burst
 10435534192969;1662.11;20;EUR;1;Gibson Les Paul Standard 2004 - Cherry Sunburst
 10033169695049;5118.11;20;EUR;1;Gibson Les Paul Standard Slash 4 Limited Album Edition 2021 - 1 of 250
 10574844297545;1263.59;20;EUR;1;Gibson Les Paul Studio 1999 - Ebony
@@ -523,11 +519,9 @@ product_code;price_gross;vat;currency;stock;name
 10508877365577;831.59;20;EUR;1;Greco EG450 Les Paul Standard 1978 - Sunburst
 10249362276681;701.99;20;EUR;1;Greco EG480 Custom Les Paul 1970s - Sunburst
 10249290514761;701.99;20;EUR;1;Greco EG480R Custom Les Paul 1976 - Cherry Sunburst
-10530814951753;646.91;20;EUR;1;Greco Electric Jazz Bass 1970s - Sunburst
 9729076822345;777.59;20;EUR;1;Greco J-80E 1991 - Sunburst
 10451003310409;831.59;20;EUR;1;Greco Japan Device Bass 1987 - Vintage White
 10450997477705;738.71;20;EUR;1;Greco Japan Wild Scamper Series Bass 2002 - Pearl Silver
-10518900965705;369.35;20;EUR;1;Greco Jazz Bass - Sunburst - Defekt
 10551796105545;680.39;20;EUR;1;Greco Jazz Bass 1970s - Sunburst
 10465283834185;646.91;20;EUR;1;Greco Les Paul Custom 1970s - Cherry Sunburst
 10294139748681;831.59;20;EUR;1;Greco Les Paul EG450 1978 - Ebony
@@ -553,7 +547,6 @@ product_code;price_gross;vat;currency;stock;name
 10470186877257;646.91;20;EUR;1;Greco YN EG Les Paul 1970s - Vintage Sunburst
 10483902546249;1846.79;20;EUR;1;Gretsch 6119 Tennessee Rose 1995 - Cherry Red
 10552785207625;583.19;20;EUR;1;gretsch g5445t Double Jet 2013 - Black
-10491708866889;1846.79;20;EUR;1;Gretsch G6119 Tennessee Rose 1999 - Cherry Red
 10490148520265;2309.03;20;EUR;1;Gretsch G6122-1959 Chet Atkins Country Gentleman 2007 - Dark Cherry
 10544423993673;777.59;20;EUR;1;Gretsch G9201 Honey Dipper Resonator Acoustic Guitar 2012 - Nickel
 10534984188233;106.91;20;EUR;1;Guyatone Analog Echo Effect Box Series PS-006 Effektpedal
