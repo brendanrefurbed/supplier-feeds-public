@@ -1,4 +1,8 @@
 product_code;price_gross;vat;currency;stock;name
+1171226268070;1190.0;20;GBP;1;Fender Kurt Cobain Jaguar 3-Color Sunburst 2026 Signature Electric Guitar
+1071226265533;1070.0;20;GBP;1;Fender American Standard Stratocaster 3-Tone Sunburst 1999 Electric Guitar
+1161226267801;430.0;20;GBP;1;Sire Marcus Miller V7 2nd Gen Natural 2018 Electric Bass
+1161225163000;570.0;20;GBP;1;PRS SE Angelus A15AL-Alex Lifeson 2015 Thinline Electro-Acoustic Guitar
 1141226267210;730.0;20;GBP;1;Burny MG-145S CS Cherry Sunburst Electric Guitar
 1111226266532;3710.0;20;GBP;1;Knight 'Arena' Natural UK Archtop Electric Guitar
 1171226268122;460.0;20;GBP;1;PRS SE CE24 Black Cherry 2023 Electric Guitar
@@ -35,7 +39,6 @@ product_code;price_gross;vat;currency;stock;name
 1231126261600;1310.0;20;GBP;1;PJD St John Standard Black 2021 Electric Guitar
 1071226265341;980.0;20;GBP;1;Jose Ramirez 1NE Cedar Gloss Natural 2010 Spanish Classical Guitar
 1231126261601;1710.0;20;GBP;1;PRS NF53 Black Gloss 2024 Electric Guitar
-1041126256585;230.0;20;GBP;1;Cort Action Deluxe V Cherry Red Sunburst 2013 5-String Electric Bass Guitar
 1081226265700;2050.0;20;GBP;1;Gibson Slash J-45 Vermillion Burst 2022 Electro-Acoustic Guitar
 1081226265701;1970.0;20;GBP;1;Gibson Slash Les Paul Standard November Burst 2022 Electric Guitar
 1220626218202;210.0;20;GBP;1;Jet Guitars JS-480 Violet Electric Guitar
