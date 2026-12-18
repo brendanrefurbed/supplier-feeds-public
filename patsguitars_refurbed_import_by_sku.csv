@@ -7,6 +7,7 @@ B2316013;863.99;20;EUR;1;Ampete Two Head 20W
 291411;77.75;20;EUR;1;Aria ADT-1 Distortion Effektpedal - Japan
 132436;77.75;20;EUR;1;Aria AFL-1 Flanger Effektpedal - Japan
 0547;680.39;20;EUR;1;Aria Pro II Cardinal Series CS-400 1981-1984 - Cherry Red
+C006684;680.39;20;EUR;1;Aria Pro II Japan RS Wildcat 1980s - Red
 4121309;680.39;20;EUR;1;Aria Pro II Japan RS Wildcat 1984 - Vintage White
 912095_54;646.91;20;EUR;1;Aria Pro II Japan Viper Series VP-60 1991-1992 - Purple Burst
 3090096_54;646.91;20;EUR;1;Aria Pro II Japan ZZ Custom Explorer 1983 - Metallic Red
@@ -50,7 +51,7 @@ BA02040079_54;680.39;20;EUR;1;BC Rich Mockingbird Body Art Collection 2004 - For
 11300747;680.39;20;EUR;1;BC Rich NJ Series Beast 2008-2009 - Onyx
 B301009_54;680.39;20;EUR;1;Bill Lawrence Challenger I-M BC1M-57 Stratocaster 1984-1986 - Blue Burst
 B31287_54;680.39;20;EUR;1;Bill Lawrence VR-402 Superstrat 1994-1996 - Sunburst
-B36303;680.39;20;EUR;1;Bill Lawrence VR-403 Superstrat 1995-1997 - Crimson Red
+B36303_54;680.39;20;EUR;1;Bill Lawrence VR-403 Superstrat 1995-1997 - Crimson Red
 N16549;184.67;20;EUR;1;Blackstar HTV-112 1x12 Lautsprecher Cabinet 80W
 124785;878.03;20;EUR;1;Blade Levinson MG Mustang 1990s - Vintage White
 126068_54;777.59;20;EUR;1;Blade Levinson RH Stratocaster 1993-1995 - Candy Apple Red
@@ -223,7 +224,6 @@ E204812;2915.99;20;EUR;1;Fender American Stratocaster 1982 - Sunburst
 N580308;1141.55;20;EUR;1;Fender American Telecaster 1995 - Vintage White
 V092448;1555.19;20;EUR;1;Fender American Vintage 62 Reissue Jazz Bass 1996 - Sunburst
 E112002_54;1016.27;20;EUR;1;Fender Bullet 1 1981-1983 - Dakota Red
-R110690_54;3110.39;20;EUR;1;Fender Custom Shop  Telecaster 2004-2005 - Natural
 R83453_54;3779.99;20;EUR;1;Fender Custom Shop 1960 Relic Stratocaster 2025 - Olympic White over Mystic Blue
 R44412_51;2915.99;20;EUR;1;Fender Custom Shop 1965 Jazz Bass Closet Classic Relic 2008 - Vintage White
 R08802_2_54;3401.99;20;EUR;1;Fender Custom Shop 1969 Stratocaster NOS 2001 - Olympic White
@@ -231,6 +231,7 @@ CN50739_54;2954.87;20;EUR;1;Fender Custom Shop American Classic Stratocaster 199
 JD537;4859.99;20;EUR;1;Fender Custom Shop Bloodwood Fretless Bass Masterbuilt by Jason Davis 2003
 V044189_51;2954.87;20;EUR;1;Fender Custom Shop Jazz Bass 1990 - Natural
 JD0227;3071.51;20;EUR;1;Fender Custom Shop Jerry Donahue Signature Telecaster 1995 - Cherry Red
+R110690_54;3110.39;20;EUR;1;Fender Custom Shop MBD CC 52 Reissue Telecaster NOS 2021 - Butterscotch Blonde
 R4248;5831.99;20;EUR;1;Fender Custom Shop Nocaster Telecaster Thinline NOS 2005 - Butterscotch Blonde
 SZ2109259;2764.79;20;EUR;1;Fender Custom Shop Showmaster 2026 - Antique Burst
 V051086_54;2493.71;20;EUR;1;Fender Custom Shop Stratocaster 1990-1991 - Sunburst
@@ -273,6 +274,9 @@ N014398_54;874.79;20;EUR;1;Fender Japan AST-M Stratocaster 1993-1994 - Candy App
 JD16020100_54;923.39;20;EUR;1;Fender Japan C70ST Stratocaster 2016 - Black
 E799925_54;874.79;20;EUR;1;Fender Japan CST-50M Stratocaster 1984-1987 - Textured Pink Sparkle Refinish
 JD16018379_54;1069.19;20;EUR;1;Fender Japan Exclusive Classic 60s Telecaster 2016 - Sunburst
+S055252;874.79;20;EUR;1;Fender Japan J-Craft Standard Jazz Bass JB-53 2006-2008 - Cream
+R049552_54;874.79;20;EUR;1;Fender Japan J-Craft Standard Stratocaster ST-45 2004-2005 - 3-Tone Sunburst
+L020050;874.79;20;EUR;1;Fender Japan Jazz Bass 1992 - 3-Tone Sunburst
 U038695_51;874.79;20;EUR;1;Fender Japan Jazz Bass Standard 1995-1996 - Sunburst
 O051050_51;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Black
 O068862_51;874.79;20;EUR;1;Fender Japan JB-40 Jazz Bass 1993-1994 - Black
@@ -300,7 +304,6 @@ H036480_54;874.79;20;EUR;1;Fender Japan ST-357 Stratocaster 1988-1990 - Torino R
 O091799_54;831.59;20;EUR;1;Fender Japan ST-36 Stratocaster 1993-1994 - Sunburst
 O051075_54;831.59;20;EUR;1;Fender Japan ST-362 Stratocaster 1993-1994 - Black
 O055094_54;831.59;20;EUR;1;Fender Japan ST-362 Stratocaster 1993-1994 - Black
-O042963_54;831.59;20;EUR;1;Fender Japan ST-362 Stratocaster 1993-1994 - Sunburst
 MJT31_55;410.39;20;EUR;1;Fender Japan ST-43 Neck
 Q075202_54;874.79;20;EUR;1;Fender Japan ST-43 Standard Stratocaster 1993-1994 - Black
 P066659_54;831.59;20;EUR;1;Fender Japan ST-43 Stratocaster 1993-1994 - Black
@@ -317,6 +320,7 @@ S009205_54;831.59;20;EUR;1;Fender Japan ST-50 Stratocaster 1994-1995 - Black
 S077175_54;874.79;20;EUR;1;Fender Japan ST-50 Stratocaster 1994-1995 - Black
 S047733_54;874.79;20;EUR;1;Fender Japan ST-50 Stratocaster 1994-1995 - Sunburst
 MJT29_55;410.39;20;EUR;1;Fender Japan ST-54 Order Made Neck
+N034097_54;971.99;20;EUR;1;Fender Japan ST-57 Stratocaster 1993-1994 - Black
 Q035995;971.99;20;EUR;1;Fender Japan ST-62L 62 Reissue Lefthand Stratocaster 1993-1994 - Sunburst
 N034473_54;369.35;20;EUR;1;Fender Japan ST-CHAMP Stratocaster 1993-1994 - Sunburst - Defekt
 MJT25_55;410.39;20;EUR;1;Fender Japan ST-STD Neck
@@ -336,6 +340,7 @@ JD14010253_54;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 2014 - Sunburst
 U025725_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 1995-1996 - Candy Apple Red
 T059581_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 2007-2010 - Sunburst
 U040783_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 2010-2012 - Candy Apple Red
+T011811;874.79;20;EUR;1;Fender Japan Standard Jazz Bass JB-STD - Black
 MJT23_55;410.39;20;EUR;1;Fender Japan STM-94M Neck
 H035968_54;874.79;20;EUR;1;Fender Japan Stratocaster 1988-1989 - Black
 N028501_54;831.59;20;EUR;1;Fender Japan Stratocaster 1993-1994 - Sunburst
@@ -345,6 +350,7 @@ S076398_B;242.99;20;EUR;1;Fender Japan Telecaster Body - Black
 P078474_B;242.99;20;EUR;1;Fender Japan Telecaster Body - Black
 x00317;242.99;20;EUR;1;Fender Japan Telecaster Body - Red Repaint
 U045756_54;1108.07;20;EUR;1;Fender Japan Telecaster Custom 1995-1996 - Black
+JD16007878_54;1263.59;20;EUR;1;Fender Japan Telecaster Haruichi Model 2016 - Black
 Q081247_54;923.39;20;EUR;1;Fender Japan TL-43 Telecaster 1993-1994 - Black
 R011796_54;831.59;20;EUR;1;Fender Japan TL-43 Telecaster 1994-1995 - Black
 P052299_54;738.71;20;EUR;1;Fender Japan TL-43J Telecaster 1993-1994 - Black
@@ -355,6 +361,7 @@ F012533_B_55;242.99;20;EUR;1;Fender Japan TL-STD Telecaster Body - Black
 R089075_54;923.39;20;EUR;1;Fender Japan TL45 Telecaster 2004-2005 - Blonde
 N042053;1263.59;20;EUR;1;Fender Japan TN-72 Thinline Telecaster 1993-1994 - Natural
 JD20008907_54;1200.95;20;EUR;1;Fender Japan Traditional II 60s Jaguar 2020 - Sunburst
+F017131_54;874.79;20;EUR;1;Fender Japan Vintage '57 Stratocaster 1986-1987 - 2-Tone Sunburst
 MX26018483_54;1108.07;20;EUR;1;Fender Jim Root Signature Jazzmaster 2026 - Arctic White
 E103634;1229.03;20;EUR;1;Fender Lead I 1981 - Natural
 MX12021260;1229.03;20;EUR;1;Fender Limited Edition '72 Telecaster Deluxe 2012 - Orange Sparkle
@@ -429,7 +436,7 @@ x00394_54;485.99;20;EUR;1;Fernandes Stratocaster 1990s - Black
 L051919;554.03;20;EUR;1;Fernandes The Function Flying V 2005 - Black
 810877;583.19;20;EUR;1;Fernandes The Function SSH40 1988-1992 - Blue Burst
 x00396_54;462.23;20;EUR;1;Fernandes The Function Superstrat 1990s - Black
-0554;485.99;20;EUR;1;Fernandes “The Function” SSH-40 Superstrat 1988-1992 - Blue Burst
+0554_54;485.99;20;EUR;1;Fernandes “The Function” SSH-40 Superstrat 1988-1992 - Blue Burst
 0523;583.19;20;EUR;1;Fernandes „The Function“ SSH-40 1989-1992 - Olympic White
 J150266_54;874.79;20;EUR;1;FGN Fujigen J-Classic JTL-6R Telecaster 2015 - Sunburst
 K120135_54;777.59;20;EUR;1;FGN Fujigen J-Standard Stratocaster 2012 - Candy Apple Red
@@ -447,6 +454,7 @@ G090522_51;777.59;20;EUR;1;FGN Fujigen Japan JPB-5R Precision Bass 2009 - Black
 G110458_54;738.71;20;EUR;1;FGN Fujigen Japan JST-5M Stratocaster 2011 - Black
 G090198_54;646.91;20;EUR;1;FGN Fujigen Japan JST-5R Stratocaster 2009 - Candy Apple Red
 J180795_51;646.91;20;EUR;1;FGN Fujigen JJB-6R Bass 2018 - Black
+B190143;777.59;20;EUR;1;FGN Japan J-Classic JST-6M 2019 - Black
 K150678;874.79;20;EUR;1;FGN Japan J-Standard Iliad 2015 - Off White Blonde
 B161149;1141.55;20;EUR;1;FGN Japan Neo Classic NCLS-20R 2016 - Heritage Darkburst
 x00359_54;388.79;20;EUR;1;Fine Crystal Series Stratocaster - Acryl Red
@@ -484,7 +492,6 @@ x00374_54;583.19;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-198
 82222561;1580.03;20;EUR;1;Gibson J-45 Deluxe 1982 - Vintage Sunburst
 140082932_54;1662.11;20;EUR;1;Gibson Les Paul Classic 2014 - Ebony
 83390502;3071.51;20;EUR;1;Gibson Les Paul Deluxe 1980 - Natural
-0532_52;215.99;20;EUR;1;Gibson Les Paul Hardcase Gold
 160084932;1141.55;20;EUR;1;Gibson Les Paul Junior 2016 - Vintage Sunburst
 00091628;1141.55;20;EUR;1;Gibson Les Paul Special 2001 - Red
 00645412;1662.11;20;EUR;1;Gibson Les Paul Standard 2004 - Cherry Sunburst
@@ -526,6 +533,7 @@ D761632;701.99;20;EUR;1;Greco EG480R Custom Les Paul 1976 - Cherry Sunburst
 K914140;777.59;20;EUR;1;Greco J-80E 1991 - Sunburst
 I878559_51;831.59;20;EUR;1;Greco Japan Device Bass 1987 - Vintage White
 B026732_51;738.71;20;EUR;1;Greco Japan Wild Scamper Series Bass 2002 - Pearl Silver
+A000112;680.39;20;EUR;1;Greco Japan Wood Fiber GP-400 - Sunburst
 0462_51;680.39;20;EUR;1;Greco Jazz Bass 1970s - Sunburst
 x00372_54;646.91;20;EUR;1;Greco Les Paul Custom 1970s - Cherry Sunburst
 J787309;831.59;20;EUR;1;Greco Les Paul EG450 1978 - Ebony
@@ -818,6 +826,7 @@ RBA514012-12_51;554.03;20;EUR;1;Warwick RockBass Vampyre 2012 - Black
 6052462_54;680.39;20;EUR;1;Washburn N2 Nuno Bettencourt Signature 1996 - Trans Red Matte
 5091155_54;646.91;20;EUR;1;Washburn Nuno Bettencourt Signature Model 1995 - Transparent Red
 CK800318_54;680.39;20;EUR;1;Washburn Scavenger SB-4 Bass 1988 - Black
+3112827;680.39;20;EUR;1;Washburn South Korea Nuno Bettencourt Signature N2 1993 - Padauk Stain
 032234_54;646.91;20;EUR;1;Westminster Japan Vintage Les Paul 1970s - Cherry Sunburst
 014685_54;646.91;20;EUR;1;Westminster Japan Vintage Les Paul 1980 - Cherry Sunburst
 QJL0354R;615.59;20;EUR;1;Yamaha AES620 Les Paul 2010 - Amber Flame Maple
@@ -833,7 +842,7 @@ ON26242;680.39;20;EUR;1;Yamaha Japan BB1100S Bass 1988 - Sunburst
 0506_53;485.99;20;EUR;1;Yamaha Japan FG-151 Dreadnought Vintage Acoustic Guitar 1970s - Natural
 0545_53;462.23;20;EUR;1;Yamaha Japan FG-152 Vintage Acoustic Guitar 1975-1978 - Natural
 0513_53;485.99;20;EUR;1;Yamaha Japan FG-152 Vintage Acoustic Guitar 1975-1978 - Natural
-0511;485.99;20;EUR;1;Yamaha Japan FG-201B Vintage Acoustic Guitar 1985-1987 - Natural
+0511_53;485.99;20;EUR;1;Yamaha Japan FG-201B Vintage Acoustic Guitar 1985-1987 - Natural
 10925_53;485.99;20;EUR;1;Yamaha Japan FG-250D Vintage Dreadnought Acoustic Guitar 1981 - Natural
 0507_53;485.99;20;EUR;1;Yamaha Japan FG-250S Vintage Acoustic Guitar 1981-1986 - Sunburst
 0536_53;485.99;20;EUR;1;Yamaha Japan FG-251 Vintage Acoustic Guitar 1976-1978 - Natural
