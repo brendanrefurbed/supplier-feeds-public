@@ -110,6 +110,7 @@ product_code;price_gross;vat;currency;stock;name
 10366130684233;615.59;20;EUR;1;CoolZ Japan ZST-10R Stratocaster 2017 - Sunburst
 10400834126153;646.91;20;EUR;1;CoolZ Japan ZST-1R Stratocaster 2010 - Lace Placid Blue
 10366159618377;615.59;20;EUR;1;CoolZ Japan ZST-1R Stratocaster 2014 - Candy Apple Red
+10618006241609;680.39;20;EUR;1;CoolZ Japan ZST-M1R 2012 - Candy Apple Red
 10419662913865;646.91;20;EUR;1;CoolZ Japan ZST-V-R Stratocaster 2018 - Black
 10365872963913;615.59;20;EUR;1;CoolZ Japan ZST-V/R Stratocaster 2016 - Sunburst
 10505487319369;738.71;20;EUR;1;CoolZ Japan ZTL-LITE-M Telecaster 2016 - White
@@ -277,6 +278,7 @@ product_code;price_gross;vat;currency;stock;name
 10614765388105;874.79;20;EUR;1;Fender Japan J-Craft Standard Stratocaster ST-45 2004-2005 - 3-Tone Sunburst
 10614766698825;874.79;20;EUR;1;Fender Japan Jazz Bass 1992 - 3-Tone Sunburst
 10616825282889;874.79;20;EUR;1;Fender Japan Jazz Bass 1997-2000 - 3-Tone Sunburst
+10618007978313;874.79;20;EUR;1;Fender Japan Jazz Bass JB-45 1993-1994 - Black
 10616817746249;874.79;20;EUR;1;Fender Japan Jazz Bass Special PJ-40 1988-1989 - Black
 10614768075081;971.99;20;EUR;1;Fender Japan Jazz Bass Special PJM-65R 1987-1988 - Black
 10574967767369;874.79;20;EUR;1;Fender Japan Jazz Bass Standard 1995-1996 - Sunburst
@@ -348,6 +350,7 @@ product_code;price_gross;vat;currency;stock;name
 10616734155081;874.79;20;EUR;1;Fender Japan Stratocaster 1993-1994 - Metallic Red
 10492760260937;831.59;20;EUR;1;Fender Japan Stratocaster 1993-1994 - Sunburst
 10398968774985;242.99;20;EUR;1;Fender Japan Stratocaster Body - Red Repaint
+10618007781705;874.79;20;EUR;1;Fender Japan Stratocaster ST-43 1993-1994 - Metallic Red
 10364991603017;1052.99;20;EUR;1;Fender Japan TC-72 Reissue Telecaster Custom 1997-2000 - Black
 10330880508233;242.99;20;EUR;1;Fender Japan Telecaster Body - Black
 10330880901449;242.99;20;EUR;1;Fender Japan Telecaster Body - Black
@@ -523,6 +526,7 @@ product_code;price_gross;vat;currency;stock;name
 10599580631369;971.99;20;EUR;1;Godin LG P90 2002 - Cognac Burst
 10536853307721;971.99;20;EUR;1;Godin LGX 1996-1999 - Cognac Burst
 10491691008329;831.59;20;EUR;1;Godin Radiator 1999 - Blue Pearloid
+10618006110537;583.19;20;EUR;1;Greco Boogie BG-1 1990s - Black
 10249247293769;790.55;20;EUR;1;Greco EG Les Paul 1970s - Cherry Sunburst
 10502845956425;646.91;20;EUR;1;Greco EG Les Paul 1970s - Cherry Sunburst
 10349679345993;701.99;20;EUR;1;Greco EG Les Paul 1970s - Ebony
@@ -542,7 +546,9 @@ product_code;price_gross;vat;currency;stock;name
 10249362276681;701.99;20;EUR;1;Greco EG480 Custom Les Paul 1970s - Sunburst
 10249290514761;701.99;20;EUR;1;Greco EG480R Custom Les Paul 1976 - Cherry Sunburst
 9729076822345;777.59;20;EUR;1;Greco J-80E 1991 - Sunburst
+10618007421257;680.39;20;EUR;1;Greco Japan Atomic AMB-42 Bass 1987 - White
 10451003310409;831.59;20;EUR;1;Greco Japan Device Bass 1987 - Vintage White
+10618008633673;874.79;20;EUR;1;Greco Japan EG 1977 - Brown Sunburst
 10616812339529;874.79;20;EUR;1;Greco Japan JB600N Bass 1976 - Natural
 10450997477705;738.71;20;EUR;1;Greco Japan Wild Scamper Series Bass 2002 - Pearl Silver
 10614771417417;680.39;20;EUR;1;Greco Japan Wood Fiber GP-400 - Sunburst
@@ -609,7 +615,6 @@ product_code;price_gross;vat;currency;stock;name
 9808922378569;3401.99;20;EUR;1;Ibanez Artist 2700 1979 - Natural
 10470328500553;554.03;20;EUR;1;Ibanez EDB 605 Ergodyne 5-String Bass 1999 - Gray Pewter
 9808930505033;833.36;20;EUR;1;Ibanez EKM10T-WRD-12-01 2014 - Wine Red
-10404949655881;646.91;20;EUR;1;Ibanez Ergodyne EDA905 5 String Bass 2001 - Titanium Silver
 9903021883721;369.35;20;EUR;1;Ibanez EX Series EX170L Lefthand 1993 - Black
 10580344799561;388.79;20;EUR;1;Ibanez Ghostrider GR320 1993 - Black
 10616715739465;874.79;20;EUR;1;Ibanez Indonesia X VBT700 2007 - White
