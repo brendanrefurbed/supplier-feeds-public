@@ -18,6 +18,7 @@ product_code;price_gross;vat;currency;stock;name
 10599594885449;680.39;20;EUR;1;Aria Pro II Stagecaster 1977 - Sunburst
 10612025786697;680.39;20;EUR;1;Aria Pro II Standard Les Paul 1977 - Tobacco
 10294094004553;350.99;20;EUR;1;Aria Pro II The Warrior-JR 1990s - Black
+10618264944969;583.19;20;EUR;1;Aria Pro II Viper VP 1990-1999 - Transparent Black Burst
 10520620237129;554.03;20;EUR;1;Aria Pro II XR Superstrat HSS 1988 - Black
 10590048813385;874.79;20;EUR;1;Aria Pro II ZZ Deluxe Explorer 1983 - Metallic Red
 10421658026313;369.35;20;EUR;1;AriaProII Excel Series 1990s - Sunburst
@@ -239,6 +240,7 @@ product_code;price_gross;vat;currency;stock;name
 10508661817673;1754.99;20;EUR;1;Fender Eric Clapton Signature American Stratocaster 2003 - Pewter
 10033144365385;161.99;20;EUR;1;Fender Frontman 15G Transistor Verstärker
 10451016089929;1108.07;20;EUR;1;Fender Highway One Telecaster 2009 - Vintage White
+10618268451145;971.99;20;EUR;1;Fender Japan '57 Reissue Precision Bass 1987-1988 - Black
 10381559562569;878.03;20;EUR;1;Fender Japan 52 Reissue Telecaster 1994-1995 - Fotoflame - Butterscotch Blonde
 10392751243593;1052.99;20;EUR;1;Fender Japan 52 Reissue Telecaster 1994-1995 - Natural
 10594952282441;1166.39;20;EUR;1;Fender Japan 54 Reissue Precision Bass 2004-2005 - Teal Metallic
@@ -302,6 +304,7 @@ product_code;price_gross;vat;currency;stock;name
 10423188095305;831.59;20;EUR;1;Fender Japan Precision / Jazz Bass 1993-1994 - Candy Apple Red
 10508832080201;738.71;20;EUR;1;Fender Japan Precision Bass 1999-2002 - Vintage White - Fretless
 10566253543753;971.99;20;EUR;1;Fender Japan Precision Bass Lyte 1987-1989 - Frost Red Metallic
+10618268778825;874.79;20;EUR;1;Fender Japan Pro-Feel STM Stratocaster 1993-1994 - Cream
 10599673495881;874.79;20;EUR;1;Fender Japan ST-33M Standard Stratocaster 1988-1989 - Vintage White
 10599635452233;874.79;20;EUR;1;Fender Japan ST-33M Stratocaster 1985-1986 - Black
 10599663108425;874.79;20;EUR;1;Fender Japan ST-357 Stratocaster 1988-1990 - Torino Red
@@ -351,6 +354,7 @@ product_code;price_gross;vat;currency;stock;name
 10492760260937;831.59;20;EUR;1;Fender Japan Stratocaster 1993-1994 - Sunburst
 10398968774985;242.99;20;EUR;1;Fender Japan Stratocaster Body - Red Repaint
 10618007781705;874.79;20;EUR;1;Fender Japan Stratocaster ST-43 1993-1994 - Metallic Red
+10618249937225;874.79;20;EUR;1;Fender Japan Stratocaster ST72 1984-1987 - Black
 10364991603017;1052.99;20;EUR;1;Fender Japan TC-72 Reissue Telecaster Custom 1997-2000 - Black
 10330880508233;242.99;20;EUR;1;Fender Japan Telecaster Body - Black
 10330880901449;242.99;20;EUR;1;Fender Japan Telecaster Body - Black
@@ -407,6 +411,7 @@ product_code;price_gross;vat;currency;stock;name
 10435605102921;2309.03;20;EUR;1;Fender USA Jazz Bass 1976 - Red Repaint
 10381668024649;878.03;20;EUR;1;Fender USA Lead II 1980 - Red
 10507567956297;1754.99;20;EUR;1;Fender USA Musicmaster II MOD - Koa Natural
+10618260750665;1263.59;20;EUR;1;Fender USA Stratocaster 2021 - 3-Tone Sunburst
 10023442415945;6317.99;20;EUR;1;Fender USA Telecaster 1968 - Natural
 10490237681993;2031.47;20;EUR;1;Fender USA The Strat 1980 - Candy Apple Red
 10580216578377;874.79;20;EUR;1;Fernandes BX-70 „The Function“ Explorer 1985-1987 - Vintage White
@@ -428,6 +433,7 @@ product_code;price_gross;vat;currency;stock;name
 10566286836041;485.99;20;EUR;1;Fernandes Japan FST-55 Superstrat 1990 - Metallic Blue
 10616726913353;485.99;20;EUR;1;Fernandes Japan Limited Edition PJ Bass 1980s-1990s - Metallic Red
 10614751199561;485.99;20;EUR;1;Fernandes Japan Revolver FR-55 1995-1996 - White
+10618250592585;485.99;20;EUR;1;Fernandes Japan Revolver FRB Bass 1988 - Black
 10575155560777;485.99;20;EUR;1;Fernandes Japan Revolver FRB-40 Bass 1993-1997 - Black
 10616731828553;485.99;20;EUR;1;Fernandes Japan Revolver FRB-42 Bass 1990s-2000s - Green Burst
 10390725067081;831.59;20;EUR;1;Fernandes Japan TE-95HT 1980 - Hotei Model
@@ -577,6 +583,7 @@ product_code;price_gross;vat;currency;stock;name
 10611890979145;680.39;20;EUR;1;Greco WSB-STD Supreme Sound Butter Jazz Bass 2013 - Dark Green Metallic
 10470186877257;646.91;20;EUR;1;Greco YN EG Les Paul 1970s - Vintage Sunburst
 10483902546249;1846.79;20;EUR;1;Gretsch 6119 Tennessee Rose 1995 - Cherry Red
+10618261209417;485.99;20;EUR;1;Gretsch China Electromatic G5220 Junior Jet II 2008 - Tobacco Sunburst
 10612031816009;874.79;20;EUR;1;Gretsch G5422G-12 Electromatic Classic Hollow Double-Cut 12-String 2024 - Walnut Stain
 10552785207625;583.19;20;EUR;1;gretsch g5445t Double Jet 2013 - Black
 10490148520265;2309.03;20;EUR;1;Gretsch G6122-1959 Chet Atkins Country Gentleman 2007 - Dark Cherry
