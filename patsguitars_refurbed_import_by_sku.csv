@@ -142,8 +142,8 @@ W1801811;1166.39;20;EUR;1;D‘Angelico Excel SS 2018 - Trans Black
 ED0717415_54;1457.99;20;EUR;1;Edwards by ESP E-AL-128 Alexi Laiho Signature Sawtooth 2007 - Black
 0435_51;680.39;20;EUR;1;Edwards by ESP E-J-78TV Bass 1995-2002 - Red
 0498_51;874.79;20;EUR;1;Edwards E-FR-140B Forest Bass - Natural
-0562;777.59;20;EUR;1;Edwards HEJ-95 Bass 1990s - Black
-ED1425670;874.79;20;EUR;1;Edwards Japan Artist E-T-170BD Bass - See Thru Fiesta Red
+0562_51;777.59;20;EUR;1;Edwards HEJ-95 Bass 1990s - Black
+ED1425670_51;874.79;20;EUR;1;Edwards Japan Artist E-T-170BD Bass - See Thru Fiesta Red
 ED0510216;874.79;20;EUR;1;Edwards Japan E-LP Custom 2005 - White
 ED1350363;1016.27;20;EUR;1;Edwards Japan E-SR-Kellog Hi-STANDARD KEN YOKOYAMA Signature 2013 - Orange Tiger
 ED1560233_54;874.79;20;EUR;1;Edwards Japan E-ST-90ALM Stratocaster 2015 - Sunburst
@@ -155,7 +155,7 @@ x00265;77.75;20;EUR;1;Effects Bakery French Bread Delay Effektpedal
 1611201997;1229.03;20;EUR;1;Epiphone Brendon Small Signature Snow Falcon 2016 - Snow Burst
 R02E0577;923.39;20;EUR;1;Epiphone Broadway AS 2002 - Sunburst
 6054154;790.55;20;EUR;1;Epiphone by Gibson Japan Les Paul 1996 - Ebony
-B21018549;583.19;20;EUR;1;Epiphone Czech Republic SG G-400 - Natural
+B21018549_54;583.19;20;EUR;1;Epiphone Czech Republic SG G-400 - Natural
 1102203504;738.71;20;EUR;1;Epiphone Explorer 2011 - Ebony
 18042301315_54;1016.27;20;EUR;1;Epiphone Explorer J-Hook Signature 2018 - Sherman Graphic
 I00081712_54;1263.59;20;EUR;1;Epiphone Firebird VII 2000 - Cardinal Red
@@ -283,6 +283,7 @@ JD16018379_54;1069.19;20;EUR;1;Fender Japan Exclusive Classic 60s Telecaster 201
 R020248_51;874.79;20;EUR;1;Fender Japan J-Craft Standard Jazz Bass JB-45 2004-2005 - Metallic Red
 S055252_51;874.79;20;EUR;1;Fender Japan J-Craft Standard Jazz Bass JB-53 2006-2008 - Cream
 R049552_54;874.79;20;EUR;1;Fender Japan J-Craft Standard Stratocaster ST-45 2004-2005 - 3-Tone Sunburst
+R035198_54;874.79;20;EUR;1;Fender Japan J-Craft Standard Telecaster TL-43 - Black
 L020050_51;874.79;20;EUR;1;Fender Japan Jazz Bass 1992 - 3-Tone Sunburst
 O077449_51;874.79;20;EUR;1;Fender Japan Jazz Bass 1997-2000 - 3-Tone Sunburst
 P059518_51;874.79;20;EUR;1;Fender Japan Jazz Bass JB-45 1993-1994 - Black
@@ -480,9 +481,9 @@ G090198_54;646.91;20;EUR;1;FGN Fujigen Japan JST-5R Stratocaster 2009 - Candy Ap
 J180795_51;646.91;20;EUR;1;FGN Fujigen JJB-6R Bass 2018 - Black
 B190143;777.59;20;EUR;1;FGN Japan J-Classic JST-6M 2019 - Black
 K150678;874.79;20;EUR;1;FGN Japan J-Standard Iliad 2015 - Off White Blonde
-J121551;777.59;20;EUR;1;FGN Japan J-Standard JJB-5R Bass 2012 - Metallic Red
+J121551_51;777.59;20;EUR;1;FGN Japan J-Standard JJB-5R Bass 2012 - Metallic Red
 F090690;777.59;20;EUR;1;FGN Japan J-Standard JST-5RH 2009 - Black
-I101249;777.59;20;EUR;1;FGN Japan Neo Classic NCJB-10R/AL Bass 2010 - Black
+I101249_51;777.59;20;EUR;1;FGN Japan Neo Classic NCJB-10R/AL Bass 2010 - Black
 B161149;1141.55;20;EUR;1;FGN Japan Neo Classic NCLS-20R 2016 - Heritage Darkburst
 x00359_54;388.79;20;EUR;1;Fine Crystal Series Stratocaster - Acryl Red
 x00391;439.55;20;EUR;1;Flying V Painted Pickguard - Black
@@ -503,6 +504,7 @@ x00400_54;583.19;20;EUR;1;Fresher Japan Vintage Stratocaster 1970s - Sunburst
 x00367_54;583.19;20;EUR;1;Fresher Japan Vintage Stratocaster Straighter 1970s - Vintage White
 0450_54;583.19;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
 0449_54;583.19;20;EUR;1;Fresher Vintage Japan Les Paul 1970s - Tobacco Sunburst
+0463_54;583.19;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1970s - Vintage White
 x00374_54;583.19;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-1981 - Sunburst
 0461_54;583.19;20;EUR;1;Fresher Vintage Japan Stratocaster 1970s - Black
 0487_51;174.95;20;EUR;1;Gibson Bass Case
@@ -531,9 +533,10 @@ x00374_54;583.19;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-198
 100431485;878.03;20;EUR;1;Gibson LPJ 2013 - Satin Cherry
 72597187;1754.99;20;EUR;1;Gibson Melody Maker DC 1977 - Sunburst
 03061610_54;2493.71;20;EUR;1;Gibson Pete Townshend Signature SG 2001 - Satin Cherry
-131021678;1069.19;20;EUR;1;Gibson USA Les Paul LPJ 2012 - Cherry
+131021678_54;1069.19;20;EUR;1;Gibson USA Les Paul LPJ 2012 - Cherry
 0533_52_51;161.99;20;EUR;1;Gibson USA SG Bass Case
-160083541;1166.39;20;EUR;1;Gibson USA Studio Faded Les Paul 2016 - Brown
+93228586;1263.59;20;EUR;1;Gibson USA Standard SG 1998 - Dark Red
+160083541_54;1166.39;20;EUR;1;Gibson USA Studio Faded Les Paul 2016 - Brown
 0521_52;129.59;20;EUR;1;Gibson USA Thunderbird Bass Case
 91990732_54;2216.15;20;EUR;1;Gibson V Firebird 1990 - Cardinal Red
 012260414;2631.95;20;EUR;1;Gibson Vegas High Roller 2006 - Felt Green
@@ -613,6 +616,7 @@ x00354;277.55;20;EUR;1;Harley Benton Hybrid Telecaster - Black
 0500;291.59;20;EUR;1;Harley Benton Progressive Line L-1000 - White
 x00381_54;462.23;20;EUR;1;Heavy Relic Stratocaster - Fiesta Red
 x00393_54;462.23;20;EUR;1;Heavy Relic Stratocaster - Red
+HF230772;583.19;20;EUR;1;History China Performance HST/m - Steel Black
 E201448_54;874.79;20;EUR;1;History CV-TV/M Telecaster 2020 - Natural
 D201042_54;831.59;20;EUR;1;History Japan CV-SV/R Stratocaster 2020 - Shell Pink
 B020473_54;646.91;20;EUR;1;History Japan Mini Stratocaster 2002 - Gunmetal Grey
@@ -693,6 +697,7 @@ A25176_54;777.59;20;EUR;1;Kramer Striker 1986-1988 - George Lynch Kamikaze Custo
 B15077_51;777.59;20;EUR;1;Kramer Striker JK-7000 Bass 1986-1988 - Vintage White
 CD9508;1760.39;20;EUR;1;Lake Placid Custom by Andre Waldenmaier HSS Floyd Rose 1995 - See Thru Green
 x00426_52;48.59;20;EUR;1;Landlord FX Compression Effektpedal
+04100979;680.39;20;EUR;1;Line 6 South Korea Variax Acoustic 700 - Natural
 x00331;155.51;20;EUR;1;LPD Pedals Sixty8 Overdrive Effect Pedal
 0469_52;116.63;20;EUR;1;Mad Professor Electric Blue Chorus Effektpedal
 BC0000500_51;631.79;20;EUR;1;Markbass MB GV4 Gloxy Val 2021–2022 - Surf Green
