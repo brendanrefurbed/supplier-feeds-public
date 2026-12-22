@@ -103,6 +103,7 @@ product_code;price_gross;vat;currency;stock;name
 10111480791369;2527.19;20;EUR;1;Cole Clark FL2EC-BLBL-SUN 2021 - Natural Sunburst
 10115807609161;123.11;20;EUR;1;Collins Stratocaster - Black
 10315865686345;615.59;20;EUR;1;CoolZ Japan Fujigen Stratocaster 2009 - Black
+10327231562057;615.59;20;EUR;1;CoolZ Japan Fujigen Stratocaster 2010 - Classic White
 10328250974537;615.59;20;EUR;1;CoolZ Japan Fujigen Stratocaster 2012 - Metallic Blue
 10479747694921;738.71;20;EUR;1;CoolZ Japan Les Paul 2007 - Natural Flametop
 10479291498825;646.91;20;EUR;1;CoolZ Japan Telecaster 2016 - Black
@@ -122,7 +123,6 @@ product_code;price_gross;vat;currency;stock;name
 10479744483657;738.71;20;EUR;1;Custom Made Heavy Metal Random Star - Skull
 10176910393673;69.97;20;EUR;1;D'Addario Planet Waves PW-CT-04 Chromatic Tuner Effect Pedal
 10618261832009;1069.19;20;EUR;1;D'Angelico South Korea Excel DC 2025 - Trans Cherry
-10520727781705;97.19;20;EUR;1;Danelectro Trip L Wah Effektpedal
 10580378976585;291.59;20;EUR;1;Dean Bret Michaels „The Player“ Signature Acoustic Guitar 2011 - Hot Rod Flames
 10565812945225;1263.59;20;EUR;1;Dean Buddy Blaze ML Limited Edition 2008 - Blaze Blue Graphic
 10552783634761;680.39;20;EUR;1;Dean Dave Mustaine Signature VMNT Flying V 2009 - Endgame Graphic
@@ -335,6 +335,7 @@ product_code;price_gross;vat;currency;stock;name
 10518892609865;369.35;20;EUR;1;Fender Japan ST-CHAMP Stratocaster 1993-1994 - Sunburst - Defekt
 10517430042953;410.39;20;EUR;1;Fender Japan ST-STD Neck
 10517442134345;410.39;20;EUR;1;Fender Japan ST-STD Neck
+10515441320265;874.79;20;EUR;1;Fender Japan ST-STD Stratocaster 1985-1986 - Vintage White
 10505615835465;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 1993-1994 - Black
 10520718475593;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 1993-1994 - Sunburst
 10535008305481;831.59;20;EUR;1;Fender Japan ST-STD Stratocaster 1993-1994 - Sunburst
@@ -529,6 +530,7 @@ product_code;price_gross;vat;currency;stock;name
 10415967469897;2770.19;20;EUR;1;Gibson Limited Edition Firebird V 1997 - Ebony
 10358174122313;878.03;20;EUR;1;Gibson LPJ 2013 - Satin Cherry
 10256705618249;1754.99;20;EUR;1;Gibson Melody Maker DC 1977 - Sunburst
+10379465457993;1385.63;20;EUR;1;Gibson Midtown Standard 2015 - Sunburst
 10528470171977;2493.71;20;EUR;1;Gibson Pete Townshend Signature SG 2001 - Satin Cherry
 10618245218633;1069.19;20;EUR;1;Gibson USA Les Paul LPJ 2012 - Cherry
 10592543113545;161.99;20;EUR;1;Gibson USA SG Bass Case
@@ -628,6 +630,7 @@ product_code;price_gross;vat;currency;stock;name
 10609028432201;971.99;20;EUR;1;Ibanez APEX2 2013 2013 - Green Shadow Flat
 10047306137929;369.35;20;EUR;1;Ibanez ART80 2009 - Black
 10276976656713;615.59;20;EUR;1;Ibanez Artcore AGS83B-ATF-12-01 2006 - Natural Burst
+10544373203273;340.19;20;EUR;1;Ibanez Artcore Vibrante AS63-CRP 2019 - Coral Pink
 9808922378569;3401.99;20;EUR;1;Ibanez Artist 2700 1979 - Natural
 10470328500553;554.03;20;EUR;1;Ibanez EDB 605 Ergodyne 5-String Bass 1999 - Gray Pewter
 9808930505033;833.36;20;EUR;1;Ibanez EKM10T-WRD-12-01 2014 - Wine Red
@@ -823,7 +826,6 @@ product_code;price_gross;vat;currency;stock;name
 10366186029385;527.03;20;EUR;1;Tokai LBX Electric Bass 1984 - Metallic Red
 10491668365641;923.39;20;EUR;1;Tokai Love Rock Les Paul DC 2008 - Cherry Red
 10599556317513;680.39;20;EUR;1;Tokai Silver Star Frankenstein Stratocaster 1980 - Custom EVH
-10611960152393;680.39;20;EUR;1;Tokai Silver Star SS-38 Stratocaster 1983 - Black
 10559167529289;874.79;20;EUR;1;Tokai Silver Star Stratocaster 1979 - Antigua
 10515357892937;738.71;20;EUR;1;Tokai Silver Star Stratocaster 1983 - Black refinished
 10381604716873;615.59;20;EUR;1;Tokai Silver Star Stratocaster 1983 - Red
@@ -849,7 +851,7 @@ product_code;price_gross;vat;currency;stock;name
 10546625577289;116.63;20;EUR;1;Walrus Audio Plainsman Effektpedal
 10487248093513;2309.03;20;EUR;1;Warwick Corvette $$ 2013 - Antique Tobacco
 10357047558473;878.03;20;EUR;1;Warwick Corvette $$ Bass 2011 - Natural
-9997843038537;777.59;20;EUR;1;Warwick Infinity RockBass 2018 - Natural
+10566244893001;1263.59;20;EUR;1;Warwick Corvette Standard 5-String Bass 2009 - Burgundy Red Oil
 10465423393097;554.03;20;EUR;1;Warwick RockBass Vampyre 2012 - Black
 10551797875017;680.39;20;EUR;1;Washburn MG-700 1995 1995 - Amber
 10598344753481;680.39;20;EUR;1;Washburn N1 Bettencourt Signature 2010 - Natural Matte
