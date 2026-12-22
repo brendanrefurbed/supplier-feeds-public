@@ -1,45 +1,43 @@
 product_code;price_gross;vat;currency;stock;name
-GITB1004;2472.12;21;EUR;1;Anton Wiegers Libra 1982 | Natural
+GITB1004;2342.52;21;EUR;1;Anton Wiegers Libra 1982 | Natural
 GITB1284;1618.92;21;EUR;1;Avalon A201CE 2003 | Natural
-GITB1213;2839.32;21;EUR;1;B&G Little Sister Private Build Limited Edition | Proper Copper
-GITB1248;1348.92;21;EUR;1;Charvel Jim Root Signature | Black
+GITB1213;2688.12;21;EUR;1;B&G Little Sister Private Build LE | Proper Copper
+GITB1248;1273.32;21;EUR;1;Charvel Jim Root Signature | Black
 GITB1325;646.92;21;EUR;1;Cort Space 5 2025 | Star Dust Green
 GITB1324;1078.92;21;EUR;1;D'Angelico Deluxe Brighton 2021 | Matte Walnut
-GITB1219;819.72;21;EUR;1;D'Angelico Premier Bob Weir Bedford | Matte Stone
+GITB1219;776.52;21;EUR;1;D'Angelico Premier Bob Weir Bedford | Matte Stone
 GITB1147;1722.6;21;EUR;1;Del-Tone 50's S-style | Black
 GITB1146;1722.6;21;EUR;1;Del-Tone 60's T-style | Gold
 GITB1149;1722.6;21;EUR;1;Del-Tone JM-style | Candy Apple Red
 GITB1253;2266.92;21;EUR;1;Del-Tone Stratocaster 00's | White
 GITB1356;1402.92;21;EUR;1;D’angelico Deluxe 59 2024 | Satin Honey
-GITB1244;614.52;21;EUR;1;Eastman E1DL | Satin
-GITB1246;1737.72;21;EUR;1;Eastman OM 10 TC 2023 | Thermo
+GITB1244;582.12;21;EUR;1;Eastman E1DL | Satin
+GITB1246;1640.52;21;EUR;1;Eastman OM 10 TC 2023 | Thermo
 GITB1266;3022.92;21;EUR;1;Ernie Ball Music Man JPXI 7 | Onyx
 GITB1265;3778.92;21;EUR;1;Ernie Ball Music Man Majesty | Iced Crimson
 GITB1308;1078.92;21;EUR;1;ESP LTD AW-7B Alex Wade Baritone | Natural
 GITB1359;1996.92;21;EUR;1;Fender American Prof. II Stratocaster 2024 | 3-Tone Sunburst
-GITB1224;3238.92;21;EUR;1;Fender Closet Classic Pro Custom Shop Telecaster | Black
+GITB1224;3076.92;21;EUR;1;Fender Closet Classic Pro Custom Shop Telecaster | Black
 GITB1303;1564.92;21;EUR;1;Fender Gold Foil Jazzmaster 2024 | Shoreline Gold
 GITB1351;970.92;21;EUR;1;Fender JA-90 Jim Adkins 2025 | Natural
 GITB1327;2154.6;21;EUR;1;Fender Jazzbass 1988 | Photoflame
-GITB1278;862.92;21;EUR;1;Fender Player II Stratocaster | 3 Tone Sunburst
 GITB1251;1726.92;21;EUR;1;Fender Stratocaster Plus USA 1991 | Natural
 GITB1360;1618.92;21;EUR;1;Fender Stratocaster USA 2022 | Blue
 GITB1272;1834.92;21;EUR;1;Fender Telecaster Limited Edition Japan 2019 | Inca Silver
 GITB1346;1618.92;21;EUR;1;Fender USA Deluxe Telecaster 2009 | 3-Tone Sunburst
 GITB1320;1402.92;21;EUR;1;Furch OM 2016 | Natural
 GITB1288;8638.92;21;EUR;1;Gibson CS '58 Les Paul Standard M2M 2022 | Faded Cherry
-GITB1241;3994.92;21;EUR;1;Gibson Dave Mustaine Signature Songwriter 2022 | Ebony
+GITB1241;3789.72;21;EUR;1;Gibson Dave Mustaine Signature Songwriter 2022 | Ebony
 GITB1191;2752.92;21;EUR;1;Gibson ES-335 Studio 1988 | Ebony
 GITB1269;7014.6;21;EUR;1;Gibson Explorer James Hetfield 1985 | Alpine White
 GITB1362;2698.92;21;EUR;1;Gibson Hummingbird Supreme 2018 | Antique Natural
-GITB1207;1942.92;21;EUR;1;Gibson Joe Bonamassa Les Paul Studio 2011 | Goldtop
-GITB1289;5182.92;21;EUR;1;Gibson Les Paul Custom Black Beauty 1999 | Ebony
+GITB1207;1845.72;21;EUR;1;Gibson Joe Bonamassa Les Paul Studio 2011 | Goldtop
 GITB1268;3886.92;21;EUR;1;Gibson Les Paul Standard 1976 | Wine Red
 GITB1358;2050.92;21;EUR;1;Gibson Les Paul Traditional 2014 | Cherry Sunburst
 GITB1306;3616.92;21;EUR;1;Gibson MOD-Shop Les Paul Supreme 2024 | Vignette
 GITB1290;2050.92;21;EUR;1;Gibson Nikki Sixx Signature Blackbird 2001 | Ebony
 GITB1297;1618.92;21;EUR;1;Gibson SG Special II EMG 2006 | Satin Ebony
-GITB1150;1359.72;21;EUR;1;Gibson Victory Artist 1982 | Sienna Sunburst
+GITB1150;1284.12;21;EUR;1;Gibson Victory Artist 1982 | Sienna Sunburst
 S01;10.75;21;EUR;1;GitaarBarbaar Elektrische Gitaarsnaren Regular Light (10-46)
 S02;29.11;21;EUR;1;GitaarBarbaar Elektrische Gitaarsnaren Regular Light (10-46) 3-Pack
 T01;74.52;21;EUR;1;GitaarBarbaar Gigbag Elektrische Gitaar
@@ -48,24 +46,24 @@ P04;10.75;21;EUR;1;GitaarBarbaar Viking Grip Plectrums 12-Pack Normal & Heavy
 P01;6.43;21;EUR;1;GitaarBarbaar Viking Grip Plectrums 6-Pack Normal & Heavy
 P02;6.43;21;EUR;1;GitaarBarbaar Viking Grip Plectrums 6-Pack Normal & Heavy
 GITB1312;1618.92;21;EUR;1;Guild F20 1976 | Natural
-GITB1188;960.12;21;EUR;1;Höfner Club 50 1962 | Sunburst
+GITB1188;906.12;21;EUR;1;Höfner Club 50 1962 | Sunburst
 GITB1340;1078.92;21;EUR;1;Ibanez AR300 Artist 2006 | Honeyburst
 GITB1275;1078.92;21;EUR;1;Ibanez Ashula Sars6 2000 | White Matt
 GITB1354;862.92;21;EUR;1;Ibanez BTB 740 2018 | Natural Satin
 GITB1252;1402.92;21;EUR;1;Ibanez JSM10_VYR 2020 | Vintage Sunburst
-GITB1231;1003.32;21;EUR;1;Ibanez Radius 540R | Bright Red Burst
+GITB1231;949.32;21;EUR;1;Ibanez Radius 540R | Bright Red Burst
 GITB1249;1111.32;21;EUR;1;Ibanez RG1120PBZ Premium 2020 | Caribbean Islet Flat
 GITB1259;1273.32;21;EUR;1;Ibanez RGD71ALMS | Black Aurora Burst
-GITB1238;1845.72;21;EUR;1;Ibanez ST924 1980 | Walnut
+GITB1238;1748.52;21;EUR;1;Ibanez ST924 1980 | Walnut
 GITB1280;1726.92;21;EUR;1;Ibanez SZ4020FM Prestige 2007 | Natural Flat
 GITB1291;1618.92;21;EUR;1;Ibanez SZ4020FM Prestige 2007 | Transparent Flat Black
-GITB1143;1035.72;21;EUR;1;Josef Sandner Isana Archtop (Deluxe) 1959 | Red Sunburst
+GITB1143;981.72;21;EUR;1;Josef Sandner Isana Archtop (Deluxe) 1959 | Red Sunburst
 GITB1282;862.92;21;EUR;1;Kremona M-15E 2010 | Satin
 GITB1295;1618.92;21;EUR;1;Kritz Stradovarius S202 | Gloss Transparant
 GITB1294;1456.92;21;EUR;1;Kritz Stradovarius S909 | Natural
 GITB1363;1402.92;21;EUR;1;Larrivee P-03 Custom 2014 | Natural
 GITB1322;808.92;21;EUR;1;Legator N6ss Super Shred | High Gloss Blue
-GITB1163;3314.52;21;EUR;1;Lowden S-35W 2019 | Figured Walnut Natural
+GITB1163;3141.72;21;EUR;1;Lowden S-35W 2019 | Figured Walnut Natural
 GITB1345;2050.92;21;EUR;1;Martin DCPA-4 2011 | Natural
 GITB1218;1942.92;21;EUR;1;Martin GPC 16 Spruce | Natural
 GITB1352;1186.92;21;EUR;1;Music Man Sub 1 2004 | Textured Red
@@ -74,7 +72,6 @@ GITB1305;5722.92;21;EUR;1;PRS Custom 24 10-Top Floyd Rose 2014 | Teal Black
 GITB1274;4318.92;21;EUR;1;PRS Custom 24 25th Anniversary 2000's | Grey Black Blue Burst
 GITB1311;862.92;21;EUR;1;PRS SE Paul's Guitar 2022 | Faded Blue Burst
 GITB1304;679.32;21;EUR;1;PRS SE Tremonti 2010 | Black
-GITB1283;646.92;21;EUR;1;Prudencio Saez 145 2000's | Natural
 GITB1299;754.92;21;EUR;1;Royall DLT 6/DSB | Satin Sunburst
 GITB1309;2245.32;21;EUR;1;Sandberg California VS4 Lionel Aged | Sherwood Green
 GITB1281;1618.92;21;EUR;1;Schecter KM7 MKI 2017 | Transparent Black
