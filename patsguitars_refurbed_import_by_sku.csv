@@ -28,7 +28,6 @@ SL129927;77.75;20;EUR;1;Arion MTE-1 Tubulator Effektpedal
 L08070919;831.59;20;EUR;1;B.C. Rich Beast 2008 - Red
 BA08030785_54;680.39;20;EUR;1;B.C. Rich Body Art Collection 2003 - Brass City
 SA06030738_54;680.39;20;EUR;1;B.C. Rich Body Art Collection 2003 - Flesh Ring
-BA02030476_54;680.39;20;EUR;1;B.C. Rich Body Art Collection 2003 - Maggot Man
 BA05030289_55;680.39;20;EUR;1;B.C. Rich Body Art Collection 2003 - Spiro Light
 42140044_54;874.79;20;EUR;1;B.C. Rich Body Art Collection 2003 - The Bitch´s Back
 BA01040240_54;680.39;20;EUR;1;B.C. Rich Body Art Collection 2003 - The Fly
@@ -109,6 +108,7 @@ K070048_54;738.71;20;EUR;1;CoolZ Japan Les Paul 2007 - Natural Flametop
 H160725_54;646.91;20;EUR;1;CoolZ Japan Telecaster 2016 - Black
 E070060;615.59;20;EUR;1;CoolZ Japan ZJB-1R Jazz Bass 2007 - Sunburst
 L130593_54;777.59;20;EUR;1;CoolZ Japan ZLC-1 Les Paul 2013 - Black
+K111211;777.59;20;EUR;1;CoolZ Japan ZSG-1 - Cherry
 B170020;615.59;20;EUR;1;CoolZ Japan ZST-10R Stratocaster 2017 - Sunburst
 A100086_54;615.59;20;EUR;1;CoolZ Japan ZST-1R Stratocaster 2010 - Lace Placid Blue
 I140453;615.59;20;EUR;1;CoolZ Japan ZST-1R Stratocaster 2014 - Candy Apple Red
@@ -279,6 +279,7 @@ JD16018379_54;1069.19;20;EUR;1;Fender Japan Exclusive Classic 60s Telecaster 201
 R020248_51;874.79;20;EUR;1;Fender Japan J-Craft Standard Jazz Bass JB-45 2004-2005 - Metallic Red
 S055252_51;874.79;20;EUR;1;Fender Japan J-Craft Standard Jazz Bass JB-53 2006-2008 - Cream
 R049552_54;874.79;20;EUR;1;Fender Japan J-Craft Standard Stratocaster ST-45 2004-2005 - 3-Tone Sunburst
+U002363_54;874.79;20;EUR;1;Fender Japan J-Craft Standard Stratocaster ST-STD - 3-Tone Sunburst
 R035198_54;874.79;20;EUR;1;Fender Japan J-Craft Standard Telecaster TL-43 - Black
 L020050_51;874.79;20;EUR;1;Fender Japan Jazz Bass 1992 - 3-Tone Sunburst
 O077449_51;874.79;20;EUR;1;Fender Japan Jazz Bass 1997-2000 - 3-Tone Sunburst
@@ -299,6 +300,7 @@ T028574_51;790.55;20;EUR;1;Fender Japan JB-STD Jazz Bass 2007-2010 - Vintage Whi
 R031011_51;831.59;20;EUR;1;Fender Japan JB45 Jazz Bass 2004-2005 - Black
 x00219;790.55;20;EUR;1;Fender Japan JV Stratocaster MOD 1982 - Natural
 O029094_54;923.39;20;EUR;1;Fender Japan Left-Handed Stratocaster 1997-2000 - Sunburst
+JD22014709_54;874.79;20;EUR;1;Fender Japan Made in Japan Junior Collection Stratocaster - Satin Daphne Blue
 R033688;790.55;20;EUR;1;Fender Japan PB-43 Precision Bass 2004-2005 - Sunburst
 T000608_51;831.59;20;EUR;1;Fender Japan PB-50 Precision Bass 1994-1995 - Black
 G037029_51;777.59;20;EUR;1;Fender Japan PJ-36 Jazz Bass Special 1985-1986 - Gloss Black
@@ -352,6 +354,7 @@ U025725_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 1995-1996 - Candy App
 T059581_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 2007-2010 - Sunburst
 U040783_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass 2010-2012 - Candy Apple Red
 T011811_51;874.79;20;EUR;1;Fender Japan Standard Jazz Bass JB-STD - Black
+Q003218_54;874.79;20;EUR;1;Fender Japan Standard Stratocaster - Black
 MJT23_55;410.39;20;EUR;1;Fender Japan STM-94M Neck
 H035968_54;874.79;20;EUR;1;Fender Japan Stratocaster 1988-1989 - Black
 P066505_54;874.79;20;EUR;1;Fender Japan Stratocaster 1993-1994 - Metallic Red
@@ -516,7 +519,6 @@ x00374_54;583.19;20;EUR;1;Fresher Vintage Japan Straighter Stratocaster 1976-198
 170042249_54;2770.19;20;EUR;1;Gibson Firebird V 2017 - Vintage Sunburst
 160101719_54;2585.51;20;EUR;1;Gibson Firebird V T 2016 - Sunburst
 00151333_54;2031.47;20;EUR;1;Gibson Gothic Explorer 2001 - Matte Black
-02770023;2309.03;20;EUR;1;Gibson J-100XT 2000 - Natural
 82222561;1580.03;20;EUR;1;Gibson J-45 Deluxe 1982 - Vintage Sunburst
 140082932_54;1662.11;20;EUR;1;Gibson Les Paul Classic 2014 - Ebony
 83390502;3071.51;20;EUR;1;Gibson Les Paul Deluxe 1980 - Natural
@@ -824,6 +826,7 @@ L23750_54;738.71;20;EUR;1;Tokai Japan Limited Edition ST-33 Stratocaster 1985 - 
 4018977;527.03;20;EUR;1;Tokai LBX Electric Bass 1984 - Metallic Red
 0817991_54;923.39;20;EUR;1;Tokai Love Rock Les Paul DC 2008 - Cherry Red
 0011470_54;680.39;20;EUR;1;Tokai Silver Star Frankenstein Stratocaster 1980 - Custom EVH
+3042741_54;680.39;20;EUR;1;Tokai Silver Star SS-38 Stratocaster 1983 - Black
 9005351_54;874.79;20;EUR;1;Tokai Silver Star Stratocaster 1979 - Antigua
 3030764_54;738.71;20;EUR;1;Tokai Silver Star Stratocaster 1983 - Black refinished
 3041905;615.59;20;EUR;1;Tokai Silver Star Stratocaster 1983 - Red
