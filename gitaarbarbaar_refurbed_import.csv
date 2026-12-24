@@ -2,6 +2,7 @@ product_code;price_gross;vat;currency;stock;name
 GITB1004;2342.52;21;EUR;1;Anton Wiegers Libra 1982 | Natural
 GITB1284;1618.92;21;EUR;1;Avalon A201CE 2003 | Natural
 GITB1213;2688.12;21;EUR;1;B&G Little Sister Private Build LE | Proper Copper
+GITB1313;1510.92;21;EUR;1;BO-EL Big Generator DLX 4 2016 | Translucent Purple
 GITB1248;1273.32;21;EUR;1;Charvel Jim Root Signature | Black
 GITB1325;646.92;21;EUR;1;Cort Space 5 2025 | Star Dust Green
 GITB1324;1078.92;21;EUR;1;D'Angelico Deluxe Brighton 2021 | Matte Walnut
@@ -10,16 +11,19 @@ GITB1147;1722.6;21;EUR;1;Del-Tone 50's S-style | Black
 GITB1146;1722.6;21;EUR;1;Del-Tone 60's T-style | Gold
 GITB1149;1722.6;21;EUR;1;Del-Tone JM-style | Candy Apple Red
 GITB1253;2266.92;21;EUR;1;Del-Tone Stratocaster 00's | White
+GITB1196;1521.72;21;EUR;1;Druzkowski Oktane 6 | Dark Walnut Natural
 GITB1356;1402.92;21;EUR;1;D’angelico Deluxe 59 2024 | Satin Honey
 GITB1244;582.12;21;EUR;1;Eastman E1DL | Satin
 GITB1246;1640.52;21;EUR;1;Eastman OM 10 TC 2023 | Thermo
 GITB1266;3022.92;21;EUR;1;Ernie Ball Music Man JPXI 7 | Onyx
 GITB1265;3778.92;21;EUR;1;Ernie Ball Music Man Majesty | Iced Crimson
+GITB1370;1392.12;21;EUR;1;ESP LTD Deluxe EC-1000 EverTune 2026 | Black Satin
 GITB1359;1996.92;21;EUR;1;Fender American Prof. II Stratocaster 2024 | 3-Tone Sunburst
 GITB1224;3076.92;21;EUR;1;Fender Closet Classic Pro Custom Shop Telecaster | Black
 GITB1303;1564.92;21;EUR;1;Fender Gold Foil Jazzmaster 2024 | Shoreline Gold
 GITB1351;970.92;21;EUR;1;Fender JA-90 Jim Adkins 2025 | Natural
 GITB1327;2154.6;21;EUR;1;Fender Jazzbass 1988 | Photoflame
+GITB1361;2158.92;21;EUR;1;Fender Stratocaster Eric Clapton 2013 | Olympic White
 GITB1251;1726.92;21;EUR;1;Fender Stratocaster Plus USA 1991 | Natural
 GITB1360;1618.92;21;EUR;1;Fender Stratocaster USA 2022 | Blue
 GITB1272;1834.92;21;EUR;1;Fender Telecaster Limited Edition Japan 2019 | Inca Silver
@@ -44,6 +48,7 @@ P03;10.75;21;EUR;1;GitaarBarbaar Viking Grip Plectrums 12-Pack Normal & Heavy
 P04;10.75;21;EUR;1;GitaarBarbaar Viking Grip Plectrums 12-Pack Normal & Heavy
 P01;6.43;21;EUR;1;GitaarBarbaar Viking Grip Plectrums 6-Pack Normal & Heavy
 P02;6.43;21;EUR;1;GitaarBarbaar Viking Grip Plectrums 6-Pack Normal & Heavy
+GITB1375;1078.92;21;EUR;1;Godin Acousticaster Lr Baggs 1992 | Natural
 GITB1312;1618.92;21;EUR;1;Guild F20 1976 | Natural
 GITB1188;906.12;21;EUR;1;Höfner Club 50 1962 | Sunburst
 GITB1340;1078.92;21;EUR;1;Ibanez AR300 Artist 2006 | Honeyburst
@@ -51,6 +56,7 @@ GITB1275;1078.92;21;EUR;1;Ibanez Ashula Sars6 2000 | White Matt
 GITB1354;862.92;21;EUR;1;Ibanez BTB 740 2018 | Natural Satin
 GITB1231;949.32;21;EUR;1;Ibanez Radius 540R | Bright Red Burst
 GITB1249;1111.32;21;EUR;1;Ibanez RG1120PBZ Premium 2020 | Caribbean Islet Flat
+GITB1369;592.92;21;EUR;1;Ibanez RG7320EX 2023 | Mat Zwart
 GITB1259;1273.32;21;EUR;1;Ibanez RGD71ALMS | Black Aurora Burst
 GITB1238;1748.52;21;EUR;1;Ibanez ST924 1980 | Walnut
 GITB1280;1726.92;21;EUR;1;Ibanez SZ4020FM Prestige 2007 | Natural Flat
@@ -59,7 +65,6 @@ GITB1143;981.72;21;EUR;1;Josef Sandner Isana Archtop (Deluxe) 1959 | Red Sunburs
 GITB1282;862.92;21;EUR;1;Kremona M-15E 2010 | Satin
 GITB1295;1618.92;21;EUR;1;Kritz Stradovarius S202 | Gloss Transparant
 GITB1294;1456.92;21;EUR;1;Kritz Stradovarius S909 | Natural
-GITB1363;1402.92;21;EUR;1;Larrivee P-03 Custom 2014 | Natural
 GITB1322;808.92;21;EUR;1;Legator N6ss Super Shred | High Gloss Blue
 GITB1163;3141.72;21;EUR;1;Lowden S-35W 2019 | Figured Walnut Natural
 GITB1352;1186.92;21;EUR;1;Music Man Sub 1 2004 | Textured Red
@@ -71,6 +76,8 @@ GITB1304;679.32;21;EUR;1;PRS SE Tremonti 2010 | Black
 GITB1299;754.92;21;EUR;1;Royall DLT 6/DSB | Satin Sunburst
 GITB1309;2245.32;21;EUR;1;Sandberg California VS4 Lionel Aged | Sherwood Green
 GITB1281;1618.92;21;EUR;1;Schecter KM7 MKI 2017 | Transparent Black
+GITB1371;862.92;21;EUR;1;Schecter Sun Valley Super Shredder FR 2016 | Black Satin
 GITB1338;884.52;21;EUR;1;Takamine EN1012 1999 | Natural
+GITB1368;3238.92;21;EUR;1;Taylor 714 1996 | Cedar / Rosewood
 GITB1343;592.92;21;EUR;1;Taylor Academy 12E 2018 | Natural
 GITB1233;700.92;21;EUR;1;Tokai Love Rock 2005 | Sunburst
