@@ -125,7 +125,6 @@ product_code;price_gross;vat;currency;stock;name
 10176910393673;69.97;20;EUR;1;D'Addario Planet Waves PW-CT-04 Chromatic Tuner Effect Pedal
 10618261832009;1069.19;20;EUR;1;D'Angelico South Korea Excel DC 2025 - Trans Cherry
 10580378976585;291.59;20;EUR;1;Dean Bret Michaels „The Player“ Signature Acoustic Guitar 2011 - Hot Rod Flames
-10565812945225;1263.59;20;EUR;1;Dean Buddy Blaze ML Limited Edition 2008 - Blaze Blue Graphic
 10552783634761;680.39;20;EUR;1;Dean Dave Mustaine Signature VMNT Flying V 2009 - Endgame Graphic
 10057537618249;874.79;20;EUR;1;Dean DBZ Bird of Prey 2009 - Cherry Red
 10365914120521;878.03;20;EUR;1;Dean Dimebag Barrel Signature 2020 - Dime o Flage - Defect
@@ -225,7 +224,6 @@ product_code;price_gross;vat;currency;stock;name
 10599692239177;1360.79;20;EUR;1;Fender American Professional Jazz Bass 2017 - Natural
 10536675443017;1200.95;20;EUR;1;Fender American Special Stratocaster 2015 - Sunburst
 10590124573001;1263.59;20;EUR;1;Fender American Standard Stratocaster 1993 - Sunburst
-10216615838025;790.55;20;EUR;1;Fender American Stratocaster / Partcaster 2022 2022 - Vintage White
 9997845135689;2915.99;20;EUR;1;Fender American Stratocaster 1982 - Sunburst
 10379462148425;1141.55;20;EUR;1;Fender American Telecaster 1995 - Vintage White
 10358276555081;1555.19;20;EUR;1;Fender American Vintage 62 Reissue Jazz Bass 1996 - Sunburst
@@ -451,6 +449,7 @@ product_code;price_gross;vat;currency;stock;name
 10618250592585;485.99;20;EUR;1;Fernandes Japan Revolver FRB Bass 1988 - Black
 10575155560777;485.99;20;EUR;1;Fernandes Japan Revolver FRB-40 Bass 1993-1997 - Black
 10616731828553;485.99;20;EUR;1;Fernandes Japan Revolver FRB-42 Bass 1990s-2000s - Green Burst
+10625801388361;485.99;20;EUR;1;Fernandes Japan Revolver SFR-50 1990s - Metallic Red
 10390725067081;831.59;20;EUR;1;Fernandes Japan TE-95HT 1980 - Hotei Model
 10508548178249;554.03;20;EUR;1;Fernandes Japan The Function HSS Stratocaster 1987 - Black
 10491692712265;583.19;20;EUR;1;Fernandes Japan The Function Stratocaster 2008 - Red
@@ -897,6 +896,7 @@ product_code;price_gross;vat;currency;stock;name
 10445033865545;646.91;20;EUR;1;Yamaha Japan MG-IIIR  1989-1990 - Vintage White
 10403398058313;615.59;20;EUR;1;Yamaha Japan MG-IIR 1990 - Black
 10403352609097;615.59;20;EUR;1;Yamaha Japan MG-MII 1990 - Blue Burst
+10625766949193;680.39;20;EUR;1;Yamaha Japan Motion B MB-III Bass 1987 - Natural
 10599563034953;485.99;20;EUR;1;Yamaha Japan No.40 Dymanic Vintage Acoustic Guitar 1966 - Natural
 10403409658185;615.59;20;EUR;1;Yamaha Japan PB400R Precision Bass 1984 - Blue Burst
 10556527411529;680.39;20;EUR;1;Yamaha Japan RBX Super Medium Series Bass 1986–1989 - Metallic Red
