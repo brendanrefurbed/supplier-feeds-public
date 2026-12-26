@@ -108,6 +108,7 @@ product_code;price_gross;vat;currency;stock;name
 10479747694921;738.71;20;EUR;1;CoolZ Japan Les Paul 2007 - Natural Flametop
 10479291498825;646.91;20;EUR;1;CoolZ Japan Telecaster 2016 - Black
 10381478363465;615.59;20;EUR;1;CoolZ Japan ZJB-1R Jazz Bass 2007 - Sunburst
+10636251857225;680.39;20;EUR;1;CoolZ Japan ZJB-M1R Bass 2011 - Metallic Red
 10599622705481;777.59;20;EUR;1;CoolZ Japan ZLC-1 Les Paul 2013 - Black
 10366130684233;615.59;20;EUR;1;CoolZ Japan ZST-10R Stratocaster 2017 - Sunburst
 10400834126153;615.59;20;EUR;1;CoolZ Japan ZST-1R Stratocaster 2010 - Lace Placid Blue
@@ -136,6 +137,7 @@ product_code;price_gross;vat;currency;stock;name
 10192902390089;131.21;20;EUR;1;DOD FX25 Envelope Filter Effect Pedal - USA
 10192934076745;131.21;20;EUR;1;DOD FX50-B Overdrive Effect Pedal - USA
 10423187407177;1846.79;20;EUR;1;Duesenberg Rocket II Flying V 2005 - Black and White
+10636227051849;1943.99;20;EUR;1;Duesenberg Starplayer TV+ 2011 - Black
 10551802069321;1166.39;20;EUR;1;D‘Angelico Excel SS 2018 - Trans Black
 10574924153161;1457.99;20;EUR;1;Edwards by ESP E-AL-128 Alexi Laiho Signature Sawtooth 2007 - Black
 10580143112521;680.39;20;EUR;1;Edwards by ESP E-J-78TV Bass 1995-2002 - Red
@@ -143,6 +145,7 @@ product_code;price_gross;vat;currency;stock;name
 10618252984649;777.59;20;EUR;1;Edwards HEJ-95 Bass 1990s - Black
 10618005979465;874.79;20;EUR;1;Edwards Japan Artist E-T-170BD Bass - See Thru Fiesta Red
 10618262094153;874.79;20;EUR;1;Edwards Japan E-LP Custom 2005 - White
+10636225577289;971.99;20;EUR;1;Edwards Japan E-LS 2020 - Yellow
 10470190350665;1016.27;20;EUR;1;Edwards Japan E-SR-Kellog Hi-STANDARD KEN YOKOYAMA Signature 2013 - Orange Tiger
 10573154681161;874.79;20;EUR;1;Edwards Japan E-ST-90ALM Stratocaster 2015 - Sunburst
 10536815362377;1200.95;20;EUR;1;Edwards Japan FV Flying V 2005 - Cherry
@@ -865,6 +868,7 @@ product_code;price_gross;vat;currency;stock;name
 10599701741897;680.39;20;EUR;1;Washburn N1 Nuno Bettencourt Signature 1995 - Gloss Black
 10536803270985;738.71;20;EUR;1;Washburn N1 Nuno Bettencourt Signature 1995 - Natural
 10599698039113;680.39;20;EUR;1;Washburn N2 Nuno Bettencourt Signature 1996 - Trans Red Matte
+10636230033737;680.39;20;EUR;1;Washburn Nuno Bettencourt N2 - Natural
 10483844710729;646.91;20;EUR;1;Washburn Nuno Bettencourt Signature Model 1995 - Transparent Red
 10599632404809;680.39;20;EUR;1;Washburn Scavenger SB-4 Bass 1988 - Black
 10450869879113;646.91;20;EUR;1;Westminster Japan Vintage Les Paul 1970s - Cherry Sunburst
