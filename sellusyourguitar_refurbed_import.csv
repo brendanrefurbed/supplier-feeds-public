@@ -1,4 +1,17 @@
 product_code;price_gross;vat;currency;stock;name
+1301226271010;650.0;20;GBP;1;Fender Player Plus Stratocaster Tequila Sunrise 2022 Electric Guitar
+1191226268713;790.0;20;GBP;1;EVH Frankenstein Relic Series Black Relic 2022 Electric Guitar
+1231126262011;980.0;20;GBP;1;Takamine Santa Fe LTD97 1997 Japan Acoustic Guitar
+1191226268691;870.0;20;GBP;1;Gibson The Paul II Gloss Black 1996 Electric Guitar
+1241226269955;1020.0;20;GBP;1;Fender ‘65 Princeton Reverb 1x10” 12W All-Valve Electric Guitar Amplifier Combo
+1241226269953;970.0;20;GBP;1;Fender American Standard Stratocaster Midnight Wine 1988 Left-Handed Electric Gu
+1090626214760;1610.0;20;GBP;1;Jackson American Series Soloist SL2MG Satin Lambo Orange Electric Guitar
+1211226269092;1740.0;20;GBP;1;Ernie Ball Music Man Luke 3 HSS Tremolo Refinished White 2016 Electric Guitar
+1101226266440;1420.0;20;GBP;1;Gibson Explorer T Ebony 2016 Electric Guitar
+1071226265270;1610.0;20;GBP;1;PRS EG-3 Series II Faded Blue Burst 1991 Electric Guitar
+1061226265200;1970.0;20;GBP;1;Fender Select Telecaster 2012 Violin Burst Electric Guitar
+1061226265201;1970.0;20;GBP;1;Ernie Ball Music Man Cutlass RS Firemist Silver 2018 Electric Guitar
+1251026253710;1820.0;20;GBP;1;Duesenberg Gran Majesto Vintage Burst 2023 Semi-Hollow Electric Guitar
 1261026254240;2090.0;20;GBP;1;Fender Ltd Edition Ultra Luxe '60s Stratocaster Ice Blue Metallic Heirloom 2025
 1211126261410;1680.0;20;GBP;1;Martin D-18 Satin 2023 Dreadnought Acoustic Guitar
 1211226268960;3100.0;20;GBP;1;Ernie Ball Music Man Majesty 6 Ember Glow 2020 Electric Guitar
@@ -58,7 +71,6 @@ product_code;price_gross;vat;currency;stock;name
 1271126263150;1210.0;20;GBP;1;Fender American Acoustasonic Telecaster All-Mahogany Natural 2025 Hybrid
 1201126261120;1500.0;20;GBP;1;Fender Eric Clapton Stratocaster Olympic White 2023 Electric Guitar
 1281126263211;2000.0;20;GBP;1;Fender Special Edition Jaguar Thinline 3-Colour Sunburst 2012 Electric Guitar
-1231126261530;650.0;20;GBP;1;PRS SE Custom 24 Quilt Cherry Sunburst 2020 Electric Guitar
 1281126263210;3440.0;20;GBP;1;Gibson ES-335TD 'Norlin Era' Walnut 1978 Semi-Hollow Electric Guitar
 1240726226152;290.0;20;GBP;1;DBZ Barchetta White Electric Guitar
 1301126263650;1630.0;20;GBP;1;Fender American Ultra Jazzmaster Mocha Burst 2023 Electric Guitar
@@ -78,7 +90,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1231126261990;670.0;20;GBP;1;Charvel San Dimas Style 1 HS HT Snow White 2014 Electric Guitar
 1231126262110;2590.0;20;GBP;1;Wilcock Mullarkey Mocha Short Scale Electric Bass
 1151126259720;630.0;20;GBP;1;PRS SE Paul Allender 2009 Purple Burst Electric Guitar
-1181126260530;450.0;20;GBP;1;Epiphone L-00 Standard Vintage Sunburst 2025 Electro-Acoustic Guitar
 1101126258110;340.0;20;GBP;1;Aria TA-Classic Wine Red Semi-Hollow Electric Guitar
 1201126261210;670.0;20;GBP;1;Line 6 James Tyler Variax JTV-69 Black 2011 Electric Modelling Guitar
 1091126258070;510.0;20;GBP;1;Epiphone 1959 Les Paul Standard Outfit Aged Dark Cherry Burst 2023 Guitar
@@ -136,6 +147,7 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1301026255170;3040.0;20;GBP;1;Martin HD-35 Gloss Natural 2022 Dreadnought Acoustic Guitar
 1221026253000;1580.0;20;GBP;1;Guild M40e Troubadour Antique Burst 2017 Electro Acoustic Guitar
 1221026253110;1080.0;20;GBP;1;Fender MIJ Traditional 60s Telecaster Custom Fiesta Red 2025 Electric Guitar
+1121026249770;2100.0;20;GBP;1;Ernie Ball Music Man StingRay HT Golden Delicious 2025 Electric Guitar
 1301026255171;1580.0;20;GBP;1;Eastman T184MX Classic 2023 Hollow Body Electric Guitar
 1231026253480;1820.0;20;GBP;1;Gibson Rex Brown Signature Thunderbird Ebony 2022 Electric Bass
 1061026248421;690.0;20;GBP;1;Reverend Double Agent W Italian Purple Electric Guitar
@@ -267,7 +279,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1040826229070;570.0;20;GBP;1;Yamaha LLX6A Gloss Natural 2012 Electro-Acoustic Guitar
 1290726227460;970.0;20;GBP;1;Ernie Ball MusicMan SUB 1 Guitar Textured Cinnamon 2004 Electric Guitar
 1010526205620;1640.0;20;GBP;1;Auden Sunset Series Grace Golden Sunburst 2024 Electro-Acoustic Guitar
-1040826229090;1700.0;20;GBP;1;Gibson J-45 Studio Walnut Gloss Natural 2023 Electro-Acoustic Guitar
 1250726226290;1360.0;20;GBP;1;Dingwall D-Roc Standard Matte Blue-To-Purple Colorshift Multi-Scale
 1090726222610;3780.0;20;GBP;1;Martin OMJM 20th Anniversary Platinum Gray Burst 2024 John Mayer Signature
 1120526208005;220.0;20;GBP;1;Gibson Late 70’s Dirty Fingers T.Top Neck Humbucker w/ Gold Bobbins
@@ -300,7 +311,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1210626217877;1240.0;20;GBP;1;Maruszczyk Elwood 4a Gloss White Electric Bass
 1250526211133;440.0;20;GBP;1;ESP LTD MH-203QM See Thru Blue 2020 Electric Guitar
 1060626213870;530.0;20;GBP;1;Guild M-120L Natural Gloss 2022 Concert Acoustic Guitar
-1120626215690;610.0;20;GBP;1;Epiphone Sheraton II Vintage Sunburst 1996 Semi-Hollow Electric Guitar
 1090626214850;520.0;20;GBP;1;Jackson X Series Surfcaster 2025 Satin Black Electric Guitar
 1140825125973;6590.0;20;GBP;1;Gibson Custom Shop Inspired By Joe Bonamassa Les Paul Goldtop 2012 Signature
 1140825125975;4830.0;20;GBP;1;Gibson Custom Shop Joe Bonamassa Signature Les Paul Standard 2012 ‘Bonaburst’
@@ -367,7 +377,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1110226181461;610.0;20;GBP;1;Fender Classic Series '50s Stratocaster 3-Colour Sunburst 2003 Electric Guitar
 1090226180960;1710.0;20;GBP;1;Gibson Les Paul Standard Lite Double Cutaway Trans Amber 2000 Electric Guitar
 1140126171463;340.0;20;GBP;1;Chapman ML1 Natural Satin Mahogany 2016 Electric Guitar
-1020226177881;390.0;20;GBP;1;Gretsch G5236 Electromatic Pro Jet Silver Sparkle 2010 Electric Guitar
 1260126175553;2550.0;20;GBP;1;National Tricone Polychrome 2007 Resonator Acoustic Guitar
 1091225160950;1380.0;20;GBP;1;Legator Ninja X6-CB Caribbean Blue 2022 Electric Guitar
 1201125155572;2030.0;20;GBP;1;Taylor CPSM Chris Proctor Signature Gloss Natural 2000 Electro-Acoustic Guitar
