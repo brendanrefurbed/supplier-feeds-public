@@ -1,6 +1,5 @@
 product_code;price_gross;vat;currency;stock;name
 GITB1004;2223.72;21;EUR;1;Anton Wiegers Libra 1982 | Natural
-GITB1284;1618.92;21;EUR;1;Avalon A201CE 2003 | Natural
 GITB1213;2547.72;21;EUR;1;B&G Little Sister Private Build LE | Proper Copper
 GITB1313;1510.92;21;EUR;1;BO-EL Big Generator DLX 4 2016 | Translucent Purple
 GITB1248;1208.52;21;EUR;1;Charvel Jim Root Signature | Black
@@ -22,13 +21,11 @@ GITB1370;1392.12;21;EUR;1;ESP LTD Deluxe EC-1000 EverTune 2026 | Black Satin
 GITB1359;1996.92;21;EUR;1;Fender American Prof. II Stratocaster 2024 | 3-Tone Sunburst
 GITB1224;2914.92;21;EUR;1;Fender Closet Classic Pro Custom Shop Telecaster | Black
 GITB1303;1564.92;21;EUR;1;Fender Gold Foil Jazzmaster 2024 | Shoreline Gold
-GITB1351;970.92;21;EUR;1;Fender JA-90 Jim Adkins 2025 | Natural
 GITB1327;2154.6;21;EUR;1;Fender Jazzbass 1988 | Photoflame
 GITB1377;7018.92;21;EUR;1;Fender Merle Haggard Custom Shop Telecaster | Sunburst
 GITB1251;1640.52;21;EUR;1;Fender Stratocaster Plus USA 1991 | Natural
 GITB1360;1618.92;21;EUR;1;Fender Stratocaster USA 2022 | Blue
 GITB1272;1834.92;21;EUR;1;Fender Telecaster Limited Edition Japan 2019 | Inca Silver
-GITB1346;1618.92;21;EUR;1;Fender USA Deluxe Telecaster 2009 | 3-Tone Sunburst
 GITB1320;1402.92;21;EUR;1;Furch OM 2016 | Natural
 GITB1288;8638.92;21;EUR;1;Gibson CS '58 Les Paul Standard M2M 2022 | Faded Cherry
 GITB1241;3595.32;21;EUR;1;Gibson Dave Mustaine Signature Songwriter 2022 | Ebony
@@ -38,7 +35,6 @@ GITB1362;2698.92;21;EUR;1;Gibson Hummingbird Supreme 2018 | Antique Natural
 GITB1268;3886.92;21;EUR;1;Gibson Les Paul Standard 1976 | Wine Red
 GITB1306;3616.92;21;EUR;1;Gibson MOD-Shop Les Paul Supreme 2024 | Vignette
 GITB1290;2050.92;21;EUR;1;Gibson Nikki Sixx Signature Blackbird 2001 | Ebony
-GITB1297;1618.92;21;EUR;1;Gibson SG Special II EMG 2006 | Satin Ebony
 S01;10.75;21;EUR;1;GitaarBarbaar Elektrische Gitaarsnaren Regular Light (10-46)
 S02;29.11;21;EUR;1;GitaarBarbaar Elektrische Gitaarsnaren Regular Light (10-46) 3-Pack
 T01;74.52;21;EUR;1;GitaarBarbaar Gigbag Elektrische Gitaar
