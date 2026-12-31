@@ -229,7 +229,6 @@ US19005486_54;1200.95;20;EUR;1;Fender American Performer Stratocaster HSS 2019 -
 US15028026_54;1200.95;20;EUR;1;Fender American Special Stratocaster 2015 - Sunburst
 US12073308_54;1263.59;20;EUR;1;Fender American Special Stratocaster HSS 2012 - 3-Color Sunburst
 N3141646_54;1263.59;20;EUR;1;Fender American Standard Stratocaster 1993 - Sunburst
-E202147_54;1457.99;20;EUR;1;Fender American Stratocaster 1982 - Natural
 E204812;2915.99;20;EUR;1;Fender American Stratocaster 1982 - Sunburst
 N580308;1141.55;20;EUR;1;Fender American Telecaster 1995 - Vintage White
 V092448;1555.19;20;EUR;1;Fender American Vintage 62 Reissue Jazz Bass 1996 - Sunburst
@@ -305,7 +304,7 @@ R031011_51;831.59;20;EUR;1;Fender Japan JB45 Jazz Bass 2004-2005 - Black
 x00219;790.55;20;EUR;1;Fender Japan JV Stratocaster MOD 1982 - Natural
 O029094_54;923.39;20;EUR;1;Fender Japan Left-Handed Stratocaster 1997-2000 - Sunburst
 T000608_51;831.59;20;EUR;1;Fender Japan PB-50 Precision Bass 1994-1995 - Black
-G039103;971.99;20;EUR;1;Fender Japan Precision Bass '57 (PBD-57) 1980s - 2-Tone Sunburst
+G039103_51;971.99;20;EUR;1;Fender Japan Precision Bass '57 (PBD-57) 1980s - 2-Tone Sunburst
 P080283_51;738.71;20;EUR;1;Fender Japan Precision Bass 1999-2002 - Vintage White - Fretless
 E920119_51;971.99;20;EUR;1;Fender Japan Precision Bass Lyte 1987-1989 - Frost Red Metallic
 N030990_54;874.79;20;EUR;1;Fender Japan Pro-Feel STM Stratocaster 1993-1994 - Cream
@@ -548,7 +547,7 @@ CLF1806285;1263.59;20;EUR;1;G&L USA Fullerton Deluxe Legacy 2018 - Lake Placid B
 CS203816;3509.99;20;EUR;1;Gibson USA Custom Shop CS-356 - Red
 131021678_54;1069.19;20;EUR;1;Gibson USA Les Paul LPJ 2012 - Cherry
 227830095_54;971.99;20;EUR;1;Gibson USA Modern Lite Les Paul 2023 - Rose Gold Satin
-205660249;1943.99;20;EUR;1;Gibson USA Original 70s Explorer 2026 - Classic White
+205660249_54;1943.99;20;EUR;1;Gibson USA Original 70s Explorer 2026 - Classic White
 0533_52_51;161.99;20;EUR;1;Gibson USA SG Bass Case
 022950551_54;1166.39;20;EUR;1;Gibson USA Studio Les Paul 2005 - Black
 235540062_54;1166.39;20;EUR;1;Gibson USA Studio Les Paul 2024 - Wine Red
@@ -739,7 +738,7 @@ MJT24_55;462.23;20;EUR;1;MJT VTT Neck - Aged
 0534_53;388.79;20;EUR;1;Morris Japan F-Series Folk Vintage Acoustic Guitar 1974 - Natural
 0535_53;388.79;20;EUR;1;Morris Japan W-18 Dreadnought Vintage Acoustic Guitar 1973 - Natural
 0439_53;388.79;20;EUR;1;Morris Japan W-25 Vintage Dreadnought Acoustic Guitar 1970-1974 - Natural
-0589;971.99;20;EUR;1;Mosrite Japan Avenger Bass - Black
+0589_51;971.99;20;EUR;1;Mosrite Japan Avenger Bass - Black
 E33338;1754.99;20;EUR;1;Music Man by Ernie Ball StingRay 3 EQ Bass 2002 - Black
 E09342_54;1477.43;20;EUR;1;Music Man by Ernie Ball StingRay EX Bass 2000 - Black
 E26903_54;1477.43;20;EUR;1;Music Man by Ernie Ball StingRay EX Bass 2001 - Black
@@ -838,7 +837,7 @@ MJT10_55;462.23;20;EUR;1;Telecaster Body - Nitro Paint - Aged - Custom Finish
 L23750_54;738.71;20;EUR;1;Tokai Japan Limited Edition ST-33 Stratocaster 1985 - Black
 3036114;615.59;20;EUR;1;Tokai Japan Original Series Random Star 1983 - Vintage White
 2023879_54;738.71;20;EUR;1;Tokai Japan Silver Star Stratocaster 1982 - Sunburst
-3040826;777.59;20;EUR;1;Tokai Japan Silver Star TSS38 1983 - Black
+3040826_54;777.59;20;EUR;1;Tokai Japan Silver Star TSS38 1983 - Black
 2103676_54;738.71;20;EUR;1;Tokai Japan SS Silver Star Stratocaster 1982 - Black
 4044300_54;831.59;20;EUR;1;Tokai Japan SS Silver Star Stratocaster 1984 - Candy Apple Red
 5045347_54;831.59;20;EUR;1;Tokai Japan SS Silver Star Stratocaster 1985 - Vintage White
@@ -894,7 +893,7 @@ x00244;104.97;20;EUR;1;Yamaha DI-10M Distortion Effect Pedal - Vintage Japan
 K0JH022_54;971.99;20;EUR;1;Yamaha EX-1 Explorer 1984-1985 - Pearl Pink
 x00261;116.63;20;EUR;1;Yamaha FL-100 Flanger Effektpedal
 3L29070;646.91;20;EUR;1;Yamaha Japan  MG-MIIG 1990-1993 - Neon Light Graphic
-021774;680.39;20;EUR;1;Yamaha Japan Broad Bass BB-VI 1980s - Sunburst
+021774_51;680.39;20;EUR;1;Yamaha Japan Broad Bass BB-VI 1980s - Sunburst
 0509;388.79;20;EUR;1;Yamaha Japan FG-151 1975-1978 - Natural
 0545_53;462.23;20;EUR;1;Yamaha Japan FG-152 Vintage Acoustic Guitar 1975-1978 - Natural
 0513_53;388.79;20;EUR;1;Yamaha Japan FG-152 Vintage Acoustic Guitar 1975-1978 - Natural
