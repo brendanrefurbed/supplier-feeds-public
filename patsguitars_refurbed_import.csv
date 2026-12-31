@@ -138,6 +138,7 @@ product_code;price_gross;vat;currency;stock;name
 10423187407177;1754.99;20;EUR;1;Duesenberg Rocket II Flying V 2005 - Black and White
 10636227051849;1943.99;20;EUR;1;Duesenberg Starplayer TV+ 2011 - Black
 10551802069321;1108.07;20;EUR;1;D‘Angelico Excel SS 2018 - Trans Black
+10654688903497;874.79;20;EUR;1;Edwards 6-String Electric Guitar - Black
 10574924153161;1457.99;20;EUR;1;Edwards by ESP E-AL-128 Alexi Laiho Signature Sawtooth 2007 - Black
 10580143112521;680.39;20;EUR;1;Edwards by ESP E-J-78TV Bass 1995-2002 - Red
 10556547367241;831.59;20;EUR;1;Edwards E-FR-140B Forest Bass - Natural
@@ -385,6 +386,7 @@ product_code;price_gross;vat;currency;stock;name
 10559166972233;1200.95;20;EUR;1;Fender Japan TN-72 Thinline Telecaster 1993-1994 - Natural
 10421741125961;1141.55;20;EUR;1;Fender Japan Traditional II 60s Jaguar 2020 - Sunburst
 10637999800649;874.79;20;EUR;1;Fender Japan Vintage ST57 Stratocaster 1989–1990 - 2-Tone Sunburst
+10654688280905;971.99;20;EUR;1;Fender Japan Vintage ST72-58US/R Stratocaster - White
 10435293512009;1108.07;20;EUR;1;Fender Jim Root Signature Jazzmaster 2026 - Arctic White
 10316303008073;1229.03;20;EUR;1;Fender Lead I 1981 - Natural
 10316385222985;1229.03;20;EUR;1;Fender Limited Edition '72 Telecaster Deluxe 2012 - Orange Sparkle
@@ -394,11 +396,11 @@ product_code;price_gross;vat;currency;stock;name
 10581235794249;1166.39;20;EUR;1;Fender Mexico Geddy Lee Jazz Bass 2022 - Black
 10590165795145;1069.19;20;EUR;1;Fender Mexico Jim Root Telecaster 2010 - Flat White
 10590134403401;971.99;20;EUR;1;Fender Mexico Jim Root Telecaster 2015 - Flat Black
-10470303793481;680.39;20;EUR;1;Fender México Lefthand Stratocaster 2008 - Candy Apple Red
 10649147965769;971.99;20;EUR;1;Fender Mexico Road Worn 60s Stratocaster 2020s - Firemist Gold
 10599695745353;680.39;20;EUR;1;Fender Mexico Standard Jazz Bass 1994-1995 - Black
 10435350397257;646.91;20;EUR;1;Fender Mexico Stratocaster 1998-1999 - Black
 10636271878473;680.39;20;EUR;1;Fender Mexico Traditional Fat Strat 1998–1999 - Black
+10654687953225;680.39;20;EUR;1;Fender Mexico Traditional Stratocaster 1990s - Arctic White
 10638005109065;680.39;20;EUR;1;Fender Mexico Traditional Stratocaster 1996–1997 - Black
 10518833987913;369.35;20;EUR;1;Fender Mexiko Standard Telecaster Neck
 10442960896329;1292.75;20;EUR;1;Fender MJT 50s Reissue Stratocaster 1993-1994 - Black - Heavy Relic
@@ -926,6 +928,7 @@ product_code;price_gross;vat;currency;stock;name
 10277109432649;615.59;20;EUR;1;Yamaha Japan Studio Lord Les Paul SL400S 1978 - Cherry Sunburst
 10365856678217;615.59;20;EUR;1;Yamaha Japan Studio Lord Les Paul SL400S 1980 - Cherry Sunburst
 10365969039689;701.99;20;EUR;1;Yamaha Japan Studio Lord SL-500 Les Paul 1976 - Ebony
+10654711415113;680.39;20;EUR;1;Yamaha Japan Studio Lord SL380 - Sunburst
 10636278333769;680.39;20;EUR;1;Yamaha Japan Studio Lord SL380 1976–1979 - Brown Sunburst
 10381526204745;615.59;20;EUR;1;Yamaha Japan Studio Lord SL380 Les Paul 1979-1980 - Cherry Sunburst
 10491696546121;646.91;20;EUR;1;Yamaha Japan Studio Lord SL400S Les Paul 1979-1981 - Black
