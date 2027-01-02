@@ -1,4 +1,12 @@
 product_code;price_gross;vat;currency;stock;name
+1161226267610;530.0;20;GBP;1;Line 6 Variax Standard Black 2015 Modelling Electric Guitar
+1291226270841;710.0;20;GBP;1;Sterling by Music Man JP150FM Island Burst Electric Guitar
+1130726223351;270.0;20;GBP;1;Yamaha APX-6NA Satin Natural 1998 Electro-Classical Guitar
+1031226264540;400.0;20;GBP;1;Yamaha CPX700II-12 NT Natural Gloss 2020 12-String Electro Acoustic Guitar
+1241226269951;430.0;20;GBP;1;Epiphone IBG ES-335 Vintage Sunburst 2024 Left-Handed Semi-Hollow Guitar
+1311226271351;500.0;20;GBP;1;PRS SE Singlecut Tobacco Sunburst 2006 Electric Guitar
+1291226270840;1610.0;20;GBP;1;Jackson American Series SL2MG Matte Army Drab 2023 Electric Guitar
+1101226266410;540.0;20;GBP;1;Art & Lutherie Concert Hall Legacy Bourbon Burst 2023 Electro Acoustic Guitar
 1201226268840;580.0;20;GBP;1;Auden Chester Neo Satin Natural 2022 000 Acoustic Guitar
 1291226270631;630.0;20;GBP;1;Guild DeArmond X-155 Natural Hollow Body Electric Guitar
 1241226269952;630.0;20;GBP;1;Schecter Nick Johnston PT Atomic Green 2022 Left-Handed Electric Guitar
@@ -14,7 +22,6 @@ product_code;price_gross;vat;currency;stock;name
 1231126262011;980.0;20;GBP;1;Takamine Santa Fe LTD97 1997 Japan Acoustic Guitar
 1191226268691;870.0;20;GBP;1;Gibson The Paul II Gloss Black 1996 Electric Guitar
 1241226269955;1020.0;20;GBP;1;Fender ‘65 Princeton Reverb 1x10” 12W All-Valve Electric Guitar Amplifier Combo
-1241226269953;970.0;20;GBP;1;Fender American Standard Stratocaster Midnight Wine 1988 Left-Handed Electric Gu
 1090626214760;1610.0;20;GBP;1;Jackson American Series Soloist SL2MG Satin Lambo Orange Electric Guitar
 1211226269092;1740.0;20;GBP;1;Ernie Ball Music Man Luke 3 HSS Tremolo Refinished White 2016 Electric Guitar
 1101226266440;1420.0;20;GBP;1;Gibson Explorer T Ebony 2016 Electric Guitar
@@ -105,7 +112,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1091126257850;500.0;20;GBP;1;Fender Mexican Standard Stratocaster Black 2008 Electric Guitar
 1161126259800;910.0;20;GBP;1;Eastman AR372ce 2020 Hollow Body Electric Guitar
 1281026254711;2520.0;20;GBP;1;Fender CBS Era Telecaster Sunburst c.1979 Vintage Electric Guitar
-1091126258021;3230.0;20;GBP;1;Gibson ES-175 Yamano Sunburst 2011 Hollow Body Archtop Electric Guitar
 1121126259030;650.0;20;GBP;1;Cort KX508MS Marina Blue Burst 2020 8 String Multi-Scale Electric Guitar
 1141126259390;1660.0;20;GBP;1;Kiesel Zeus 7 Translucent Sapphire Blue 2023 Electric Guitar
 1131026250240;630.0;20;GBP;1;Faith Neptune Cutaway Natural Gloss 2013 Electro Acoustic Guitar
@@ -205,7 +211,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1280926245570;1420.0;20;GBP;1;Burns The Marvin 1964 Reissue Shadows White Electric Guitar
 1290926245902;1950.0;20;GBP;1;Gibson Billie Joe Armstrong Les Paul Junior Ebony 2010 Electric Guitar
 1011026246641;870.0;20;GBP;1;Taylor 310 Natural 1998 Dreadnought Electro-Acoustic Guitar
-1210926243621;1760.0;20;GBP;1;Ernie Ball MusicMan Stingray 5 H Ruby Red 1999 5-String Electric Bass
 1240926244550;3680.0;20;GBP;1;Fender Custom Shop Ltd Edition NAMM '56 Thinline Strat Wide-Fade 2-CS 2018
 1250926244760;740.0;20;GBP;1;Gibson Les Paul LPM 120th Anniversary Satin Sunburst 2014 Electric Guitar
 1051026247801;1750.0;20;GBP;1;Gibson Les Paul ‘100’ Standard Heritage Cherry Sunburst Candy 2015 Guitar
@@ -235,7 +240,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1130926241300;1420.0;20;GBP;1;Fender Thinline Telecaster Natural 2001 Semi-Hollow Electric Guitar
 1130926241260;450.0;20;GBP;1;Peavey Rockingham Natural Gloss c.2002 Hollow Body Electric Guitar
 1150926241900;430.0;20;GBP;1;Washburn J3-TS Tobacco Sunburst 2008 Archtop Electric Guitar
-1080926239950;740.0;20;GBP;1;Fender Deluxe Roadhouse Stratocaster Mystic Ice Blue 2019 Electric Guitar
 1080926239910;1190.0;20;GBP;1;Fender American Deluxe Stratocaster HSS Amber 2006 Electric Guitar
 1170726224180;370.0;20;GBP;1;Cort KX300 Open Pore Cobalt Burst 2023 Electric Guitar
 1240726226150;570.0;20;GBP;1;Epiphone Les Paul Custom Black Beauty 2006 Electric Guitar
@@ -294,7 +298,6 @@ parts123654;70.0;20;GBP;1;ZZ Guitarworks EZ Mount Tele Deluxe Bisgsby Mounting P
 1050726221610;1850.0;20;GBP;1;Ernie Ball Musicman StingRay5 H Natural Gloss 2013 Electric Bass Guitar
 1130726223290;2030.0;20;GBP;1;Epiphone Ltd Ed. 'Back to the Future' ES-345 2025 Semi-Hollow Electric Guitar
 1150726223761;1530.0;20;GBP;1;Fender Thinline Telecaster Natural 2001 Semi-Hollow Electric Guitar
-1100726222842;800.0;20;GBP;1;Schecter SLS Elite-4 Black Fade Burst 2022 Electric Bass
 1140726223680;1130.0;20;GBP;1;Fender Alternate Reality Electric XII Lake Placid Blue 2019 12 String Guitar
 1060726221930;540.0;20;GBP;1;Ibanez Jiva Jr Deep Sea Blonde 2020 Electric Guitar
 1030726221420;540.0;20;GBP;1;Martin 000-X1 Natural Satin 2009 Acoustic Guitar
